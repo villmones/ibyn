@@ -20,45 +20,6 @@ Denne artikkelen dokumenterer hvordan denne prosessen har foregått, steg for st
 
 ---
 
-## 📑 Innholdsfortegnelse
-
-* [1\. 🏛️ Det politiske utgangspunktet i 2020: Fredningen som aldri ble finansiert](#1-det-politiske-utgangspunktet-i-2020-fredningen-som-aldri-ble-finansiert)
-  * [Hvorfor ble Mosjøen utelatt? Tanken om et felles nybygg sør for Korgfjellet](#hvorfor-ble-mosjøen-utelatt-tanken-om-et-felles-nybygg-sør-for-korgfjellet)
-  * [Det store tomrommet i 2020: Ingen spesialistløfter til Mosjøen](#det-store-tomrommet-i-2020-ingen-spesialistløfter-til-mosjøen)
-  * [Likeverdighetsprinsippet og konstruksjonsfeilen](#likeverdighetsprinsippet-og-konstruksjonsfeilen)
-* [2\. 🗺️ 2020–2021: Tomtestriden og planleggingsfellen som låste kysten](#2-20202021-tomtestriden-og-planleggingsfellen-som-låste-kysten)
-  * [Forutsetningen som brast for indre Helgeland](#forutsetningen-som-brast-for-indre-helgeland)
-* [3\. ⚖️ 2022: Tarmkreft-saken og presedensens makt (Sak 86-2022)](#3-2022-tarmkreft-saken-og-presedensens-makt-sak-86-2022)
-* [4\. 📉 2023–2024: Investeringskollapsen – «Nye Helgelandssykehuset» legges i skuffen](#4-20232024-investeringskollapsen-nye-helgelandssykehuset-legges-i-skuffen)
-* [5\. 🏥 2024–2025: Den operative avviklingen i Mosjøen, de skiftende argumentene og det store rekrutteringsparadokset (Sak 2/2025)](#5-20242025-den-operative-avviklingen-i-mosjøen-de-skiftende-argumentene-og-det-store-rekrutteringsparadokset-sak-22025)
-  * [🔄 De skiftende argumentene: Retorisk kasteball mellom økonomi og personellmangel](#de-skiftende-argumentene-retorisk-kasteball-mellom-økonomi-og-personellmangel)
-  * [👥 Rekrutteringsparadokset: Fjerningen av 17 000 innbyggere fra akuttsykehusenes rekrutteringsbase](#rekrutteringsparadokset-fjerningen-av-17-000-innbyggere-fra-akuttsykehusenes-rekrutteringsbase)
-  * [🚗 Myten om pendling: Helsearbeiderne forsvant ut av sykehusene](#myten-om-pendling-helsearbeiderne-forsvant-ut-av-sykehusene)
-  * [⚖️ Den doble byrden: Færre folk å rekruttere fra – flere pasienter å behandle](#den-doble-byrden-færre-folk-å-rekruttere-fra-flere-pasienter-å-behandle)
-  * [📉 Den økonomiske fiaskoen: Hva ble egentlig «gevinsten»?](#den-økonomiske-fiaskoen-hva-ble-egentlig-gevinsten)
-  * [🎯 Målet bak kulissene: Sentraliseringens skjulte agenda](#målet-bak-kulissene-sentraliseringens-skjulte-agenda)
-  * [⚡ Drakampen om opptaksområdet og Benjaminsens dissens](#drakampen-om-opptaksområdet-og-benjaminsens-dissens)
-  * [🩺 Kompensasjonsvedtaket som forvitret: Urologien til Sandnessjøen](#kompensasjonsvedtaket-som-forvitret-urologien-til-sandnessjøen)
-* [6\. 🚑 2025–2026: Beredskapssviket – Det kansellerte prehospitale løftet](#6-20252026-beredskapssviket-det-kansellerte-prehospitale-løftet)
-* [7\. ✂️ Høsten 2026: Omstillingssjokket på 75 millioner kroner (Sak 97-2026)](#7-høsten-2026-omstillingssjokket-på-75-millioner-kroner-sak-97-2026)
-* [8\. 🤖 Operasjonsroboten (Sak 95-2026): Det ferskeste symptomet på sirkulær logikk](#8-operasjonsroboten-sak-95-2026-det-ferskeste-symptomet-på-sirkulær-logikk)
-  * [1\. 📊 Det konstruerte tallgrunnlaget](#1-det-konstruerte-tallgrunnlaget)
-  * [2\. ⚠️ Tilsidesettelsen av faglige advarsler](#2-tilsidesettelsen-av-faglige-advarsler)
-  * [3\. 💰 Finansiell usikkerhet og gavetilbudene](#3-finansiell-usikkerhet-og-gavetilbudene)
-* [9\. 💥 Systemkollapsen: Helseforetaksmodellen ved veis ende – når bedriftsøkonomi trumfer pasientbehandling](#9-systemkollapsen-helseforetaksmodellen-ved-veis-ende-når-bedriftsøkonomi-trumfer-pasientbehandling)
-  * [Den fundamentale systembristen](#den-fundamentale-systembristen)
-  * [Byråkrati uten ansvar: Hva har åtte år med møter og utredninger egentlig oppnådd?](#byråkrati-uten-ansvar-hva-har-åtte-år-med-møter-og-utredninger-egentlig-oppnådd)
-* [10\. ♟️ Sluttspillet: Hva skjer når Helgeland står igjen med kun ett akuttsykehus?](#10-sluttspillet-hva-skjer-når-helgeland-står-igjen-med-kun-ett-akuttsykehus)
-  * [1\. 🚗 Det demografiske fundamentet kollapser: 11 000–15 000 pasienter forsvinner til Trøndelag](#1-det-demografiske-fundamentet-kollapser-11-00015-000-pasienter-forsvinner-til-trøndelag)
-  * [2\. 📏 Brudd med Nasjonal helse- og sykehusplan: Mo i Rana blir for lite](#2-brudd-med-nasjonal-helse-og-sykehusplan-mo-i-rana-blir-for-lite)
-  * [3\. 💸 Den økonomiske dødsspiralen: Tapt ISF og skyhøye gjestepasientregninger](#3-den-økonomiske-dødsspiralen-tapt-isf-og-skyhøye-gjestepasientregninger)
-  * [4\. 🚨 Transport- og beredskapskollapsen](#4-transport-og-beredskapskollapsen)
-  * [5\. 🌊 Den neste sentraliseringsbølgen: Mo i Rana slukes av Bodø](#5-den-neste-sentraliseringsbølgen-mo-i-rana-slukes-av-bodø)
-* [11\. ❓ De ubesvarte spørsmålene](#11-de-ubesvarte-spørsmålene)
-* [📚 Dokumentasjonsgrunnlag](#dokumentasjonsgrunnlag)
-
----
-
 ## 1\. 🏛️ Det politiske utgangspunktet i 2020: Fredningen som aldri ble finansiert
 
 For å forstå konfliktene på Helgeland må man gå tilbake til foretaksmøtet i Helse Nord RHF den 27\. januar 2020 (sak 11). Etter år med opprivende lokaliseringsstrid skar helse- og omsorgsminister Bent Høie igjennom og fattet det formelle strukturvedtaket for «Helgelandssykehuset 2025».
