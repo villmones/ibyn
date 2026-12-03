@@ -1,5 +1,5 @@
 ---
-draft: true
+draft: false
 title: >-
   🏥 Hva FHI-rapporten om likeverdige tjenester forteller om Vefsns nye
   helsevirkelighet
