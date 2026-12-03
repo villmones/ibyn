@@ -30,7 +30,8 @@ I møte med slike analyser oppstår det derfor lett en avledningsmanøver: Ved �
 
 Som Teknologirådet og NIM påpeker i sin utredning, bygger ytringsfrihetens klassiske begrunnelse om sannhetssøken på vitenskapsteoretiske prinsipper, blant annet formulert gjennom Karl Poppers lære om gjetninger og gjendrivelser. Sannhetssøken er en kontinuerlig prosess der påstander må fremsettes for å kunne utsettes for kritisk rasjonalisme og prøves mot virkeligheten. Dersom en påstand i en analyse er feil, må den imøtegås med fakta: Man må vise til at regnskapet sier noe annet, at vedtaket har en annen ordlyd, eller at tallene er feiltolket.
 
-Å avfeie en analyse utelukkende med henvisning til at forfatteren har benyttet en språkmodell til å sammenstille informasjonen, bryter med dette grunnleggende rasjonalitetsprinsippet. Det representerer en form for opphavsargumentasjon (ad hominem i teknologisk drakt) som forflater ordskiftet og fungerer som en barriere mot reell opplysning.
+Å avfeie en analyse utelukkende med henvisning til at forfatteren har benyttet en språkmodell til å sammenstille informasjonen, bryter med dette grunnleggende rasjonalitetsprinsippet. 
+I stedet for å vurdere selve innholdet, angriper man verktøyet som ble brukt. Det svekker debatten og står i veien for ordskiftet og fungerer som en barriere mot reell opplysning.
 
 ---
 
