@@ -107,7 +107,7 @@ Når etablerte institusjoner utfordres av nye arbeidsformer, utløses ofte det m
 Denne refleksen kommer ofte til uttrykk på to måter:
 
 1. **Forsvar av egen historisk dekning:** Når en ny analyse løfter fram et mønster som har utviklet seg over tid, reagerer enkelte med å forsvare egen innsats: *«Dette har vi skrevet om før, det er ingen nyhet.»* Men som drøftet i kapittel 2, overser man da at tre spredte artikler gjennom en femårsperiode ikke gir innbyggerne den samme helhetsforståelsen som en samlet analyse av utviklingstrekkene.
-2. **Kategorisk sammenblanding av ulike teknologianvendelser:** Den mest alvorlige svakheten i den offentlige samtalen om kunstig intelligens er mangelen på elementære nyanser. I den generelle debatten etableres det ofte en **falsk ekvivalens**, der vidt forskjellige fenomener rutinemessig slås i hartkorn under samlebetegnelsen «KI-journalistikk» eller «kunstig generert innhold».
+2. **Kategorisk sammenblanding av ulike teknologianvendelser:** Den mest alvorlige svakheten i den offentlige samtalen om kunstig intelligens er mangelen på elementære nyanser. I den generelle debatten etableres det ofte en **falsk ekvivalens**, der vidt forskjellige fenomener rutinemessig sidestilles under samlebetegnelsen «KI-journalistikk» eller «kunstig generert innhold».
 
 For at ordskiftet skal være meningsfylt, er det tvingende nødvendig å etablere et skarpt skille mellom to vidt forskjellige måter teknologien anvendes på i offentligheten:
 
