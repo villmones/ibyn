@@ -57,26 +57,58 @@ Tabellen nedenfor oppsummerer de faktiske funksjonsendringene for befolkningen o
 | **Kirurgiske døgnsenger**             | 6 kirurgiske døgnsenger i 5-dagersdrift (mandag–fredag) for urologi og generell kirurgi.                           | Ingen kirurgiske døgnsenger. Døgnkirurgi er sentralisert til Mo i Rana og Sandnessjøen.                                                                                                                                                                                                                     |
 | **Beredskap for akutt stabilisering** | Døgnkontinuerlige vaktlag for anestesi, kirurgi, medisin, lab og røntgen for umiddelbar stabilisering.             | Ingen døgnkontinuerlige vaktlag for akuttstabilisering i sykehuset. Stabilisering må skje i ambulanse underveis.                                                                                                                                                                                            |
 | **Hjerneslag og akutt radiologi**     | Lokal døgnkontinuerlig slagalarm, CT-diagnostikk, trombolyse og innleggelse i lokal medisinsk sengepost i Mosjøen. | Lokal døgnkontinuerlig slagalarm og akutt CT/trombolyse i Mosjøen er opprettet og videreføres (lokal radiologivakt erstattes av fjernstyrt CT i 2027), men pasientene må etter primærvurdering transporteres ut av kommunen for døgninnleggelse ved slagenheten i Sandnessjøen (eller universitetssykehus). |
-| **Pasienttransport og geografi**      | Minimal transporttid for lokalbefolkningen; pasienter ble innlagt direkte i egen by.                               | Langvarig landeveistransport gjennom værutsatte fjelloverganger og lange tunneler (Korgfjelltunnelen og Toventunnelen).                                                                                                                                                                                     |
-
+| **Pasienttransport og geografi**      | Minimal transporttid for lokalbefolkningen; pasienter ble innlagt direkte i egen by.                               | Langvarig landeveistransport langs E6 og fylkesvei 17 gjennom lange og sårbare tunneler (Korgfjelltunnelen og Toventunnelen).                                                                                                                                                                               |
 
 Overgangen fra en situasjon der sykehussengene sto klare noen minutter unna, til en hverdag der pasientene må sendes timevis av gårde langs E6 eller fylkesvei 17, har snudd opp ned på forutsetningene for hele det kommunale omsorgsapparatet i Vefsn.
 
 ---
 
-## 3\. 📈 Pasientstrømmene eksploderer – og trykket skyves tilbake
+## 3\. 📉 Avstandsfellen: Flere pasienter til Mo – men langt færre enn ledelsen trodde
 
-At Vefsn har mistet sin lokale sykehusbuffer, er ikke en teoretisk påstand. Det dokumenteres svart på hvitt i Helgelandssykehusets egne virksomhetsrapporter for 2026.
+At Vefsn har mistet sin lokale sykehusbuffer og vertskommunefordel, dokumenteres svart på hvitt i Helgelandssykehusets egne virksomhetsrapporter for 2026\. Men tallene avdekker et fundamentalt annet bilde enn det sykehusledelsen så for seg.
 
-I virksomhetsrapporten (styresak 74-2026 og 86-2026) har foretaket målt effektene av funksjons- og oppgavefordelingen etter seks måneders drift, ved å sammenligne vinterperiodene 2024/2025 og 2025/2026:
+I virksomhetsrapporten (styresak 74-2026 og 86-2026) har foretaket målt effektene av den nye funksjonsfordelingen etter seks måneders drift, ved å sammenligne vinterperiodene 2024/2025 og 2025/2026:
 
-* Antall innleggelser på **medisinsk sengepost i Mo i Rana for pasienter med bosted i Vefsn økte med hele 1 336 prosent** (fra 11 til 158 pasienter i perioden).
+* Antall innleggelser på **medisinsk sengepost i Mo i Rana for pasienter med bosted i Vefsn økte med 1 336 prosent** (fra 11 til 158 pasienter i perioden).
 * Innleggelser i **akuttmottaket i Mo i Rana for Vefsn-pasienter økte med 690 prosent** (fra 31 til 245 pasienter).
 * For Sandnessjøen økte innleggelsene fra Vefsn i akuttmottaket med **96 prosent** og på medisinsk post med **309 prosent**.
 
-Disse tallene viser at sykdomsbyrden i Vefsn er nøyaktig like stor som før. Men i stedet for at pasientene behandles lokalt, er de blitt omreisende i helsevesenet.
+Ved første øyekast kan de skyhøye prosenttallene fremstå som en voldsom eksplosjon i pasientstrømmer nordover. Men realiteten bak tallene er en helt annen: De voldsomme prosentene skyldes utelukkende at basistallet før omleggingen var tilnærmet null (11 pasienter), fordi Vefsns befolkning tidligere ble behandlet ved sitt eget akuttsykehus i Mosjøen.
 
-Dette skaper en dobbel utfordring som belyses godt av FHI-rapportens analyser av samhandling og pasientoverganger:
+I absolutte tall representerer **158 pasienter på seks måneder – knapt én pasient i døgnet – et dramatisk fall i innleggelser** sammenlignet med hva befolkningen i Vefsn tidligere hadde behov for og benyttet i eget nærområde.
+
+### Avstandseffekten som FHI og Riksrevisjonen dokumenterer
+
+Her slår den mekanismen som FHI og Riksrevisjonen dokumenterer i rapporten *«Tilgang til likeverdige kommunale tjenester»*, inn med ubønnhørlig kraft: **Geografisk avstand til sykehus hever terskelen for akuttinnleggelse dramatisk.**
+
+Når sykehuset ikke lenger ligger ti minutter unna, men 90 kilometer unna langs E6 og gjennom den 8,5 kilometer lange Korgfjelltunnelen:
+
+1. **Fastleger og legevakt vegrer seg:** Terskelen for å sende en skrøpelig eldre person, en lungepasient eller en pasient med begynnende infeksjon på en to timers ambulanseferd i vinterstorm heves betydelig. Pasienter som før ville blitt innlagt for trygg observasjon i Mosjøen, blir i stedet forsøkt stabilisert i hjemmet eller på korttidsplass i kommunen.
+2. **Pasientene unngår sykehuset:** Mange eldre og kronikere i Vefsn vegrer seg i det lengste for å bli sendt til Mo i Rana, borte fra pårørende og lokal trygghet, og takker nei til innleggelse inntil tilstanden blir akutt livstruende.
+3. **Kortere liggetid og avvisninger:** De pasientene som faktisk sendes til Mo i Rana, blir oftere håndtert som polikliniske dagpasienter eller skrevet ut etter få timer, delvis på grunn av overbelegg i mottaket og på sengepostene på Mo.
+
+### Skrivebordskalkylen som sprakk – og tapet av 13 millioner i ISF
+
+For Helgelandssykehusets ledelse ble denne avstandseffekten en økonomisk vekker.
+
+Da styret vedtok å legge ned akuttmottaket og den medisinske sengeposten i Mosjøen, hvilte administrasjonens budsjetter på en ren skrivebordskalkyle: Man forutsatte at Vefsns 13 500 innbyggere matematisk ville la seg overføre til Mo i Rana, at opptaksområdet på Mo dermed økte med 40 prosent, og at pasientene lojalt ville generere nøyaktig de samme høye ISF-inntektene som før. Foretaket budsjetterte med en såkalt ISF-indeks på **1,30 poeng per pasient** på medisinsk avdeling på Mo.
+
+Fasiten høsten 2026 (styresak 86-2026 og 96-2026) ble et sviende nederlag for denne modellen:
+
+* Fordi avstandseffekten reduserte innleggelsene og forkortet liggetidene, raste den faktiske ISF-indeksen på Mo ned til **1,17**.
+* Totalt tapte Helgelandssykehuset over **13 millioner kroner i sviktende ISF-inntekter** – til tross for at det totale pasientvolumet var høyt.
+* I tillegg oppsto pasientflukten som Oslo Economics advarte mot allerede i 2018: Pasienter fra sørlige og indre deler av Helgeland søker seg i økende grad sørover til Sykehuset Namsos i Trøndelag fremfor å reise nordover til Mo.
+
+I styremøtet 28\. oktober 2026 måtte økonomiledelsen innrømme at de hadde lagt til grunn urealistiske forutsetninger i budsjettet. De hadde oversett at man ikke bare kan flytte et pasientgrunnlag i et regneark uten at selve avstanden endrer pasientatferden og forbruket av sykehustjenester.
+
+### Kommunen sitter igjen med regningen og pleiebyrden
+
+Konsekvensen av denne systemsvikten er at Vefsn kommune rammes dobbelt:
+
+* De pasientene som **ikke** blir innlagt på Mo på grunn av avstandsterskelen, blir værende i Vefsn og må følges opp av den kommunale helsetjenesten.
+* De pasientene som faktisk sendes og skrives ut rekordraskt, returneres til Vefsn med store, uavklarte pleiebehov.
+
+Dermed bekrefter Helgelandssykehusets egne regnskapstall nøyaktig det FHI-rapporten advarer mot: Når en kommune fratas vertskommunestatusen, oppnår man ikke stordriftsfordeler. Man hever terskelen for spesialisthelsehjelp, taper inntekter i sykehusene, og velter en ufinansiert pleie- og behandlingsbyrde over på distriktskommunens hjemmetjenester og sykehjem.
 
 ### Mer sårbare hjemmetjenester
 
