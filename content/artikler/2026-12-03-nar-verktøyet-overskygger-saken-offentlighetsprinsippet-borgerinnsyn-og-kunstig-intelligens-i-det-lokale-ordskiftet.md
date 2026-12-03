@@ -59,7 +59,7 @@ En utbredt misforståelse i deler av medieoffentligheten er at uavhengig publisi
 
 Dette premisset er feilaktig, både juridisk og demokratisk.
 
-I rapporten fra Teknologirådet og NIM understrekes det med all tydelighet at ytrings- og informasjonsfriheten er en universell menneskerettighet. Den er forankret i Den europeiske menneskerettskonvensjonens artikkel 10, FNs konvensjon om sivile og politiske rettigheter artikkel 19, og Grunnlovens § 100\. Denne rettigheten tilhører *mennesket i kraft av å være menneske*, ikke en bestemt yrkesgruppe eller et bestemt organisatorisk laug.
+I rapporten fra Teknologirådet og NIM understrekes det med all tydelighet at ytrings- og informasjonsfriheten er en universell menneskerettighet. Den er forankret i Den europeiske menneskerettskonvensjonens artikkel 10, FNs konvensjon om sivile og politiske rettigheter artikkel 19, og Grunnlovens § 100\. Denne rettigheten tilhører *mennesket i kraft av å være menneske*, ikke en bestemt yrkesgruppe eller en bestemt bransjeorganisasjon.
 
 Videre pålegger Grunnloven § 100 sjette ledd staten det såkalte **infrastrukturkravet**:
 
