@@ -10,6 +10,7 @@ summary: >-
   realiteter og over på verktøyet, formkrav og presseetiske spørsmål. Hva
   skyldes denne mekanismen, og hvordan forholder uavhengig dokumentasjonsarbeid
   seg til Grunnlovens prinsipper for ytringsfrihet og offentlighet?
+image: /images/grunnloven_ytringsfrihet.png
 kicker: SAMFUNN
 date: 2026-12-03
 ---
