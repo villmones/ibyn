@@ -170,7 +170,13 @@ Utviklingen i Vefsn kommune fra 2024 til slutten av 2026 er et lærebokeksempel 
 2. **Kommunen bærer støyten:** De akutte pasientbehovene forsvinner ikke. De slår i stedet inn over kommunens hjemmesykepleie, legevakt og sykehjem med økt tyngde.
 3. **Kompensasjonen må på plass:** Skal målet om likeverdige helsetjenester ha reelt innhold for innbyggerne i Vefsn, kan ikke helseforetaket nøye seg med å kutte egne poster og skyve pasientene over dalførene. Staten og Helse Nord må forplikte seg til å fullfinansiere en reell intermediæravdeling i Mosjøen, sikre fullverdige rammer for den prehospitale beredskapen, og anerkjenne det ansvaret Vefsn i dag tar for å holde Helgelands akuttkjede samlet.
 
-Det handler ikke om omkamp om gamle vedtak, men om nøkterne realiteter: En bærekraftig helsetjeneste kan ikke bygges ved at spesialisthelsetjenesten sparer penger på å overlate regningen og risikoen til kommunene.
+### Det uregnskapsførte svarteper-spillet: Lett å spare når naboen tar regningen
+
+Kjernen i helseforetaksmodellens systemsvikt er hvordan «innsparinger» måles og feires. Når Helgelandssykehuset i sine styrepapirer skryter av administrative innsparinger ved å avvikle akutt- og døgntilbudet i Mosjøen, regner foretaket utelukkende på sin egen snevre bunnlinje. De økte utgiftene som påføres Vefsn kommune – i form av tyngre pleie- og omsorgsbyrde, flere komplekse hjemmebehandlinger, opprettelse av egen legevaktsentral og et overbelastet primærapparat – inngår overhodet ikke i foretakets kalkyler.
+
+For sykehusledelsen er disse kommunale millionene usynlige; foretaket bryr seg rett og slett ikke om hva nedleggelsen koster kommunekassa. Det er oppsiktsvekkende lett å vise til bedriftsøkonomiske «kutt» når man i realiteten bare dytter regningen over kommunegrensa og overlater pasientene og risikoen til Vefsn. Samfunnet som helhet har ikke spart en eneste krone – regningen har bare skiftet adresse.
+
+Det handler ikke om omkamp om gamle vedtak, men om nøkterne realiteter: En bærekraftig helsetjeneste kan ikke bygges ved at spesialisthelsetjenesten manipulerer egne budsjetter ved å overlate regningen og ansvaret til kommunene.
 
 ---
 
