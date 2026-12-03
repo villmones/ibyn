@@ -63,7 +63,7 @@ I rapporten fra Teknologirådet og NIM understrekes det med all tydelighet at yt
 
 Videre pålegger Grunnloven § 100 sjette ledd staten det såkalte **infrastrukturkravet**:
 
-> *«Det paaligger Statens Myndigheder at lægge Forholdene til Rette for en aaben og oplyst offentlig Samtale.»*
+> *«Statens myndigheter skal legge forholdene til rette for en åpen og opplyst offentlig samtale.»*
 
 Som NIM og Teknologirådet redegjør for, innebærer dette kravet at myndighetene ikke bare skal avstå fra sensur, men aktivt legge til rette for at borgerne har tilgang til informasjon og arenaer for meningsbrytning. Ytringsfriheten omfatter både *meddelelsesfriheten* (retten til å formidle informasjon og meninger) og *informasjonsfriheten* (retten til å søke, motta og bearbeide informasjon).
 
