@@ -121,7 +121,7 @@ Dette er den dystre baksiden som Teknologirådet og NIM viet betydelig oppmerkso
 I den diametralt motsatte enden av skalaen finner vi uavhengige samfunnsanalyser som bruker teknologi til et avgrenset, presist formål: Å hente ut, systematisere og lese offentlige dokumenter som allerede er produsert av samfunnets egne organer.
 
 * Her fungerer språkmodellen ikke som en «fantasifull forfatter», men som et kognitivt regneark og et indekseringsverktøy for en menneskelig analytiker.
-* Korpusene som analyseres er strengt avgrenset til offisielle styresaker, offentlige journaler, statistiske registre og lovtekster.
+* Dokumentgrunnlaget som analyseres er strengt avgrenset til offisielle styresaker, offentlige journaler, statistiske registre og lovtekster.
 * Analysene er ikke-kommersielle, publiseres med full kildeåpenhet, og hvert eneste tall og sitat kan etterprøves direkte i de originale kildene.
 
 Når etablerte aktører overser denne distinksjonen og sauser sammen seriøs dokumentanalyse med kommersielle innholdsfabrikker eller desinformasjonskampanjer, forflates samfunnsdebatten. Man gjør teknologien til en syndebukk og overser at verktøyet i det siste tilfellet utelukkende er brukt til å fremme åpenhet, etterprøvbarhet og demokratisk opplysning.
