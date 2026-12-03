@@ -89,7 +89,7 @@ Gjennombruddet for generativ kunstig intelligens og store språkmodeller har ska
 
 I tradisjonell forvaltning og i store selskaper rår ledelsen over store staber av jurister, samfunnsøkonomer, kommunikasjonsrådgivere og konsulenter. Når en etat skal utrede en omorganisering eller fatte et kontroversielt vedtak, produseres det hundrevis av sider med utredninger som det i praksis er nesten umulig for en vanlig borger, en pasientforening eller en lokal velforening å trenge gjennom på fritiden. Det har i tiår eksistert en markant **ressurs- og kunnskapsasymmetri** mellom forvaltningens utredningsapparat og innbyggerne som berøres av beslutningene.
 
-Det er her generativ kunstig intelligens fungerer som en demokratisk utjevner. Som Teknologirådet og NIM fremhever, gjør tilgangen til generative verktøy at enkeltpersoner kan utføre oppgaver som tidligere krevde omfattende spesialkompetanse og uker med manuelt arbeid. Når en språkmodell brukes som et avansert indekserings- og synteseverktøy på et lukket korpus av offentlige styresaker:
+Det er her generativ kunstig intelligens fungerer som en demokratisk utjevner. Som Teknologirådet og NIM fremhever, gjør tilgangen til generative verktøy at enkeltpersoner kan utføre oppgaver som tidligere krevde omfattende spesialkompetanse og uker med manuelt arbeid. Når en språkmodell brukes som et avansert indekserings- og synteseverktøy på et avgrenset sett med offentlige styresaker:
 
 1. Kan borgeren på sekunder finne sammenhenger mellom et vedtak fattet for fem år siden og en budsjettpost vedtatt i dag.
 2. Kan økonomiske nøkkeltall hentes ut på tvers av en lang serie virksomhetsrapporter og stilles opp i sammenlignbare tabeller.
