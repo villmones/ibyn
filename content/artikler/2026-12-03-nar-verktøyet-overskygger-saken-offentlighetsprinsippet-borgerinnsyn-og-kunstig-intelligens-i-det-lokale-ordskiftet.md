@@ -2,7 +2,7 @@
 draft: false
 title: >-
   🔍 Når verktøyet overskygger saken: Offentlighetsprinsippet, borgerinnsyn og
-  kunstig intelligens i det lokale ordskiftet
+  kunstig intelligens i det lokale ordskiftet.
 summary: >-
   Når innbyggere og uavhengige initiativer tar i bruk kunstig intelligens til å
   systematisere offentlige dokumenter og budsjetter, oppstår det ofte en
