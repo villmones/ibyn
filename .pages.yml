@@ -26,7 +26,7 @@ content:
       - name: date
         label: Publiseringstidspunkt
         type: date
-        default: ""
+        default: NULL
         required: false
       - name: lastChangeDescriptiom
         label: Beskrivelse av endring
