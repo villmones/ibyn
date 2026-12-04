@@ -118,7 +118,7 @@ Dette er den dystre baksiden som Teknologirådet og NIM viet betydelig oppmerkso
 
 ### 🔍 B. Menneskestyrt, ikke-kommersiell saksdokumentanalyse (Kildeforankret borgerinnsyn)
 
-I den diametralt motsatte enden av skalaen finner vi uavhengige samfunnsanalyser som bruker teknologi til et avgrenset, presist formål: Å hente ut, systematisere og lese offentlige dokumenter som allerede er produsert av samfunnets egne organer.
+I den helt motsatte enden av skalaen finner vi uavhengige samfunnsanalyser som bruker teknologi til et avgrenset, presist formål: Å hente ut, systematisere og lese offentlige dokumenter som allerede er produsert av samfunnets egne organer.
 
 * Her fungerer språkmodellen ikke som en «fantasifull forfatter», men som et kognitivt regneark og et indekseringsverktøy for en menneskelig analytiker.
 * Dokumentgrunnlaget som analyseres er strengt avgrenset til offisielle styresaker, offentlige journaler, statistiske registre og lovtekster.
