@@ -31,7 +31,7 @@ content:
         type: date   
         default: NULL
         required: false 
-      - name: lastChangedDescriptiom
+      - name: lastChangedDescription
         label: Beskrivelse av endring
         type: string  
         default: ""
