@@ -1378,7 +1378,7 @@
                         <h1>${article.title}</h1>
                         ${hasDedicatedSummary ? `<p class="lead-ingress">${article.summary}</p>` : ''}
                         ${(article.date || hasLastChanged) ? `<div class="byline">🤖${article.date ? ` &bull; Publisert ${formatNorwegianDate(article.date)}` : ''}${lastChangedText}</div>` : ''}
-                        ${hasChangeDesc ? `<div class="update-notice"><strong>Endring:</strong> ${article.lastChangedDescription}</div>` : ''}
+                        ${hasChangeDesc ? `<div class="update-notice"><strong>Siste endring:</strong> ${article.lastChangedDescription}</div>` : ''}
                         
                         <div class="share-bar">
                             <span class="share-label">Del sak:</span>
