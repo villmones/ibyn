@@ -29,7 +29,7 @@ content:
       - name: lastChanged
         label: Sist endret
         type: date   
-        default: ""
+        default: NULL
         required: false 
       - name: lastChangedDescriptiom
         label: Beskrivelse av endring
