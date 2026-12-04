@@ -140,6 +140,10 @@ Er svaret ja, er debatten om hvilken digital penn forfatteren har brukt, et rent
 
 ---
 
+Les også: [NRK-kronikken «Er KI-tekster alltid dårlige?»](https://www.nrk.no/artikkel/er-ki-tekster-alltid-darlige-1534113)
+
+---
+
 ### 📚 Kildegrunnlag
 
 * **Teknologirådet og Norges institusjon for menneskerettigheter (NIM):** *«Generativ kunstig intelligens og ytringsfrihet»* (Rapport, Oslo, desember 2023).
