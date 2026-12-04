@@ -26,12 +26,13 @@ content:
       - name: date
         label: Publiseringstidspunkt
         type: date
-      - name: lastChanged
-        label: Sist endret
-        type: date
+        default: ""
+        required: false
       - name: lastChangeDescriptiom
         label: Beskrivelse av endring
         type: string  
+        default: ""
+        required: false      
       - name: body
         label: Hele artikkelen (Brødtekst)
         type: text
