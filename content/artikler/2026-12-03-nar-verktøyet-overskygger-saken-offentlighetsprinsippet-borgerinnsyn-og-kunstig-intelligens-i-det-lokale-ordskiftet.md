@@ -145,6 +145,7 @@ Dersom svaret på disse spørsmålene er ja, er debatten om hvilket verktøy ell
 
 ---
 
+
 Les også: [NRK-kronikken «Er KI-tekster alltid dårlige?»](https://www.nrk.no/artikkel/er-ki-tekster-alltid-darlige-1534113)
 
 ---
