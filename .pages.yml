@@ -23,7 +23,7 @@ content:
       - name: kicker
         label: Kicker (Kategori, f.eks. INDUSTRI eller LOKALT)
         type: string
-      - name: date
+      - name: lastChanged
         label: Publiseringstidspunkt
         type: date
         default: NULL
