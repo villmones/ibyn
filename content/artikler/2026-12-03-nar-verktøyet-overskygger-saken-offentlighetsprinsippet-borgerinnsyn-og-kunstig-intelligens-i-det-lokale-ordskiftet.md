@@ -144,11 +144,9 @@ I en moden offentlighet må en samfunnsanalyse vurderes etter sine faktiske kval
 Dersom svaret på disse spørsmålene er ja, er debatten om hvilket verktøy eller hvilken digital penn forfatteren har brukt til å bearbeide teksten, et sidespor. Demokratiet styrkes ikke ved å beskytte etablerte institusjoners informasjonsmonopol, men ved at flest mulig får innsikt i de beslutningene som former lokalsamfunnet.
 
 ---
-
-
 Les også: [NRK-kronikken «Er KI-tekster alltid dårlige?»](https://www.nrk.no/artikkel/er-ki-tekster-alltid-darlige-1534113)
-
 ---
+
 ### 📚 Kildehenvisning
 
 * **Teknologirådet og Norges institusjon for menneskerettigheter (NIM):** *«Generativ kunstig intelligens og ytringsfrihet»*. Utredning og rapport, Oslo, desember 2023\. Ansvarlige for prosjektet: Hanne Sofie Lindahl (Teknologirådet), Cecilie Hellestveit og Vidar Strømme (NIM).
