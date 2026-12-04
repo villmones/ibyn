@@ -14,6 +14,8 @@ summary: >-
 image: /images/korthuset_faller_hsyk.png
 kicker: HELSE
 date: 2026-10-24
+lastChanged: 2026-12-04
+lastChangedDescription: Lagt til styremøte HSYK 25. November
 ---
 Gjennom seks år har innbyggerne på Helgeland blitt fortalt at omstruktureringer, funksjonsflytting og nedleggelse av akuttilbud var nødvendig medisin for å sikre «faglig og økonomisk bærekraft». Da daværende helseminister Bent Høie i januar 2020 vedtok to-sykehusmodellen, lå det et premiss til grunn om at framtidens spesialisthelsetjeneste skulle reise seg gjennom milliardinvesteringer («Nye Helgelandssykehuset 2025»).
 
