@@ -238,6 +238,18 @@
             margin-bottom: 1rem;
         }
 
+        /* Subtle notice box for article change descriptions */
+        .update-notice {
+            font-family: system-ui, -apple-system, sans-serif;
+            font-size: 0.85rem;
+            color: var(--muted-color);
+            background: #f8fafc;
+            border-left: 3px solid var(--accent-color);
+            padding: 0.55rem 0.85rem;
+            margin: 0.4rem 0 1rem 0;
+            border-radius: 0 4px 4px 0;
+        }
+
         /* Clickable Headlines & Images */
         .article-link {
             color: var(--text-color);
@@ -985,7 +997,18 @@
             const frontmatterRegex = /^---\r?\n([\s\S]*?)\r?\n---\r?\n?([\s\S]*)$/;
             const match = rawText.match(frontmatterRegex);
 
-            const metadata = { slug, title: 'Uten tittel', summary: '', image: '', date: '', kicker: 'NYHETER', draft: false, body: rawText };
+            const metadata = {
+                slug,
+                title: 'Uten tittel',
+                summary: '',
+                image: '',
+                date: '',
+                lastChanged: '',
+                lastChangedDescription: '',
+                kicker: 'NYHETER',
+                draft: false,
+                body: rawText
+            };
 
             if (match) {
                 const yamlBlock = match[1];
@@ -1028,6 +1051,13 @@
             const parsed = new Date(dateStr);
             if (isNaN(parsed.getTime())) return dateStr;
             return parsed.toLocaleDateString('no-NO', { day: 'numeric', month: 'long', year: 'numeric' });
+        }
+
+        // Check if a frontmatter metadata field contains a real value (not empty or "null")
+        function hasMetaValue(val) {
+            if (!val) return false;
+            const cleaned = String(val).trim().toLowerCase();
+            return cleaned !== '' && cleaned !== 'null' && cleaned !== 'undefined';
         }
 
         function openLightbox(imgSrc) {
@@ -1331,6 +1361,11 @@
             const hasDedicatedSummary = article.summary && article.summary.trim() !== '';
             const normalizedBody = (article.body || '').replace(/\(\.\.\/images\//g, '(/images/');
 
+            // Check if the article has a lastChanged date and an optional change description
+            const hasLastChanged = hasMetaValue(article.lastChanged);
+            const hasChangeDesc = hasMetaValue(article.lastChangedDescription);
+            const lastChangedText = hasLastChanged ? ` &bull; Sist endret ${formatNorwegianDate(article.lastChanged)}` : '';
+
             const cleanShareUrl = `https://www.ibyn.no/${slug}`;
             const fbShareHref = `https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(cleanShareUrl)}`;
             const xShareHref = `https://twitter.com/intent/tweet?text=${encodeURIComponent(article.title)}&url=${encodeURIComponent(cleanShareUrl)}`;
@@ -1342,7 +1377,8 @@
                         <span class="kicker">${article.kicker || 'NYHETER'}</span>
                         <h1>${article.title}</h1>
                         ${hasDedicatedSummary ? `<p class="lead-ingress">${article.summary}</p>` : ''}
-                        ${article.date ? `<div class="byline">🤖 &bull; Publisert ${formatNorwegianDate(article.date)}</div>` : ''}
+                        ${(article.date || hasLastChanged) ? `<div class="byline">🤖${article.date ? ` &bull; Publisert ${formatNorwegianDate(article.date)}` : ''}${lastChangedText}</div>` : ''}
+                        ${hasChangeDesc ? `<div class="update-notice"><strong>Endring:</strong> ${article.lastChangedDescription}</div>` : ''}
                         
                         <div class="share-bar">
                             <span class="share-label">Del sak:</span>
