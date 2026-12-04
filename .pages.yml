@@ -26,6 +26,12 @@ content:
       - name: date
         label: Publiseringstidspunkt
         type: date
+      - name: lastChanged
+        label: Sist endret
+        type: date
+      - name: lastChangeDescriptiom
+        label: Beskrivelse av endring
+        type: string  
       - name: body
         label: Hele artikkelen (Brødtekst)
         type: text
