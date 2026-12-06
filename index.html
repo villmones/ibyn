@@ -851,7 +851,7 @@
                 <a href="https://www.hvakosterstrommen.no/i/bodo" target="_blank" rel="noopener noreferrer" class="header-widget" title="Spotpris i NO4 (uten mva) – kilde: hvakosterstrommen.no">
                     <span style="font-size: 1.4rem;">⚡</span>
                     <div class="widget-info">
-                        <span class="widget-main-text" id="power-price-now">-- øre (NO4)</span>
+                        <span class="widget-main-text"><span id="power-price-now">-- øre</span> <span style="font-weight: 400;">(NO4)</span></span>
                         <span class="widget-sub-text" id="power-price-avg">Snitt: -- øre</span>
                     </div>
                 </a>
@@ -1030,7 +1030,7 @@
                 const nowEl = document.getElementById('power-price-now');
                 const avgEl = document.getElementById('power-price-avg');
 
-                if (nowEl) nowEl.textContent = `${nowOre} øre (NO4)`;
+                if (nowEl) nowEl.textContent = `${nowOre} øre`;
                 if (avgEl) avgEl.textContent = `Snitt: ${avgOre} øre`;
             } catch (e) {
                 console.error('Error fetching NO4 power prices:', e);
