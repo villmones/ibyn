@@ -66,7 +66,7 @@
             white-space: nowrap;
         }
 
-        /* Masthead / Header with weather and flight widgets */
+        /* Masthead / Header with weather, power price, and flight widgets */
         header {
             background-color: #ffffff;
             border-bottom: 3px solid var(--text-color);
@@ -129,7 +129,7 @@
             letter-spacing: 1.5px;
         }
 
-        /* Header Widgets Container (Weather + MJF Flights) */
+        /* Header Widgets Container (Weather + NO4 Power Price + MJF Flights) */
         .header-widgets {
             position: absolute;
             right: 1rem;
@@ -139,7 +139,7 @@
             gap: 0.6rem;
         }
 
-        /* Widgets (Weather & Flights) */
+        /* Widgets (Weather, Power Price & Flights) */
         .header-widget {
             display: flex;
             align-items: center;
@@ -169,6 +169,7 @@
         .widget-main-text {
             font-weight: 700;
             font-size: 0.95rem;
+            white-space: nowrap;
         }
 
         .widget-sub-text {
@@ -176,6 +177,7 @@
             color: var(--muted-color);
             text-transform: uppercase;
             letter-spacing: 0.5px;
+            white-space: nowrap;
         }
 
         /* Category Navigation Bar - Left aligned */
@@ -739,19 +741,23 @@
             margin-top: 3rem;
         }
 
-        @media (max-width: 900px) {
-            .articles-grid {
-                grid-template-columns: repeat(2, 1fr);
-            }
-            .lead-story {
-                grid-column: span 2; /* Lead story spans both columns on tablet */
-            }
+        /* Wrap header widgets below masthead before colliding with subtitle */
+        @media (max-width: 1080px) {
             .header-widgets {
                 position: static;
                 margin-top: 0.8rem;
                 width: 100%;
                 justify-content: flex-start;
                 flex-wrap: wrap;
+            }
+        }
+
+        @media (max-width: 900px) {
+            .articles-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            .lead-story {
+                grid-column: span 2; /* Lead story spans both columns on tablet */
             }
         }
 
@@ -830,10 +836,10 @@
                 <a href="/ai.html" class="cat-link" style="text-decoration: none;display:none;">Helsearkiv (KI)</a>
             </nav>
 
-            <!-- Header Widgets (Weather + MJF Flights) -->
+            <!-- Header Widgets (Weather + NO4 Power Price + MJF Flights) -->
             <div class="header-widgets">
                 <!-- Yr Weather Widget for Mosjøen -->
-                <a href="https://www.yr.no/nb/værvarsel/daglig-tabell/1-252958/Norge/Nordland/Vefsn/Mosjøen" target="_blank" class="header-widget" title="Se fullt værvarsel på Yr.no for Mosjøen">
+                <a href="https://www.yr.no/nb/værvarsel/daglig-tabell/1-252958/Norge/Nordland/Vefsn/Mosjøen" target="_blank" rel="noopener noreferrer" class="header-widget" title="Se fullt værvarsel på Yr.no for Mosjøen">
                     <span style="font-size: 1.4rem;" id="weather-emoji">⛅</span>
                     <div class="widget-info">
                         <span class="widget-main-text" id="yr-weather-temp">--°C</span>
@@ -841,8 +847,17 @@
                     </div>
                 </a>
 
+                <!-- NO4 Electricity Spot Price Widget -->
+                <a href="https://www.hvakosterstrommen.no/strompriser" target="_blank" rel="noopener noreferrer" class="header-widget" title="Spotpris i NO4 (uten mva) – kilde: hvakosterstrommen.no">
+                    <span style="font-size: 1.4rem;">⚡</span>
+                    <div class="widget-info">
+                        <span class="widget-main-text" id="power-price-now">-- øre</span>
+                        <span class="widget-sub-text" id="power-price-avg">Snitt: -- øre</span>
+                    </div>
+                </a>
+
                 <!-- Avinor Flight Widget for Kjærstad (MJF) -->
-                <a href="https://www.avinor.no/flyplass/mosjoen/flytider/#arrival" target="_blank" class="header-widget" title="Se live ankomster og avganger på Avinor.no for Mosjøen lufthavn, Kjærstad">
+                <a href="https://www.avinor.no/flyplass/mosjoen/flytider/#arrival" target="_blank" rel="noopener noreferrer" class="header-widget" title="Se live ankomster og avganger på Avinor.no for Mosjøen lufthavn, Kjærstad">
                     <span style="font-size: 1.4rem;">✈️</span>
                     <div class="widget-info">
                         <span class="widget-main-text">MJF</span>
@@ -893,6 +908,7 @@
             document.addEventListener('DOMContentLoaded', () => {
                 updatePaperDateline();
                 fetchWeather();
+                fetchPowerPriceNO4();
                 const catNav = document.getElementById('category-nav');
                 if (catNav) catNav.style.display = 'none';
                 
@@ -971,6 +987,53 @@
                 }
             } catch (e) {
                 console.error('Error fetching weather data:', e);
+            }
+        }
+
+        // Fetch today's NO4 electricity spot prices (current price and daily average)
+        async function fetchPowerPriceNO4() {
+            try {
+                // Resolve current date in Norwegian time (Europe/Oslo)
+                const now = new Date();
+                const osloDate = new Intl.DateTimeFormat('en-CA', {
+                    timeZone: 'Europe/Oslo',
+                    year: 'numeric',
+                    month: '2-digit',
+                    day: '2-digit'
+                }).format(now); // Format: YYYY-MM-DD
+
+                const [year, month, day] = osloDate.split('-');
+                const url = `https://www.hvakosterstrommen.no/api/v1/prices/${year}/${month}-${day}_NO4.json`;
+
+                const res = await fetch(url);
+                if (!res.ok) return;
+                const prices = await res.json();
+
+                if (!Array.isArray(prices) || prices.length === 0) return;
+
+                // Match the active price slot against the current timestamp (supports both 1h and 15m slots)
+                const nowMs = now.getTime();
+                const currentSlot = prices.find(p => {
+                    const start = new Date(p.time_start).getTime();
+                    const end = new Date(p.time_end).getTime();
+                    return nowMs >= start && nowMs < end;
+                }) || prices[0];
+
+                // Calculate today's arithmetic average price
+                const sumNok = prices.reduce((acc, p) => acc + p.NOK_per_kWh, 0);
+                const avgNok = sumNok / prices.length;
+
+                // Convert NOK/kWh to øre/kWh (NO4 is exempt from VAT)
+                const nowOre = Math.round(currentSlot.NOK_per_kWh * 100);
+                const avgOre = Math.round(avgNok * 100);
+
+                const nowEl = document.getElementById('power-price-now');
+                const avgEl = document.getElementById('power-price-avg');
+
+                if (nowEl) nowEl.textContent = `${nowOre} øre`;
+                if (avgEl) avgEl.textContent = `Snitt: ${avgOre} øre`;
+            } catch (e) {
+                console.error('Error fetching NO4 power prices:', e);
             }
         }
 
@@ -1615,9 +1678,11 @@
             updatePaperDateline();
             loadArticles();
             fetchWeather();
+            fetchPowerPriceNO4();
 
             setInterval(() => {
                 fetchWeather();
+                fetchPowerPriceNO4();
                 updatePaperDateline();
             }, 15 * 60 * 1000);
         });
