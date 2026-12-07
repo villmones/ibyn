@@ -18,9 +18,9 @@ Det snur årsak og virkning på hodet. Innbyggerne på Helgeland fant ikke opp h
 
 > **Kort fortalt**
 
-* **Staten lager spillereglene:** Helseforetaksmodellen, stramme budsjetter og flyruteanbud setter byene på Helgeland opp mot hverandre – ikke lokal uvilje.
-* **Ensidig samling mot nord:** Bedre veier brukes som argument for å flytte pasienter og flyruter til Mo i Rana, selv om Sør-Helgeland vokser og Rana mister folk.
-* **Kommunene får regningen:** Når sykehuset kutter og skyver oppgaver over på kommunene, øker faren for pasientflukt, fraflytting og personellmangel i hele regionen.
+>* **Staten lager spillereglene:** Helseforetaksmodellen, stramme budsjetter og flyruteanbud setter byene på Helgeland opp mot hverandre – ikke lokal uvilje.
+>* **Ensidig samling mot nord:** Bedre veier brukes som argument for å flytte pasienter og flyruter til Mo i Rana, selv om Sør-Helgeland vokser og Rana mister folk.
+>* **Kommunene får regningen:** Når sykehuset kutter og skyver oppgaver over på kommunene, øker faren for pasientflukt, fraflytting og personellmangel i hele regionen.
 
 ---
 
