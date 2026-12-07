@@ -94,7 +94,7 @@ Mens byene kappes om å samle inn penger, må sykehusets eget driftsbudsjett bet
 
 ## 4\. Vedtakene som sprakk i møte med virkeligheten
 
-Også sykehusstrukturen ble styrt inn i en blindgate av statlige kompromisser. I januar 2020 vedtok helseminister Bent Høie en **to-sykehusmodell** i Mo i Rana og «Sandnessjøen og omegn» – uten friske penger til å bygge to nye sykehus. De to ordene «og omegn» utløste fire år med bitter tomtestrid mellom Sandnessjøen sentrum og Tovåsen i Leirfjord.
+Også sykehusstrukturen ble styrt inn i en blindgate av statlige kompromisser. I januar 2020 vedtok helseminister Bent Høie en **to-sykehusmodell** i Mo i Rana og «Sandnessjøen og omegn» – i sør lå det i vedtaket et nytt bygg, men uten friske penger til å bygge sykehus. De to ordene «og omegn» utløste fire år med bitter tomtestrid mellom Sandnessjøen sentrum og Tovåsen i Leirfjord.
 
 Da den nye oppgavefordelingen ble vedtatt i januar 2025, ble pasientene forsøkt styrt med regneark. Innbyggerne i Vefsn ble lagt til Mo i Rana for indremedisin, selv om styreflertallet opprinnelig ville legge Vefsn til Sandnessjøen. Daværende styreleder tok dissens mot sitt eget flertall og viste til statens krav om å holde investeringene nede.
 
