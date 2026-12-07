@@ -110,7 +110,7 @@ En ny ambulansestasjon i Mosjøen ble vedtatt i februar 2023, lagt på is samme 
 
 Når sykehuset kutter, veltes kostnadene over på kommunene. Folkehelseinstituttet (FHI) dokumenterer i 2026 at lengre sykehusavstander øker presset på kommunehelsetjenesten.
 
-Samtidig går helseforetaket direkte imot statens eget Helsereformutvalg i **NOU 2026: 12**, som anbefaler at helseforetakene skal drive legevaktsentralene. Likevel sa Helgelandssykehuset opp avtalen om den regionale legevaktsentralen i Sandnessjøen for 11 kommuner fra mars 2027\. Grunnen var å spare bemanning i egen klinikk. Regningen for å pynte på sykehusets budsjett havner hos kommunene, som får dyrere legevakt og en mer oppsplittet tjeneste.
+Samtidig går helseforetaket direkte imot statens eget Helsereformutvalg i **NOU 2026: 12**, som anbefaler at helseforetakene skal drive legevaktsentralene. Likevel sa Helgelandssykehuset opp avtalen om den regionale legevaktsentralen i Sandnessjøen for 11 kommuner fra mars 2027\. Grunnen var å spare  utgifter i foretaket. Regningen for å pynte på sykehusets budsjett havner hos kommunene, som får dyrere legevakt og en mer oppsplittet tjeneste.
 
 ---
 
