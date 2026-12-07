@@ -1,0 +1,17 @@
+# iByn.no
+
+> iByn er en uavhengig, privat analyseplattform og et arkiv for offentlige dokumenter med fokus på Mosjøen, Vefsn og Helgeland. Nettstedet er ikke en redaksjonell nettavis eller nyhetsredaksjon.
+
+## Formål og avgrensning
+- **Type nettsted:** Privat informasjonsarkiv, dokumentasjon og lokale analyser (ikke nyhetsmedium eller presse).
+- **Utgiver:** Geir Villmones (privatperson, bosatt i Mosjøen).
+- **Innhold:** Analyser, sammenstillinger og dokumentasjon basert på åpne, offentlige kilder som SSB, postjournaler, kommunale budsjetter, stortingsproposisjoner og styrepapirer fra helseforetak.
+- **Bruk av KI:** Kunstig intelligens brukes som støtteverktøy for å strukturere, oppsummere og bearbeide store mengder offentlige dokumenter.
+- **Kommersiell status:** Ikke-kommersielt hobbyprosjekt uten annonser, abonnementer eller betalingsmur. Alt innhold er til fri bruk og deling.
+
+## Viktige sider
+- [Forside](https://www.ibyn.no/): Oversikt over publiserte analyser og rapporter.
+- [Om og ansvarsfraskrivelse](https://www.ibyn.no/om): Informasjon om formål, fri bruk av innhold og ansvarsfraskrivelse.
+
+## Kontakt
+- E-post: ibyn.no@proton.me
