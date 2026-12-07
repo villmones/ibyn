@@ -98,7 +98,7 @@ Også sykehusstrukturen ble styrt inn i en blindgate av statlige kompromisser. I
 
 Da den nye oppgavefordelingen ble vedtatt i januar 2025, ble pasientene forsøkt styrt med regneark. Innbyggerne i Vefsn ble lagt til Mo i Rana for indremedisin, selv om styreflertallet opprinnelig ville legge Vefsn til Sandnessjøen. Daværende styreleder tok dissens mot sitt eget flertall og viste til statens krav om å holde investeringene nede.
 
-Ledelsen regnet med at Vefsn-pasientene ville gi Mo i Rana en høy inntektsindeks på 1,30\. Høsten 2026 viste tallene at indeksen i stedet falt til 1,17 og Helgelandssykehuset tapte over **13 millioner kroner** i statlige inntekter.\. 
+Ledelsen regnet med at Vefsn-pasientene ville gi Mo i Rana en høy inntektsindeks på 1,30\. Høsten 2026 viste tallene at indeksen i stedet falt til 1,17 og Helgelandssykehuset tapte over **13 millioner kroner** i statlige inntekter.\
 
 ---
 
