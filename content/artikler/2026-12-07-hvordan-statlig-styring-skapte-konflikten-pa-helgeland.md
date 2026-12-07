@@ -4,8 +4,10 @@ title: Hvordan statlig styring skapte konflikten på Helgeland.
 summary: >-
   I over tjue år har folk på Helgeland fått skylden for å krangle om sykehus og
   offentlige penger. Leser man vedtakene, budsjettene og statens egne rapporter,
-  ser man noe helt annet. Staten selv har laget spillereglene. Staten har fattet
-  halvveise vedtak og skjøvet regningen over på kommunene.
+  ser man noe helt annet. 
+
+  Staten selv har laget spillereglene. Staten har fattet halvveise vedtak og
+  skjøvet regningen over på kommunene.
 kicker: SAMFUNN
 date: 2026-12-07
 ---
@@ -29,7 +31,7 @@ Statens politikk for Nord-Norge bygger ofte på en tro på sterke vekstsentre, s
 
 Nordland fylkeskommune og regionforskere ved NIBR slår fast at fylket har en flerkjernet struktur uten storbyer, der Mo i Rana, Mosjøen, Sandnessjøen og Brønnøysund er regionsentre med ansvar for hvert sitt omland. Forskningen advarer mot å tappe mindre byer for funksjoner og arbeidsplasser. Det skaper ikke vekst. Det svekker hele regionen.
 
-Når staten bygger ned sykehus eller flytilbud i Mosjøen og Sandnessjøen, flytter ikke fagfolk og barnefamilier automatisk ni mil nordover til Mo i Rana. Når folk først må bryte opp fra hjem, jobb og nettverk, velger mange heller å ta steget helt ut av regionen – til **Trondheim eller Oslo** – fremfor å flytte til en naboby som møter mange av de samme distriktsutfordringene.
+Når staten bygger ned sykehus eller flytilbud i Mosjøen og Sandnessjøen, flytter ikke fagfolk og barnefamilier ni mil nordover til Mo i Rana. Når folk først må bryte opp fra hjem, familie og nettverk, tar mange heller steget helt ut av regionen til storbyer som **Trondheim eller Oslo** fremfor å flytte til en naboby som møter mange av de samme distriktsutfordringene.
 
 Tallene fra sykehusstriden og statlige utflyttinger viser dette tydelig:
 
@@ -89,9 +91,7 @@ Mens byene kappes om å samle inn penger, må sykehusets eget driftsbudsjett bet
 
 ## 4\. Vedtakene som sprakk i møte med virkeligheten
 
-Også sykehusstrukturen ble styrt inn i en blindgate av statlige kompromisser. Før vedtaket i 2020 anbefalte både Oslo Economics og en ekstern ressursgruppe **ett stort akuttsykehus** – i enten Mo i Rana eller Sandnessjøen. Ressursgruppen advarte direkte mot å legge sykehuset mellom byene.
-
-Helseminister Bent Høie satte fagrådene til side i januar 2020\. Han vedtok en **to-sykehusmodell** i Mo i Rana og «Sandnessjøen og omegn» – uten friske penger til to nye sykehus. De to ordene «og omegn» utløste fire år med bitter tomtestrid mellom Sandnessjøen sentrum og Tovåsen i Leirfjord, akkurat det ressursgruppen hadde frarådet.
+Også sykehusstrukturen ble styrt inn i en blindgate av statlige kompromisser. I januar 2020 vedtok helseminister Bent Høie en **to-sykehusmodell** i Mo i Rana og «Sandnessjøen og omegn» – uten friske penger til å bygge to nye sykehus. De to ordene «og omegn» utløste fire år med bitter tomtestrid mellom Sandnessjøen sentrum og Tovåsen i Leirfjord.
 
 Da den nye oppgavefordelingen ble vedtatt i januar 2025, ble pasientene forsøkt styrt med regneark. Innbyggerne i Vefsn ble lagt til Mo i Rana for indremedisin, selv om styreflertallet opprinnelig ville legge Vefsn til Sandnessjøen. Daværende styreleder tok dissens mot sitt eget flertall og viste til statens krav om å holde investeringene nede.
 
@@ -135,7 +135,7 @@ Kommunal- og distriktsdepartementet peker på at **Nordland er det eneste fylket
 
 ## 7\. Staten må rydde opp i sitt eget system
 
-Det som nå skjer i helsevesenet og luftfarten, føyer seg inn i over 20 år med statlige strukturreformer som har skapt uro og splittelse på Helgeland – fra helseforetaksreformen i 2002 og kommunereformen til striden om sentralisering av studietilbud ved Nord universitet.
+Det som nå skjer i helsevesenet og luftfarten, føyer seg inn i over 20 år med statlige strukturreformer som har skapt uro og splittelse på Helgeland – fra helseforetaksreformen i 2002 til striden om sentralisering av studietilbud ved Nord universitet.
 
 Staten har tidligere vist at den kan ta ansvar når den vil. Da Norsk Jernverk ble lagt ned på slutten av 1980-tallet, opprettet staten 975 nye statlige arbeidsplasser i Mo i Rana. Men da Leirfjord kommune i 2017 spurte om statens retningslinjer for arbeidsplasser også gjaldt for sykehusene, svarte daværende kommunalminister Jan Tore Sanner kontant nei.
 
@@ -146,6 +146,6 @@ Staten har tidligere vist at den kan ta ansvar når den vil. Da Norsk Jernverk b
 ### Kildegrunnlag
 
 * **Regionalpolitikk og befolkning:** Nordland fylkeskommune (*Regional plan for by- og regionsenterpolitikk 2017–2025*); NIBR-rapport 2021:2; Kommunal- og distriktsdepartementet (*Regionale utviklingstrekk 2025*); Telemarksforsking (Rapport 913, 2025 og arbeidskraftkartlegging 2025/2026); Rana kommunes kommuneplan; SSB kvartalsvis befolkningsstatistikk (2022–3\. kvartal 2026); SSB befolkningsframskrivinger (tabell 14746, hovedalternativet MMMM, 2026–2040–2050).
-* **Sykehus og helse:** Foretaksmøteprotokoll 27\. januar 2020 og mars 2025; styresaker i Helgelandssykehuset HF (2019–november 2026, inkludert MultiMap-analysen, virksomhetsrapporter, operasjonsrobot og bærekraftsprogram 2027); Oslo Economics (oktober 2018); Ekstern ressursgruppe (mars 2019); FHI (*Tilgang til likeverdige kommunale tjenester*, 2026); NOU 2026: 12 *«Én helsetjeneste»*; *Forventet mangel på helsepersonell fram mot 2040*; Nordland fylkesting (FT-sak 194/2019, inkl. Menon Economics); brev fra Leirfjord kommune og svar fra Jan Tore Sanner (2017).
+* **Sykehus og helse:** Foretaksmøteprotokoll 27\. januar 2020 og mars 2025; styresaker i Helgelandssykehuset HF (2019–november 2026, inkludert MultiMap-analysen, virksomhetsrapporter, operasjonsrobot og bærekraftsprogram 2027); Oslo Economics (oktober 2018); FHI (*Tilgang til likeverdige kommunale tjenester*, 2026); NOU 2026: 12 *«Én helsetjeneste»*; *Forventet mangel på helsepersonell fram mot 2040*; Nordland fylkesting (FT-sak 194/2019, inkl. Menon Economics); brev fra Leirfjord kommune og svar fra Jan Tore Sanner (2017).
 * **Samferdsel og beredskap:** Vefsn kommunale planer (157 km ny E6 2009–2025); Stortingsproposisjoner for Mo i Rana lufthavn (NTP 2018–2029, Prop. 193 S, Prop. 118 S) og Avinors kostnadsoppdatering (november 2026); Oslo Economics, Norconsult og Gravity Consult (*Forslag til offentlige kjøp av flyruter i Nord-Norge*, september 2026); Risk Intelligence (*Military Mobility in the Northern Nordics*, 2026, for Kvarkenrådet, MidtSkandia og Fellesrådet for Trøndelag, Jämtland og Härjedalen).
 * **Nyhetsdekning (november–desember 2026):** Helgelendingen, Rana Blad og iSandnessjøen om intensivkutt i Mo i Rana og robotstriden.
