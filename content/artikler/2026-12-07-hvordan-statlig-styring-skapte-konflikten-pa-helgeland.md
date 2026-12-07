@@ -9,8 +9,6 @@ summary: >-
 kicker: SAMFUNN
 date: 2026-12-07
 ---
-
-
 Rikspolitikere og helsetopper kaller det gjerne «nabofeider» og «lokaliseringsstrid». Inntrykket er at småbyene på Helgeland ikke klarer å samarbeide.
 
 Det snur årsak og virkning på hodet. Innbyggerne på Helgeland fant ikke opp helseforetaksmodellen, stramme sykehusbudsjetter eller flyruteanbud som setter byer opp mot hverandre. Alt dette er vedtatt i Oslo og Bodø. Resultatet er en evig kamp om smuler, der frykten for å bli sittende igjen med svarteper ødelegger for hele regionen.
