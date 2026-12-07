@@ -291,8 +291,10 @@
 
         .lead-story img {
             width: 100%;
-            height: 320px;
+            aspect-ratio: 16 / 9;
+            height: auto;
             object-fit: cover;
+            object-position: center top;
             display: block;
             border-bottom: 1px solid var(--border-color);
         }
@@ -329,8 +331,10 @@
 
         .news-card img {
             width: 100%;
-            height: 195px;
+            aspect-ratio: 16 / 9;
+            height: auto;
             object-fit: cover;
+            object-position: center top;
             display: block;
             border-bottom: 1px solid var(--border-color);
         }
@@ -808,9 +812,6 @@
             }
             .lead-story {
                 grid-column: span 1; /* Single column top-to-bottom on mobile */
-            }
-            .lead-story img {
-                height: 220px;
             }
         }
     </style>
