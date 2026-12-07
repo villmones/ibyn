@@ -98,7 +98,7 @@ Også sykehusstrukturen ble styrt inn i en blindgate av statlige kompromisser. I
 
 Da den nye oppgavefordelingen ble vedtatt i januar 2025, ble pasientene forsøkt styrt med regneark. Innbyggerne i Vefsn ble lagt til Mo i Rana for indremedisin, selv om styreflertallet opprinnelig ville legge Vefsn til Sandnessjøen. Daværende styreleder tok dissens mot sitt eget flertall og viste til statens krav om å holde investeringene nede.
 
-Ledelsen regnet med at Vefsn-pasientene ville gi Mo i Rana en høy inntektsindeks på 1,30\. Høsten 2026 viste tallene at indeksen i stedet falt til 1,17\. Mange pasienter fra Sør-Helgeland valgte Sykehuset Namsos i Trøndelag, og Helgelandssykehuset tapte over **13 millioner kroner** i statlige inntekter.
+Ledelsen regnet med at Vefsn-pasientene ville gi Mo i Rana en høy inntektsindeks på 1,30\. Høsten 2026 viste tallene at indeksen i stedet falt til 1,17 og Helgelandssykehuset tapte over **13 millioner kroner** i statlige inntekter.\. 
 
 ---
 
@@ -118,8 +118,8 @@ Samtidig går helseforetaket direkte imot statens eget Helsereformutvalg i **NOU
 
 Hva skjer med Helgeland om tjue år hvis både akuttsykehus og flytilbud samles i Mo i Rana? Offentlige prognoser og utredninger peker på tre tydelige konsekvenser:
 
-* **Sør-Helgeland glir videre sørover:** Helgelandssykehusets egne styredokumenter fra 2020 slår fast at et akuttsykehus i Mo i Rana gir kommunene på Sør-Helgeland **over 165 kilometer reisevei**. Når både sykehusfunksjoner og flyruter svekkes i sør, mister byene arbeidsplassene som holder to-karrierefamilier i regionen. Resultatet er økt pasientflukt til Namsos og økt utflytting til Trøndelag og Oslo.
-* **Selv sykehuset i nord blir sårbart:** I 2019 la sykehusutredningene til grunn at Helgeland ville vokse til rundt **80 600–81 300 innbyggere i 2040**. SSBs nyeste framskriving (tabell 14746, hovedalternativet MMMM) viser det motsatte: I de 17 kommunene i Helgelandssykehusets område ventes folketallet å falle fra **76 539 i 2026 til 73 888 i 2040** (−3,5 prosent) – og videre til **71 984 i 2050** (−6,0 prosent). Dermed krymper regionen godt under grensen på 60 000–80 000 innbyggere fra Nasjonal helse- og sykehusplan før pasientlekkasjen til Namsos er trukket fra.
+* **Sør-Helgeland glir videre sørover:** Helgelandssykehusets egne styredokumenter fra 2020 slår fast at et akuttsykehus i Mo i Rana gir kommunene på Sør-Helgeland **over 165 kilometer reisevei**. Når både sykehusfunksjoner og flyruter svekkes i sør, mister byene arbeidsplassene som holder to-karrierefamilier i regionen. Resultatet er økt pasientflukt og økt utflytting til Trøndelag og Oslo.
+* **Selv sykehuset i nord blir sårbart:** I 2019 la sykehusutredningene til grunn at Helgeland ville vokse til rundt **80 600–81 300 innbyggere i 2040**. SSBs nyeste framskriving (tabell 14746, hovedalternativet MMMM) viser det motsatte: I de 17 kommunene i Helgelandssykehusets område ventes folketallet å falle fra **76 539 i 2026 til 73 888 i 2040** (−3,5 prosent) – og videre til **71 984 i 2050** (−6,0 prosent). Dermed krymper regionen godt under grensen på 60 000–80 000 innbyggere fra Nasjonal helse- og sykehusplan før pasientlekkasjen er trukket fra.
 * **Eldrebølgen treffer mens arbeidsstyrken krymper:** De oppdaterte SSB-tallene fra 2026 viser at gruppen i yrkesaktiv alder (20–66 år) faller kraftig i alle tre sykehuskommunene fram mot 2040, samtidig som antallet over 67 år øker med rundt en fjerdedel.
 
 Den oppdaterte SSB-framskrivingen (2026–2040) fordeler seg slik på de tre sykehusbyene:
