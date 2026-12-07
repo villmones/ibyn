@@ -8,6 +8,7 @@ summary: >-
 
   Staten selv har laget spillereglene. Staten har fattet halvveise vedtak og
   skjøvet regningen over på kommunene.
+image: /images/statens_styring_helgeland.png
 kicker: SAMFUNN
 date: 2026-12-07
 ---
@@ -135,7 +136,7 @@ Kommunal- og distriktsdepartementet peker på at **Nordland er det eneste fylket
 
 ## 7\. Staten må rydde opp i sitt eget system
 
-Det som nå skjer i helsevesenet og luftfarten, føyer seg inn i over 20 år med statlige strukturreformer som har skapt uro og splittelse på Helgeland – fra helseforetaksreformen i 2002 til striden om sentralisering av studietilbud ved Nord universitet.
+Det som nå skjer i helsevesenet og luftfarten, føyer seg inn i over 20 år med statlige strukturreformer som har skapt uro og splittelse på Helgeland.
 
 Staten har tidligere vist at den kan ta ansvar når den vil. Da Norsk Jernverk ble lagt ned på slutten av 1980-tallet, opprettet staten 975 nye statlige arbeidsplasser i Mo i Rana. Men da Leirfjord kommune i 2017 spurte om statens retningslinjer for arbeidsplasser også gjaldt for sykehusene, svarte daværende kommunalminister Jan Tore Sanner kontant nei.
 
