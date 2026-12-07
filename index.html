@@ -4,7 +4,8 @@
     <meta charset="UTF-8">
     <!-- Open Graph / Facebook Meta Tags -->
     <meta property="og:title" content="iByn – Lokal analyse med fokus på Mosjøen og Vefsn">
-    <meta property="og:description" content="Lokal analyse med fokus på Mosjøen og Vefsn.">
+    <meta name="description" content="iByn er en uavhengig analyseplattform og et dokumentarkiv med fokus på Mosjøen og Vefsn – ikke en redaksjonell nettavis.">
+    <meta property="og:description" content="iByn er en uavhengig analyseplattform og et dokumentarkiv med fokus på Mosjøen og Vefsn – ikke en redaksjonell nettavis.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://www.ibyn.no/">
     <meta property="og:image" content="https://www.ibyn.no/images/ibyn-logo.png">
@@ -14,6 +15,32 @@
     <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
     <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
     <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+    <!-- Structured Data (Schema.org) defining iByn as an independent analysis platform and document archive, not a news media organization -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "name": "iByn",
+      "url": "https://www.ibyn.no/",
+      "description": "Uavhengig analyseplattform og arkiv for offentlige dokumenter med fokus på Mosjøen og Vefsn. Ikke en redaksjonell nettavis.",
+      "inLanguage": "nb-NO",
+      "publisher": {
+        "@type": "ArchiveOrganization",
+        "name": "iByn",
+        "url": "https://www.ibyn.no/",
+        "founder": {
+          "@type": "Person",
+          "name": "Geir Villmones"
+        },
+        "email": "mailto:ibyn.no@proton.me",
+        "areaServed": {
+          "@type": "AdministrativeArea",
+          "name": "Mosjøen og Vefsn, Nordland"
+        }
+      }
+    }
+    </script>
+    <script id="dynamic-report-jsonld" type="application/ld+json"></script>
     <!-- Include Marked.js to parse Markdown content into HTML -->
     <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
     <style>
@@ -218,6 +245,19 @@
             max-width: 1140px;
             margin: 2rem auto;
             padding: 0 1rem;
+        }
+
+        /* Visible frontpage disclaimer clarifying platform purpose */
+        .platform-intro {
+            font-family: system-ui, -apple-system, sans-serif;
+            font-size: 0.88rem;
+            color: var(--muted-color);
+            background: #ffffff;
+            border: 1px solid var(--border-color);
+            border-left: 3px solid var(--text-color);
+            padding: 0.65rem 1rem;
+            margin-bottom: 1.4rem;
+            line-height: 1.45;
         }
 
         /* Kicker / Category Badge */
@@ -779,7 +819,7 @@
             }
 
             /* Make cards span edge-to-edge without side borders */
-            .lead-story, .news-card, .full-article {
+            .lead-story, .news-card, .full-article, .platform-intro {
                 border-left: none;
                 border-right: none;
             }
@@ -872,8 +912,9 @@
     <main>
         <!-- FRONTPAGE VIEW -->
         <div id="frontpage-view">
+            <p class="platform-intro"><strong>iByn</strong> er en uavhengig analyseplattform og et arkiv for offentlige dokumenter med fokus på Mosjøen og Vefsn – ikke en redaksjonell nettavis.</p>
             <div id="newspaper-frontpage">
-                <div class="loading-state" style="text-align: center; padding: 3rem;">Henter siste saker...</div>
+                <div class="loading-state" style="text-align: center; padding: 3rem;">Henter siste analyser...</div>
             </div>
         </div>
 
@@ -1069,7 +1110,7 @@
                 date: '',
                 lastChanged: '',
                 lastChangedDescription: '',
-                kicker: 'NYHETER',
+                kicker: 'ANALYSE',
                 draft: false,
                 body: rawText
             };
@@ -1203,7 +1244,7 @@
 
         function renderCategoryNav() {
             const navContainer = document.getElementById('category-nav');
-            const kickers = [...new Set(allArticles.map(a => (a.kicker || 'NYHETER').toUpperCase()))];
+            const kickers = [...new Set(allArticles.map(a => (a.kicker || 'ANALYSE').toUpperCase()))];
             
             let html = `<button class="cat-link ${currentCategory === 'ALL' ? 'active' : ''}" onclick="filterCategory('ALL')">Alle</button>`;
             kickers.forEach(k => {
@@ -1241,7 +1282,7 @@
                     ${imgUrl ? `<a href="${targetUrl}" ${targetAttr} class="image-link"><img src="${imgUrl}" alt="${art.title}" loading="lazy"></a>` : ''}
                     <div class="news-card-content">
                         <div>
-                            <span class="kicker">${art.kicker || 'NYHETER'}</span>
+                            <span class="kicker">${art.kicker || 'ANALYSE'}</span>
                             <h2><a href="${targetUrl}" ${targetAttr} class="article-link">${art.title}${icon}</a></h2>
                             ${summaryText ? `<p class="ingress">${summaryText}</p>` : ''}
                         </div>
@@ -1258,13 +1299,13 @@
 
             let filtered = allArticles;
             if (currentCategory !== 'ALL') {
-                filtered = allArticles.filter(a => (a.kicker || 'NYHETER').toUpperCase() === currentCategory);
+                filtered = allArticles.filter(a => (a.kicker || 'ANALYSE').toUpperCase() === currentCategory);
             }
 
             const displayArticles = filtered.slice(0, MAX_FRONTPAGE_ARTICLES);
 
             if (displayArticles.length === 0) {
-                frontpageContainer.innerHTML = '<p style="text-align:center; padding: 2rem;">Ingen artikler funnet i denne kategorien.</p>';
+                frontpageContainer.innerHTML = '<p style="text-align:center; padding: 2rem;">Ingen analyser funnet i denne kategorien.</p>';
                 return;
             }
 
@@ -1294,7 +1335,7 @@
 
             let infoNotice = '';
             if (filtered.length > MAX_FRONTPAGE_ARTICLES && currentCategory === 'ALL') {
-                infoNotice = `<p style="text-align:center; font-size:0.85rem; color:var(--muted-color); margin-top:2rem; font-family:system-ui, sans-serif;">Viser de ${MAX_FRONTPAGE_ARTICLES} nyeste sakene på forsiden (av totalt ${filtered.length} publiserte).</p>`;
+                infoNotice = `<p style="text-align:center; font-size:0.85rem; color:var(--muted-color); margin-top:2rem; font-family:system-ui, sans-serif;">Viser de ${MAX_FRONTPAGE_ARTICLES} nyeste analysene på forsiden (av totalt ${filtered.length} publiserte).</p>`;
             }
 
             // Place leadHtml and remaining cards inside the exact same grid for identical spacing
@@ -1409,6 +1450,40 @@
             `;
         }
 
+        // Update dynamic Schema.org Report JSON-LD for individual analyses
+        function updateReportSchema(article) {
+            const scriptEl = document.getElementById('dynamic-report-jsonld');
+            if (!scriptEl) return;
+            if (!article) {
+                scriptEl.textContent = '';
+                return;
+            }
+            const reportData = {
+                "@context": "https://schema.org",
+                "@type": "Report",
+                "headline": article.title,
+                "description": getSummary(article),
+                "url": `https://www.ibyn.no/${encodeURIComponent(article.slug)}`,
+                "inLanguage": "nb-NO",
+                "author": {
+                    "@type": "Person",
+                    "name": "Geir Villmones"
+                },
+                "publisher": {
+                    "@type": "ArchiveOrganization",
+                    "name": "iByn",
+                    "url": "https://www.ibyn.no/"
+                }
+            };
+            if (article.date) reportData.datePublished = article.date;
+            if (hasMetaValue(article.lastChanged)) reportData.dateModified = article.lastChanged;
+            if (article.image) {
+                const img = resolveImageUrl(article.image);
+                reportData.image = img.startsWith('http') ? img : `https://www.ibyn.no${img}`;
+            }
+            scriptEl.textContent = JSON.stringify(reportData);
+        }
+
         // Render full single article view
         function renderSingleArticle(slug, articleObj = null) {
             const article = articleObj || allArticles.find(a => a.slug === slug);
@@ -1438,14 +1513,14 @@
                 <article class="full-article">
                     ${imgUrl ? `<img src="${imgUrl}" alt="${article.title}" class="full-article-hero" fetchpriority="high">` : ''}
                     <div class="full-article-inner">
-                        <span class="kicker">${article.kicker || 'NYHETER'}</span>
+                        <span class="kicker">${article.kicker || 'ANALYSE'}</span>
                         <h1>${article.title}</h1>
                         ${hasDedicatedSummary ? `<p class="lead-ingress">${article.summary}</p>` : ''}
                         ${(article.date || hasLastChanged) ? `<div class="byline">🤖${article.date ? ` &bull; Publisert ${formatNorwegianDate(article.date)}` : ''}${lastChangedText}</div>` : ''}
                         ${hasChangeDesc ? `<div class="update-notice"><strong>Siste endring:</strong> ${article.lastChangedDescription}</div>` : ''}
                         
                         <div class="share-bar">
-                            <span class="share-label">Del sak:</span>
+                            <span class="share-label">Del analyse:</span>
                             <a href="${fbShareHref}" target="_blank" rel="noopener noreferrer" class="share-btn fb" title="Del på Facebook">
                                 <svg viewBox="0 0 24 24"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
                             </a>
@@ -1464,6 +1539,7 @@
             `;
             setupImageZoom();
             enhanceMarkdownTables(fullContainer);
+            updateReportSchema(article);
         }
 
         function getRequestedSlug() {
@@ -1532,6 +1608,7 @@
                 singleArticleView.dataset.renderedSlug = '';
                 // Never redirect URL to '/' automatically if a specific path was requested, 
                 // as Googlebot treats history.replaceState('/', '') as a redirect error.
+                updateReportSchema(null);
                 document.title = 'iByn – Lokal analyse med fokus på Mosjøen og Vefsn';
                 frontpageView.style.display = 'block';
                 singleArticleView.style.display = 'none';
@@ -1571,7 +1648,7 @@
             }
 
             if (!fastTrackedArticle && pathSlug !== 'om' && pathSlug !== 'om.html' && pathSlug !== 'ki-journalisten' && pathSlug !== 'ki-journalisten.html') {
-                frontpageContainer.innerHTML = '<div class="loading-state" style="text-align: center; padding: 3rem;">Henter siste saker...</div>';
+                frontpageContainer.innerHTML = '<div class="loading-state" style="text-align: center; padding: 3rem;">Henter siste analyser...</div>';
             }
 
             try {
@@ -1612,7 +1689,7 @@
 
                 if (fileEntries.length === 0) {
                     isLoading = false;
-                    frontpageContainer.innerHTML = '<p style="text-align:center; padding: 2rem;">Ingen publiserte artikler ennå.</p>';
+                    frontpageContainer.innerHTML = '<p style="text-align:center; padding: 2rem;">Ingen publiserte analyser ennå.</p>';
                     return;
                 }
 
@@ -1660,7 +1737,7 @@
                 isLoading = false;
                 console.error('Error loading articles:', error);
                 if (!fastTrackedArticle) {
-                    frontpageContainer.innerHTML = '<p style="text-align:center; padding: 2rem; color: var(--accent-color);">Kunne ikke laste inn artikler akkurat nå.</p>';
+                    frontpageContainer.innerHTML = '<p style="text-align:center; padding: 2rem; color: var(--accent-color);">Kunne ikke laste inn analyser akkurat nå.</p>';
                 }
             }
         }
