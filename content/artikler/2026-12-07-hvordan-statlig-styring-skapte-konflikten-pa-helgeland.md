@@ -4,11 +4,12 @@ title: Hvordan statlig styring skapte konflikten på Helgeland.
 summary: >-
   I over tjue år har folk på Helgeland fått skylden for å krangle om sykehus og
   offentlige penger. Leser man vedtakene, budsjettene og statens egne rapporter,
-  ser man noe helt annet.
+  ser man noe helt annet. Staten selv har laget spillereglene. Staten har fattet
+  halvveise vedtak og skjøvet regningen over på kommunene.
 kicker: SAMFUNN
 date: 2026-12-07
 ---
-Staten selv har laget spillereglene. Staten har fattet halvveise vedtak og skjøvet regningen over på kommunene.
+
 
 Rikspolitikere og helsetopper kaller det gjerne «nabofeider» og «lokaliseringsstrid». Inntrykket er at småbyene på Helgeland ikke klarer å samarbeide.
 
