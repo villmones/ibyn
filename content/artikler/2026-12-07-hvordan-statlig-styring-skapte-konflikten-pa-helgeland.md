@@ -1,5 +1,5 @@
 ---
-draft: true
+draft: false
 title: Hvordan statlig styring skapte konflikten på Helgeland.
 summary: >-
   I over tjue år har folk på Helgeland fått skylden for å krangle om sykehus og
