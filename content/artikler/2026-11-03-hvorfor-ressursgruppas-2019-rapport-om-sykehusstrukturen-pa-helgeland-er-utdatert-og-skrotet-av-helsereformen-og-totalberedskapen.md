@@ -118,6 +118,7 @@ Selv om man ser bort fra driftstallene i 2026, står 2019-rapporten i strid med 
 Selv dersom man likevel skulle se på tanken om **ett felles akuttsykehus** for hele Helgeland, viser sykehusets egne tall og utredninger at **Mo i Rana** er det svakeste geografiske valget – mens et knutepunkt **midt på Helgeland**, som **Holandsvika (Nyland øst)** rundt én mil nord for Mosjøen, gir helt andre forutsetninger.
 
 ![Reisetider sykehuslokasjoner](/images/reisetider_holandsvika_vs_byene.png)
+*Reisetider Holandsvika*
 
 ### Knutepunktet der vei, tog og båt møtes
 
