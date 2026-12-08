@@ -1,9 +1,11 @@
 ---
 draft: false
-title: 🔍 Hvorfor Ressursgruppas 2019 rapport om sykehusstrukturen på Helgeland
-  er utdatert og skrotet av helsereformen og totalberedskapen
-summary: En gjennomgang av kildegrunnlaget viser at de bærende forutsetningene
-  bak Ekstern ressursgruppes anbefaling fra 2019 enten er forkastet i politiske
+title: >-
+  🔍 Hvorfor Ressursgruppas 2019-rapport om sykehusstrukturen på Helgeland er
+  utdatert – og hvilke regninger som ble glemt
+summary: >-
+  En gjennomgang av kildegrunnlaget viser at de bærende forutsetningene bak
+  Ekstern ressursgruppes anbefaling fra 2019 enten er forkastet i politiske
   vedtak, avkreftet av reelle driftstall, eller direkte undergravd av
   Helsereformutvalgets nye utredning (NOU 2026:12), FFI sin beredskapsrapport
   (26/010) og Nasjonal sikkerhetsstrategi. Dagens styredokumenter,
@@ -12,155 +14,114 @@ summary: En gjennomgang av kildegrunnlaget viser at de bærende forutsetningene
 image: /images/kildekritikk_2019_rapport_16_9.png
 kicker: HELSE
 date: 2026-11-03
+lastChanged: 2026-12-08
+lastChangedDescription: Ny versjon med flere kilder
 ---
-### 📌 FAKTABOKS: Hvorfor 2019-rapporten formelt og faglig er «død»
+Da Ekstern ressursgruppe la fram rapporten *Helgelandssykehuset 2025* den 19\. mars 2019, bygde den på en enkel oppskrift: samle alle akuttfunksjoner i Mo i Rana, og la ambulansene ta seg av transporten.
 
-* 📜 **Formelt skrotet av regjeringen (2020):** Departementet og foretaksmøtet forkastet ressursgruppens forslag om ett felles sykehus i Mo i Rana, og vedtok i stedet en **todelt modell** med akuttsykehus i både Sandnessjøen og Mo i Rana.
-* 🚗 **Pasientlekkasje på 14 %:** Oslo Economics dokumenterte at 11 000 innbyggere i Sør-Helgeland heller reiser til Namsos sykehus i Trøndelag dersom Sandnessjøen legges ned.
-* 💸 **ISF-kalkylen sprakk:** Inntektskalkylen feilet med **13,0 millioner kroner** i inntektssvikt ved medisinsk avdeling i Mo i Rana per september 2026.
-* 🎭 **Mistenkt «salamitaktikk» avkreftes:** Frykten på Sør-Helgeland for en gradvis snik-nedbygging til fordel for Mo i Rana krasjer med virkeligheten – en slik enestående samling vil ruinere foretakets inntekter og tømme regionen for pasienter.
-* 🏥 **NOU 2026:12 skroter grunnlaget:** Helsereformutvalget foreslår å fjerne ISF på akuttmottak helt og satse på forpliktende nærhelsetjenester (som *Vefsna Helseklynge*).
-* 🛡️ **Totalberedskapen krever redundans:** FFI-rapport 26/010 og Nasjonal sikkerhetsstrategi advarer mot sentralisering og krever lokal reservekapasitet i industri- og logistikknav som Vefsn.
+Siden den gang har virkeligheten innhentet skrivebordsplanen. Ikke bare har staten vraket modellen med ett sykehus, og ikke bare krever den nye helsereformen og totalberedskapen lokale tjenester. Tallene etter at akuttsykehuset i Mosjøen mistet døgnfunksjonene sine høsten 2025, viser også at ambulanse- og transportkostnadene øker langt mer enn noen i 2019-prosessen ville regne på.
 
----
+> **Kort fortalt**
 
-### 🏛️ Bakgrunn: Myten om den uforanderlige sannheten
-
-Rapporten fra Ekstern ressursgruppe (*Helgelandssykehuset 2025*, levert 19\. mars 2019) trekkes hyppig frem i den regionale sykehusdebatten. Den brukes ofte av enkelte debattanter og aktører i Rana som et kronargument for at «ett felles akuttsykehus i Mo i Rana» var den eneste faglig og økonomisk riktige konklusjonen for Helgeland.
-
-En kritisk ettergåelse av kildegrunnlaget – fra Helse Nord RHFs vedtak og Helgelandssykehusets ferskeste virksomhetsrapport per september 2026, til Helsereformutvalgets utredning (NOU 2026:12 *«Én helsetjeneste»*), FFI-rapport 26/010 og Nasjonal sikkerhetsstrategi – viser imidlertid at premissene ressursgruppen bygde sin anbefaling på, for lengst har kollapset.
-
-Nasjonale helsemyndigheter, sikkerhetsorganer og faglige utredninger har i dag beveget seg i en helt annen retning enn den bedriftsøkonomiske sentraliseringsmodellen ressursgruppen tegnet opp for sju år siden.
+* **Regningen som ble utelatt i 2019:** Ressursgruppen la ikke inn økte ambulansekostnader i sin innstilling for ett sykehus i Mo i Rana, og Deloittes analyse avsatte bare 14–21 millioner kroner i året.
+* **Fasiten etter Mosjøen:** Bare flyttingen av akuttfunksjoner fra Mosjøen har gitt **18,2 millioner kroner** i beregnet årlig merkostnad til ambulanse og pasientreiser, og kjørte kilometer for Mosjøen-ambulansene økte med **182 prosent** det første kvartalet etter omleggingen.
+* **Underskudd på over hundre millioner:** I 2024 brukte Helgelandssykehuset **302 millioner kroner** på ambulanse mot en ramme på **168 millioner kroner** – et etterslep på 134 millioner kroner.
+* **Utdatert på alle fronter:** Både regjeringens vedtak om to akuttsykehus, sviktende inntektsindeks i Mo i Rana, Helsereformutvalget (NOU 2026: 12) og nasjonale beredskapsanalyser peker i stikk motsatt retning av 2019-rapporten.
 
 ---
 
-### 🎭 Mistanse om «salamitaktikk» vs. Den usminkede virkelighten
+## 1\. Hovedmodellen ble vraket allerede i 2020
 
-I mange år har det hengt en dyp uro og mistillit over Sør-Helgeland og Indre Helgeland. Blant innbyggere, lokalpolitikere og helsepersonell i Vefsn, Grane, Hattfjelldal og kystkommunene har det vært en utbredt mistanke om at helseforetaket har ført en skjult agenda: En etappevis, sakte nedskjæring av tilbudene i Mosjøen og Sandnessjøen – en klassisk «salamitaktikk» – der skive for skive skjæres av tilbudene helt til sykehuset i Mo i Rana til slutt står igjen som det eneste gjenværende alternativet på Helgeland.
+Hele anbefalingen fra Ekstern ressursgruppe i mars 2019 bygde på at Helgelandssykehuset skulle samle alle akutt- og døgnfunksjoner i **ett enkelt felles akuttsykehus** i Mo i Rana, med distriktsmedisinske sentre (DMS) i de øvrige byene.
 
-Men ferske regnskapstall, pasientstrømmer og nasjonale utredninger viser at denne skjulte agendaen – dersom den noen gang har eksistert i enkelte strategers hoder – **må opphøre, fordi den i praksis er fullstendig umulig å gjennomføre:**
+Beslutningstakerne forkastet denne modellen. Både Helse Nord RHF i desember 2019 og helseministeren i foretaksmøtet 27\. januar 2020 vedtok i stedet en **todelt modell** med akuttsykehus i både Mo i Rana og Sandnessjøen. I 2024 og 2025 ble denne linjen bekreftet på nytt som ett foretak med to likeverdige akuttsykehus.
 
-1. **Pasientflukten vil ruinere foretaket:** Dersom Sandnessjøen og Sør-Helgeland tappes til fordel for Rana, viser Oslo Economics sine analyser at **11 000 innbyggere (14 % av helseforetakets samlede pasientgrunnlag)** i Sør-Helgeland umiddelbart reiser sørover til Sykehuset Namsos i Trøndelag. Helseforetaket taper da titalls millioner i statlige inntekter og uthuler sitt eget livsgrunnlag.
-2. **Økonomisk kollaps ved overføring:** Da indremedisinsk akuttmottak ble flyttet fra Mosjøen mot Rana, forutsatte kalkylene at ISF-inntektene i Rana skulle mangedobles. Virkeligheten per september 2026 viser et direkte inntektstap på **13,0 millioner kroner** i Mo i Rana fordi pasientene enten valgte Sandnessjøen, dro til Trøndelag eller fikk kortere liggetid.
-3. **Nasjonalt banesår fra Helsereformen:** Helsereformutvalget (NOU 2026:12) slår fast at tiden for å tømme lokalsykehus til fordel for regionale gigantenheter er over. Utvalget krever forpliktende nærhelsetjenester (som *Vefsna Helseklynge*) og avvikling av ISF på akuttmottak, noe som fjerner hele det bedriftsøkonomiske motivet for å sentralisere mot Rana.
-4. **Beredskapsmessig uforsvarlig:** FFI sin rapport (26/010) og Nasjonal sikkerhetsstrategi dokumenterer at E6 og Nordlandsbanen har få og sårbare transportkorridorer uten omkjøringsveier (eksemplifisert ved Bjerka-raset i 2024). Sammen med Oslo Economics og Sweco sine kartlegginger av stengingsfrekvenser i Korgfjelltunnelen og Toventunnelen, viser dette at å basere hele Helgeland på én enhet utgjør en uforsvarlig beredskapsrisiko.
-
-** Spekulasjonene om at «Rana til slutt blir alene igjen» kan derfor legges døde en gang for alle: En slik modell er en økonomisk, geografisk og beredskapsmessig umulighet. **
+Dermed falt selve hovedforutsetningen for 2019-rapporten bort allerede året etter at den ble skrevet. Å bruke beregninger fra en modell med ett sykehus som sannhetsbevis i en vedtatt to-sykehusmodell, gir et skjevt bilde av dagens virkelighet.
 
 ---
 
-### ⚡ De sju sprukkede forutsetningene bak 2019-rapporten
+## 2\. Den glemte regningen: Ambulansekostnadene som ikke var med i 2019
 
-Når man sammenligner teksten fra 2019 med dagens styredokumenter, driftstall og nasjonale beredskapsstrategier, avdekkes det at ressursgruppens anbefaling hvilte på sju forutsetninger som i dag er falt fullstendig bort:
+En av de største svakhetene ved 2019-rapporten er hvordan den behandlet transport og ambulanse. Ressursgruppen fikk i juni 2018 rapporten *Pasienttransport på Helgeland – akutte transporter og planlagte reiser* fra sykehusets egen prehospitale enhet, og den innhentet en vurdering fra Luftambulansetjenesten HF i august 2018.
 
-#### 1\. 🛑 Strukturmodellen ble forkastet i vedtak (Ett sykehus vs. Todelt modell)
+Likevel konkluderte ressursgruppen med at forskjeller i reisetid ikke kunne tillegges avgjørende vekt, og at transportutfordringene var håndterbare. Gruppen bygde sin anbefaling om Mo i Rana på bystørrelse, fagmiljø og rekruttering – **uten å ta med noen beregning av hva økt ambulansekjøring ville koste**.
 
-* **2019-forutsetningen:** Ekstern ressursgruppe utredet og anbefalte utelukkende en modell der samtlige akutt- og døgnfunksjoner skulle samles i *ett enkelt felles akuttsykehus* for hele Helgeland, plassert i Mo i Rana.
-* **Reell beslutning:** Beslutningstakerne – Helse Nord RHF, foretaksmøtet og Helse- og omsorgsdepartementet – forkastet ressursgruppens forslag om ett felles sykehus. I stedet vedtok departementet og foretaksmøtet en **todelt modell** med akuttsykehus i både Mo i Rana og Sandnessjøen. Hovedforutsetningen ressursgruppen beregnet ut fra, ble dermed formelt vraket i det endelige politiske vedtaket.
+Åtte dager senere, den 27\. mars 2019, la konsulentselskapet Deloitte fram den økonomiske bærekraftsanalysen for styret. Heller ikke der kom de reelle kostnadene for prehospitale tjenester – altså ambulanse og pasienttransport – med:
 
-#### 2\. 🚗 Pasientlekkasjen sprakk i møte med geografi og reisetider
+* **Sjablongtall uten skille mellom byene:** Deloitte la inn **21 millioner kroner** i året for økte ambulansekostnader i alle ettsykehusalternativer (et grovt anslag på 3 nye døgnambulanser à 7 millioner kroner) og **14 millioner kroner** i året for to sykehus (2 nye ambulanser). Mo i Rana, Sandnessjøen og Mosjøen fikk nøyaktig samme tall.
+* **Pasientreiser og kjørelengde holdt utenfor:** Økte utgifter til pasientreiser, lengre kjørestrekninger, båt- og luftambulanse ble utelatt. I et internt notat fra november 2018 het det at transportkostnader ikke lot seg beregne før plasseringen av sykehus og DMS var avklart. Deloitte merket selv estimatet som *«meget usikkert»*.
+* **Motstridende tall ble avvist:** Sykehusets egen prehospitale enhet hadde allerede i juni 2018 beregnet at ett stort sykehus i Mo i Rana ville kreve 4 ekstra ambulanser (**28 millioner kroner** i året), mot 3 i Sandnessjøen (21 millioner) og 2 i Mosjøen (14 millioner). Og i oktober 2018 beregnet Oslo Economics at ett stort akuttsykehus i Mo i Rana ville gi **110 til 260 millioner kroner** høyere ambulanse- og transportkostnader over 40 år (nåverdi) enn et sykehus i Sandnessjøen.
 
-* **2019-forutsetningen:** Ressursgruppen la til grunn at en lokalisering i Mo i Rana ikke ville føre til vesentlig pasientlekkasje fra Sør-Helgeland, fordi etableringen av et Distriktsmedisinsk senter (DMS) i Brønnøysund ville fange opp pasientenes behov.
-* **Reell dokumentasjon:** Reisetidsanalysene fra Oslo Economics slår fast at et DMS i Brønnøysund kun dekker om lag halvparten av pasientenes behandlingsbehov. For innbyggerne i Sømna, Brønnøysund, Vevelstad og Vega utgjør en ambulansereise til Mo i Rana opptil 270 kilometer og over 3 timer. Oslo Economics beregnet at **11 000 innbyggere (14 prosent av hele helseforetakets pasientgrunnlag)** i praksis vil flytte sin behandling sørover til Sykehuset Namsos i Helse Midt-Norge dersom akuttsykehuset i Sandnessjøen legges ned. Premisset om at et DMS i Brønnøysund forhindret denne pasientflukten sprakk mot geografiske fakta.
-
-#### 3\. 💸 ISF-kalkylen feilet – og avvikles nå av Helsereformutvalget
-
-* **2019-forutsetningen:** Ressursgruppen forutsatte at samling av pasientvolum i Mo i Rana ville sikre stabil pasienttilstrømning og høy opptjening gjennom Innsatsstyrt Finansiering (ISF).
-* **Reell dokumentasjon:** Helgelandssykehusets virksomhetsrapport per september 2026 (Styresak 86-2026) dokumenterer at da de indremedisinske akuttpasientene fra Vefsn, Grane og Hattfjelldal ble flyttet mot Mo i Rana, feilet ISF-kalkylen. Faktisk ISF-indeks per pasientforløp ved medisinsk avdeling i Mo i Rana falt til **1,17 (mot budsjettert 1,30)**. Dette utløste et direkte aktivitetsinntektstap på **13,0 millioner kroner** for helseforetaket per september 2026.
-* **Helsereformens nådestøt:** Helsereformutvalget (NOU 2026:12) foreslår nå å **fjerne ISF på øyeblikkelig hjelp og akuttmottak helt**, og erstatte det med faste rammebevilgninger. Dermed faller hele det bedriftsøkonomiske ISF-fundamentet som 2019-rapporten bygde sin økonomiske modell på.
-
-#### 4\. 🚑 Prehospitale transportkostnader ble undervurdert
-
-* **2019-forutsetningen:** Ressursgruppen konkluderte med at reisetidsforskjeller var av underordnet betydning, og at de prehospitale transportutfordringene var «håndterbare».
-* **Reell dokumentasjon:** Driftstall for 2026 viser at kjørte kilometere for ambulansetjenesten i Vefsn alene har økt til mellom 16 500 og 20 000 kilometer i måneden etter omstillingen i Mosjøen. Samtidig beregnet Oslo Economics at merkostnadene til bil-, båt- og flyambulanse ved å samle alt i Mo i Rana fremfor i Sandnessjøen utgjør mellom **110 millioner og 260 millioner kroner (i 40-års nåverdi)** – en årlig ekstraregning på 7–20 millioner kroner som spiser opp teoretiske stordriftsfordeler.
-
-#### 5\. 🏥 Helsereformutvalget (NOU 2026:12) vraker sentraliseringsmodellen
-
-* **2019-forutsetningen:** Ressursgruppen hevdet at sentralisering til én stor enhet var den moderne og nødvendige veien å gå for distriktshelsetjenesten.
-* **Helsereformens konklusjon:** Utvalget ledet av Helge Bovim slår fast at fremtidens helsevesen **ikke** skal bygges ved å legge ned velfungerende desentraliserte sykehus for å bygge nasjonale eller regionale gigantinstitusjoner. NOU 2026:12 løfter i stedet fram **«Nærhelsetjenester»** og forpliktende samhandling mellom lokalsykehus og kommuner (som *Vefsna Helseklynge* i Mosjøen) som helsetjenestens nye bærebjelke. Utvalget foreslår også at staten skal overta og direktefinansiere store sykehusbygg over Statsbudsjettet, noe som fjerner 2019-rapportens forutsetning om at helseforetaket må spare inn driftspenger for å bygge nytt.
-
-#### 6\. 🛡️ Nasjonal sikkerhetsstrategi krever lokal reservekapasitet og vern av knutepunkter
-
-* **2019-forutsetningen:** 2019-rapporten manglet fullstendig et overordnet sikkerhets- og beredskapsperspektiv, og vurderte sykehusstruktur utelukkende ut fra fredstidsøkonomi og bedriftsøkonomisk effektivisering.
-* **Sikkerhetsstrategiens føringer:** Norges nasjonale sikkerhetsstrategi slår fast at samfunnet må bygge motstandskraft i hele krisespekteret, med særskilt krav om å beskytte og ha **reservekapasitet i kritisk infrastruktur** som helsesystemer, transport, kraft og IKT. Vefsn/Mosjøen er et strategisk nøkkelknutepunkt der E6, Nordlandsbanen, dypvannshavn, flyplass og krafthubber møtes, samt lokasjon for systemkritisk prosessindustri (Alcoa Mosjøen – 13 % av Europas primæraluminium). Å tømme et slikt industrielt og logistisk knutepunkt for akuttmedisinsk beredskap strider direkte mot statens krav om nasjonal motstandskraft og lokalt vern av kritiske samfunnsfunksjoner.
-
-#### 7\. 🚚 FFI-rapporten (26/010) advarer mot sårbare transportkorridorer og sentralisering
-
-* **2019-forutsetningen:** Ressursgruppen forutsatte usårbar logistikk og at pasienter uforstyrret kunne fraktes over store avstander langs E6 og fylkesveier.
-* **Forsvarets forskningsinstitutt (FFI) sine funn og transportanalysene:** FFI-rapport 26/010 (*Nasjonal forsyningssikkerhet i krise og krig*) advarer sterkt mot at tiår med "just-in-time"-logistikk, stordriftsfordeler og sentralisering har svekket samfunnets beredskapsmarginer. FFI peker på at transportinfrastrukturen i Nord-Norge har få og svært sårbare transportkorridorer uten omkjøringsveier (som da raset ved Bjerka i 2024 stengte både E6 og Nordlandsbanen samtidig). FFI sine overordnede beredskapsadvarsler underbygges av de spesifikke transportanalysene fra Oslo Economics og Sweco, som dokumenterer hyppige stenginger i Korgfjelltunnelen og Toventunnelen. Ved kriser, ekstremvær eller stengte tunneler vil langvarige pasienttransporter over hundrevis av kilometer kollapse. FFI krever økt redundans, lokal bufferkapasitet og regional forsyningssikkerhet – stikk i strid med 2019-rapportens teoretiske sentraliseringsmodell.
+Da tidligere områdesjef Svein Arne Monsen varslet i 2019 om at Deloittes analyse manglet de reelle kostnadene til ambulanse og pasienttransport, avviste granskingsrapporten fra KPMG (oktober 2019, Styresak 7/2020) kritikken. KPMG viste til at Deloitte hadde markert tallene som usikre, og kalte påstandene mot sykehusledelsen for *«udokumenterte, usaklige og urimelige»*.
 
 ---
 
-### 📊 Kommunestrukturen og de reelle pasientbevegelsene
+## 3\. Fasiten etter Mosjøen: Eksplosjon i kilometer, slitasje og millionunderskudd
 
-For å forstå hvorfor forutsetningene fra 2019 svikter i praksis, må Helgeland analyseres ut fra de to faktiske kommunegrupperingene og pasientstrømmene i regionen:
+Etter at Helse Nord i mars 2025 vedtok å flytte akutt- og døgnfunksjonene fra Mosjøen til Mo i Rana og Sandnessjøen fra høsten 2025, fikk Helgelandssykehuset endelig se hva sentralisering koster i praksis.
 
-* 📍 **Nord-Helgeland (7 kommuner):** Rana, Hemnes, Nesna, Lurøy, Rødøy, Træna og Meløy. *(Meløy søker i hovedsak mot Nordlandssykehuset i Bodø)*.
-* 📍 **Sør-Helgeland (12 kommuner):** Vefsn, Grane, Hattfjelldal, Alstahaug, Leirfjord, Herøy, Dønna, Brønnøy, Sømna, Vega, Vevelstad og Bindal. *(Bindal søker i hovedsak mot Namsos sykehus)*.
+### Én flytting kostet mer enn hele 2019-anslaget
 
-Dersom akuttsykehuset i Sandnessjøen legges ned og alt samles i Mo i Rana slik 2019-rapporten skisserte, vil de 12 kommunene i Sør-Helgeland få uforsvarlige transportavstander. Befolkningen i kyst- og sørkommunene vil benytte fritt behandlingsvalg og reise til Namsos. Dette fører til at 14 % av pasientgrunnlaget forsvinner ut av Helgelandssykehuset, noe som uthuler inntektsgrunnlaget og undergraver bærekraften for hele helseforetaket.
+I beslutningsgrunnlaget for funksjons- og oppgavefordelingen (Styresak 2-2025) og i virksomhetsrapportene i 2026 (Styresak 74-2026) oppgir foretaket en årlig merkostnad på **18,2 millioner kroner** bare for å flytte akuttfunksjoner ut av Mosjøen:
 
----
+* **14,2 millioner kroner** til ambulansetjenesten (drift, lønn og avskrivning av to ekstra ambulanser – én døgnambulanse og én dagambulanse – samt 300 000 kroner i leie for midlertidige lokaler).
+* **4,0 millioner kroner** til økte pasientreiser, fordi flere pasienter fra Vefsn fikk over 10 kilometer reisevei og lengre reiser på kveld, natt og helg øker bruken av taxi.
 
-### 🔍 Faktasjekk av debatten: Mo i Rana vs. Geografisk mellomløsning vs. Totalberedskapen
+I tillegg kom **2,4 millioner kroner** i opptrappingskostnader før flyttingen trådte i kraft. Denne ene flyttingen kostet dermed mer alene enn de 14 millionene Deloitte i 2019 la inn for hele to-sykehusmodellen.
 
-Når debattanter fortsatt trekker frem 2019-rapporten som et argument for at «ett sykehus i Mo i Rana» var den eneste riktige løsningen, viser kildegrunnlaget, den nye helsereformen og nasjonale sikkerhetsanalyser at denne konklusjonen faller på sine egne premisser:
+### Kjørte kilometer skjøt i været med 182 prosent
 
-#### Ville et felles sykehus i Mo i Rana stått seg i dag?
+Virksomhetsrapportene for 2025 og 2026 viser at antall ambulanseoppdrag i Mosjøen nesten ikke steg etter omleggingen, men fordi pasientene måtte fraktes langt forbi eget sykehus gjennom lange tunneler til Mo i Rana og Sandnessjøen, eksploderte kjørelengden og tiden per oppdrag:
 
-**Nei.** En modell med ett sykehus i Mo i Rana forutsetter at hele Helgelands befolkning benytter dette sykehuset. Når empiriske data dokumenterer at 14 % av befolkningen (11 000 innbyggere) da flytter sine sykehusreiser til Namsos, og ISF-indeksen i Mo i Rana svikter, vil en samling på Mo i Rana gi et inntektstap som raserer helseforetakets økonomi. I tillegg slår NOU 2026:12, FFI-rapport 26/010 og Nasjonal sikkerhetsstrategi fast at en slik modell krasjer med statens nye retningslinjer for nærhelsetjenester, sivil-militær transportberedskap og lokal motstandskraft.
+| Periode (Vefsn ambulansestasjon)  | Antall oppdrag | Kjørte kilometer   | Timer i oppdrag     | Antall biler |
+| --------------------------------- | -------------- | ------------------ | ------------------- | ------------ |
+| **Okt–des 2024 (før flytting)**   | 654            | 19 239 km          | 1 048 timer         | 2 biler      |
+| **Okt–des 2025 (etter flytting)** | 684 (+4,6 %)   | 54 339 km (+182 %) | 1 906 timer (+82 %) | 3 biler      |
 
-#### Hva med et felles sykehus i aksen Korgen - Holandsvika - Tovåsen?
+I siste kvartal 2025 kjørte ambulansene i Mosjøen nesten dobbelt så langt som bilene i Sandnessjøen (28 119 km) og over tre ganger så langt som bilene i Rana (17 301 km). I januar og februar 2026 holdt nivået seg på **16 000 til 17 000 kilometer** og rundt **480 oppdragstimer** i måneden – om lag det dobbelte av samme måneder før flyttingen. I tillegg må Mosjøen-bilene jevnlig kjøre oppdrag i Mo i Rana og Sandnessjøen etter å ha levert pasienter der, og rykke ut i beredskapsforflytning mot Grane og Hattfjelldal.
 
-Dersom man utelukkende vurderer alternativet om *ett felles sykehus* ut fra geografi og pasientstrømmer, viser saksdokumentene følgende:
+### Bilparken slites ned og rammen sprekker med over hundre millioner
 
-1. 🗺️ **Geografiens og transportens logikk:**  
-  * COWI sin transportanalyse i *Helgelandssykehuset 2025* slo fast at Korgen i Hemnes var det teoretiske, vektede tyngdepunktet for bakketransport på Helgeland.
-  * I 2019 samlet 12 kommuner på Helgeland seg om å foreslå Tovåsen i Leirfjord (ved Fv 17/Fv 78) som felles sykehustomt. En slik plassering i midtaksen ville sikret balansert reisetid for kysten, Vefsn og Indre Helgeland, og forhindret at 11 000 innbyggere flyttet sin behandling til Trøndelag.
-2. ⚠️ **Hvorfor mellomløsningen ble stilt til side av helseforetaket:**  
-  * Da Sweco gjennomførte sin tomteevaluering i 2021, ble Tovåsen silt ut på grunn av manglende tilstøtende teknisk infrastruktur, krevende helikopterinnflygingsforhold og sårbarhet ved Helgelandsbrua.
-  * Samtidig konkluderte Deloitte med at helseforetaket manglet økonomisk bæreevne til å bygge et nytt felles sykehus på bar mark (estimert til over 3,5 mrd. kr). Dermed falt valget på den todelte modellen med gjenbruk av eksisterende bygg i Mo i Rana og Sandnessjøen.
+Den økte kjøringen slår rett inn i investeringsbehovet. I styredokumentene fra 2026 slår Helgelandssykehuset fast at ambulanser normalt må byttes ut etter om lag **300 000 kilometer**, og at flere av foretakets reservebiler allerede har passert denne grensen (tidligere dokumenter fra 2023 og 2024 pekte på økte driftskostnader allerede fra 200 000 kilometer). Behovet for nye ambulansebiler er nå **4 biler i året** (rundt 2 millioner kroner per bil), etter at strukturendringen økte kjørebehovet. I 2026-budsjettet var det bare penger til to biler, slik at foretaket allerede ligger to biler på etterskudd.
 
----
+Samlet for hele Helgelandssykehuset viser tallene i innspillet til ny langtidsplan (2027–2030) hvor stort gapet har blitt:
 
-### 🏥 Presis oppgave- og funksjonsfordeling og Mosjøen som utvalgets prototype
+* Foretakets faktiske ambulansekostnader var **302 millioner kroner** (2024-tall) mot en tildelt ramme på **168 millioner kroner** – et underskudd på **134 millioner kroner**.
+* Sammen med 21 millioner kroner i pluss på pasientreiser ber Helgelandssykehuset i 2026 om **112 millioner kroner ekstra i året** i fast basisramme for ambulanse og pasientreiser.
 
-For å ettergå pasientstrømmene nøye viser styre- og vedtaksdokumentene at overføringen fra Mosjøen skjer differensiert per medisinsk fagområde:
-
-1. 🩺 **Indremedisin (akutt og døgn):** Pasienter fra **Vefsn** overføres mot **Mo i Rana**, mens pasienter fra **Grane og Hattfjelldal** overføres til **Sandnessjøen**. *(Styrepapirene fra september 2026 viser imidlertid at et flertall av Vefsn-pasientene i praksis har valgt Sandnessjøen fremfor Mo i Rana)*.
-2. 🔪 **Generell kirurgi og urologi:** Akutt- og døgnpasienter fra **både Vefsn, Grane og Hattfjelldal** overføres til **Sandnessjøen**.
-3. 🦴 **Ortopedi (døgnpasienter):** Døgnpasienter innen ortopedi samles i **Mo i Rana**.
-4. 🧠 **Hjerneslag (slagalarm):** Pasienter med mistanke om hjerneslag utredes med døgnkontinuerlig CT i Mosjøen og overføres deretter til slagenheten i **Sandnessjøen**.
-
-**Mosjøens nye rolle i lys av NOU 2026:12 og beredskapskravene:**  
-Bovim-utvalget trekker fram at fremtidens helsevesen må bygges rundt forpliktende samhandling og nærhelsetjenester. Etableringen av *Vefsna Helseklynge* og den felles intermediærposten ved sykehuset i Mosjøen fremstår i dag ikke som et "nedlagt tilbud", men som en nasjonal prototype på den samhandlingsmodellen Helsereformutvalget ønsker at hele landet skal ta i bruk – i tråd med Nasjonal sikkerhetsstrategis krav om lokal reservekapasitet.
+Tallene fra 2025 og 2026 bekrefter dermed advarslene som ble avfeid i 2019: Å flytte pasientbehandling fra sykehus og over på hjul spiser raskt opp gevinstene man regner seg fram til inne på sykehuset.
 
 ---
 
-### 🎯 Oppsummerende kildekritisk konklusjon: Den endelige spikeren i kista
+## 4\. Befolkning, pasientlekkasje og inntektskalkylen som sprakk
 
-Dokumentanalysen viser at 2019-rapporten fra Ekstern ressursgruppe bygde sine anbefalinger på et teoretisk skrivebordsbilde der samtlige bærende forutsetninger i ettertid har blitt avkreftet eller motbevist:
+Også på tre andre hovedpunkter har utviklingen etter 2019 vist at ressursgruppens forutsetninger ikke holder:
 
-* 🛑 **Strukturmodellen ble formelt endret** fra ett sykehus til to akuttsykehus av departementet og foretaksmøtet.
-* 🚗 **Pasientflukten ble dokumentert** til å utgjøre 11 000 innbyggere (14 %) til Namsos dersom Sandnessjøen legges ned.
-* 💸 **ISF-kalkylen feilet** med 13,0 millioner kroner i inntektssvikt i Mo i Rana per september 2026 – og **ISF på akuttmottak foreslås nå skrotet** i Helsereformutvalgets rapport NOU 2026:12.
-* 🎭 **Snik-sentraliseringen er avkreftet:** Frykten for at Sør-Helgeland porsjonsvis nedbygges til bare Rana står igjen er usannsynlig og uforsvarlig, da det raserer HSYKs inntekter og tømmer kysten for tilbud.
-* 🚑 **Transportkostnadene ble bevist** å utgjøre opptil 260 millioner kroner i merforbruk ved samling på Mo.
-* 🏥 **Helsereformutvalget (NOU 2026:12)** slår fast at nasjonal helsepolitikk skal bygge på forpliktende nærhelsetjenester, avvikling av ISF på akuttmottak og statlig byggfinansiering – stikk i strid med 2019-rapportens føringer.
-* 🛡️ **Nasjonal sikkerhetsstrategi og FFI-rapport 26/010** bekrefter at sentralisering som svekker beredskapen langs E6 og tømmer industrielle knutepunkter som Vefsn for akuttfunksjoner, utgjør en uforsvarlig samfunnsrisiko.
-
-Å henvise til 2019-rapporten i dagens debatt som et bevis på at «ett sykehus i Mo i Rana» er den eneste riktige løsningen, er derfor kildekritisk, helsepolitisk og beredskapsmessig uforsvarlig. Rapporten støtter seg på forutsetninger som for lengst er avkreftet av realitetene på Helgeland og skrotet av nasjonale myndigheter.
+* **Tyngdepunktet bor i sør, ikke i nord:** Ressursgruppen bygde på eldre prognoser der Mo i Rana skulle vokse fra resten av regionen. Tall fra Statistisk sentralbyrå (SSB) per 1\. januar 2026 viser at når man trekker ut Meløy (som sokner til Bodø) og Bindal (som sokner til Namsos), bor **53,4 prosent av pasientgrunnlaget (40 877 innbyggere) på Sør-Helgeland**, mot **46,6 prosent (35 662 innbyggere) på Nord-Helgeland**. Samtidig har Rana som eneste sykehuskommune mistet folk siden 2022, mens Vefsn og Alstahaug har vokst.
+* **Fare for stor pasientlekkasje til Trøndelag:** Ressursgruppen mente et distriktsmedisinsk senter i Brønnøysund ville hindre at pasienter fra Sør-Helgeland søkte seg ut av regionen. Oslo Economics dokumenterte derimot i oktober 2018 at dersom hele Helgeland får ett akuttsykehus i Mo i Rana, vil rundt **11 000 innbyggere** i Sømna og Brønnøy (14 prosent av pasientgrunnlaget) trolig velge Sykehuset Namsos i stedet, fordi reiseveien nordover blir opptil 270 kilometer.
+* **Inntektskalkylen i Mo i Rana sviktet:** Ressursgruppen antok at samling av pasienter i Mo i Rana ville gi høy og stabil inntjening per pasient. Da indremedisinske pasienter fra Vefsn ble overført til Mo i Rana fra høsten 2025, viste virksomhetsrapporten per september 2026 (Styresak 86-2026) at inntektsindeksen på medisinsk avdeling i Mo i Rana falt til **1,17 mot budsjettert 1,30** (og 1,25 i 2025). Samtidig lå foretakets samlede driftsinntekter **27,8 millioner kroner** bak budsjett hittil i år. Svikten i aktivitetsinntektene skyldtes at pasientbehandlingen ga færre statlige poeng per pasient enn lagt til grunn i budsjettet – blant annet fordi 2025-budsjettet var preget av enkeltpasienter med uvanlig høye poeng, og fordi flere pasienter fikk poliklinisk behandling eller kortere liggetid. At flere pasienter samtidig valgte Sandnessjøen enn Mo i Rana, påvirket ifølge styresaken kun den interne fordelingen mellom sykehusene – ikke foretakets samlede inntekter.
 
 ---
 
-### 📚 Kildeliste og dokumentgrunnlag
+## 5\. Skrotet av den nye helsereformen og totalberedskapen
 
-* **Forsvarets forskningsinstitutt (FFI):** *FFI-Rapport 26/010: Nasjonal forsyningssikkerhet i krise og krig – sårbarheter, konsekvenser og tiltak for mat- og drivstofforsyningen* (Mars 2026) – dokumentasjon på transportkorridorers sårbarhet, E6 og faren ved "just-in-time"-sentralisering.
-* **Regjeringen / HOD:** *Nasjonal sikkerhetsstrategi* &amp; *Meld. St. 9 (2024–2025) Totalberedskapsmeldingen* – krav om beskyttelse og reservekapasitet i kritisk infrastruktur og helsesystemer.
-* **Helsereformutvalget / Bovim-utvalget:** NOU 2026:12 *«Én helsetjeneste»* (Levert 2\. november 2026) – anbefalinger om nærhelse, avvikling av ISF på akuttmottak og statlig byggfinansiering.
-* **Helgelandssykehuset HF:** Virksomhetsrapport per september 2026 (Styresak 86-2026), Styresak 2-2025 (Funksjons- og oppgavefordeling) og Avholdte styremøter 2026 (ISF-indekser, somatisk aktivitet, kilometerutvikling).
-* **Ekstern ressursgruppe:** *Helgelandssykehuset 2025 – Rapport fra ekstern ressursgruppe (19\. mars 2019)* (Anbefalinger og opprinnelige forutsetninger).
-* **COWI &amp; Sweco / Sykehusbygg:** *Helgelandssykehuset 2025 – Utredning og Tomteutredning for Sandnessjøen og omegn (2017/2021)* (Geografiske midtpunkter, reisetider, tomtesiling Tovåsen/Leirfjord).
-* **Deloitte &amp; SINTEF:** *Bæreevneanalyse og økonomiske analyser for Helgelandssykehuset 2025* (Investeringskapasitet og driftsmodeller).
-* **Oslo Economics:** *Analyse av lokalisering av et stort akuttsykehus på Helgeland* (Reisetidsanalyser, ambulansekostnader, pasientlekkasje til Namsos/Helse Midt-Norge).
-* **Helse Nord RHF / Foretaksmøtet:** Foretaksprotokoller 2020–2025 (Vedtak om todelt struktur og prehospital beredskap).
+Selv om man ser bort fra driftstallene i 2026, står 2019-rapporten i strid med statens nyeste føringer for både helsevesen og beredskap:
+
+* **Helsereformutvalget (NOU 2026: 12** **«Én helsetjeneste»** **):** Utvalget foreslår i november 2026 å fjerne innsatsstyrt finansiering (ISF) på akuttmottak og øyeblikkelig hjelp helt, og erstatte det med faste rammebevilgninger. Samtidig vil utvalget bygge forpliktende nærhelsetjenester lokalt og ta investeringene i sykehusbygg ut av foretakenes driftsbudsjetter. Dermed faller både det bedriftsøkonomiske regnestykket og finansieringsmodellen fra 2019 bort.
+* **Totalberedskap og sårbar infrastruktur:** Forsvarets forskningsinstitutt (FFI-rapport 26/010 fra mars 2026, som undersøker nasjonal forsyningssikkerhet for mat og drivstoff i krise og krig) og regjeringens nasjonale sikkerhetsstrategi advarer generelt mot ensidig sentralisering og sårbar «akkurat i tide»-logistikk uten lokal reservekapasitet. På Helgeland dokumenterer både Oslo Economics (2018) og Helgelandsrådets innspill til Nasjonal transportplan (2026) at E6 over Korgfjellet er en kritisk flaskehals uten vinteråpen omkjøringsvei når Korgfjelltunnelen stenges. Samtidig krever sikkerhetsstrategien lokal beredskap rundt viktige industri- og logistikknutepunkter som Mosjøen og Vefsn, der Alcoa har en årsproduksjon på rundt **200 000 tonn aluminium** og er en nøkkelbedrift for forsyningssikkerhet og forsvarsindustri.
+
+---
+
+## 6\. Tallene fra veien avslører 2019-planens største hull
+
+Når 2019-rapporten fra Ekstern ressursgruppe fortsatt brukes i debatten på Helgeland, hviler argumentasjonen på et grunnlag som ikke lenger finnes. Hovedmodellen med ett sykehus ble vraket av staten i 2020, befolkningen bor tyngst i sør, inntektsindeksen i nord har sviktet, og både Helsereformutvalget og totalberedskapen krever lokale tjenester og reservekapasitet.
+
+Aller tydeligst er likevel fasiten på veien: Kostnadene ved å sette pasienter og akuttberedskap på hjul ble utelatt av ressursgruppen og kraftig undervurdert av Deloitte i 2019\. Etter nedleggelsen av døgnfunksjonene i Mosjøen betaler Helgelandssykehuset nå prisen i form av mangedoblet ambulansekjøring, økt slitasje på bilene og et årlig etterslep på over hundre millioner kroner i ambulanse og pasienttransport.
+
+---
+
+### Kildegrunnlag
+
+* **Utredninger fra 2018–2019:** Ekstern ressursgruppe (*Helgelandssykehuset 2025*, 19\. mars 2019); Prehospital enhet i Helgelandssykehuset (*Pasienttransport på Helgeland – akutte transporter og planlagte reiser*, 1\. juni 2018); Deloitte (*Alternativskillende økonomisk analyse / bæreevneanalyse*, Styresak 27-2019 av 27\. mars 2019); Oslo Economics (*Analyse av lokalisering av et stort akuttsykehus på Helgeland*, 12\. oktober 2018); KPMG (*Rapport undersøkelse av varslingssaker*, 18\. oktober 2019, Styresak 7/2020).
+* **Politiske vedtak og styredokumenter 2020–2026:** Foretaksmøteprotokoller for Helgelandssykehuset HF og Helse Nord RHF (2020–2025); Helgelandssykehuset HF Styresak 2-2025 (*Funksjons- og oppgavefordeling*, 24\. januar 2025); Helse Nord RHF Styresak 22-2025 (14\. mars 2025); Virksomhetsrapporter, styretranskript og budsjettinnspill i Helgelandssykehuset HF 2023–2026 (inkludert Styresak 74-2026 per august 2026, Styresak 86-2026 per september 2026, styremøtet 28\. oktober 2026, og innspill til ØLP 2027–2030).
+* **Befolkning, helsereform, samferdsel og beredskap:** Statistisk sentralbyrå (befolkningstall per 1\. januar 2026); Helsereformutvalget (NOU 2026: 12 *«Én helsetjeneste»*, november 2026); Forsvarets forskningsinstitutt (*FFI-Rapport 26/010: Nasjonal forsyningssikkerhet i krise og krig*, mars 2026); Regjeringen (*Nasjonal sikkerhetsstrategi* og *Meld. St. 9 (2024–2025) Totalberedskapsmeldingen*); Helgelandsrådet (innspill til Nasjonal transportplan, 2026).
