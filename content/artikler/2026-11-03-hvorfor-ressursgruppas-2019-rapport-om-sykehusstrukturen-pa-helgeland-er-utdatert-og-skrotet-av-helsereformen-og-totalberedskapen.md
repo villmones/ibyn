@@ -117,6 +117,8 @@ Selv om man ser bort fra driftstallene i 2026, står 2019-rapporten i strid med 
 
 Selv dersom man likevel skulle se på tanken om **ett felles akuttsykehus** for hele Helgeland, viser sykehusets egne tall og utredninger at **Mo i Rana** er det svakeste geografiske valget – mens et knutepunkt **midt på Helgeland**, som **Holandsvika (Nyland øst)** rundt én mil nord for Mosjøen, gir helt andre forutsetninger.
 
+![Reisetider sykehuslokasjoner](/images/reisetider_holandsvika_vs_byene.png)
+
 ### Knutepunktet der vei, tog og båt møtes
 
 * **Samferdsel på ett sted:** Fylkesvei 78 går rett gjennom Holandsvika og knytter området direkte til Mosjøen, Sandnessjøen og Mo i Rana. Nordlandsbanen passerer gjennom området ved den nedlagte togstasjonen, og i et høringsinnspill fra 2021 anslås det at et nytt togstopp vil gjøre at over 50 prosent av pasientgrunnlaget kan ta toget til sykehuset. Området ligger også ved Vefsnfjorden med etablert kaianlegg og havneplaner for dypvannskai.
