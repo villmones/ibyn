@@ -21,7 +21,7 @@ Da Ekstern ressursgruppe la fram rapporten *Helgelandssykehuset 2025* den 19\. m
 
 Siden den gang har virkeligheten innhentet skrivebordsplanen. Ikke bare har staten vraket modellen med ett sykehus, og ikke bare krever den nye helsereformen og totalberedskapen lokale tjenester. Tallene etter at akuttsykehuset i Mosjøen mistet døgnfunksjonene sine høsten 2025, viser også at ambulanse- og transportkostnadene øker langt mer enn noen i 2019-prosessen ville regne på.
 
-&gt; **Kort fortalt**
+> **Kort fortalt**
 
 * **Regningen som ble utelatt i 2019:** Ressursgruppen la ikke inn økte ambulansekostnader i sin innstilling for ett sykehus i Mo i Rana, og Deloittes analyse avsatte bare 14–21 millioner kroner i året.
 * **Fasiten etter Mosjøen:** Bare flyttingen av akuttfunksjoner fra Mosjøen har gitt **18,2 millioner kroner** i beregnet årlig merkostnad til ambulanse og pasientreiser, og kjørte kilometer for Mosjøen-ambulansene økte med **182 prosent** det første kvartalet etter omleggingen.
