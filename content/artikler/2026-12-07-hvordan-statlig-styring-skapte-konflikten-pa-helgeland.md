@@ -30,7 +30,7 @@ Statens politikk for Nord-Norge bygger ofte på en tro på sterke vekstsentre, s
 
 > Problemet er enkelt: Helgeland har ingen storby.
 
-Nordland fylkeskommune og regionforskere ved NIBR slår fast at fylket har en flerkjernet struktur uten storbyer, der Mo i Rana, Mosjøen, Sandnessjøen og Brønnøysund er regionsentre med ansvar for hvert sitt omland. Forskningen advarer mot å tappe mindre byer for funksjoner og arbeidsplasser. Det skaper ikke vekst. Det svekker hele regionen.
+Nordland fylkeskommune og regionforskere ved NIBR slår fast at regionen har en flerkjernet struktur uten storbyer, der Mo i Rana, Mosjøen, Sandnessjøen og Brønnøysund er regionsentre med ansvar for hvert sitt omland. Forskningen advarer mot å tappe mindre byer for funksjoner og arbeidsplasser. Det skaper ikke vekst. Det svekker hele regionen.
 
 Når staten bygger ned sykehus eller flytilbud i Mosjøen og Sandnessjøen, flytter ikke fagfolk og barnefamilier ni mil nordover til Mo i Rana. Når folk først må bryte opp fra hjem, familie og nettverk, tar mange heller steget helt ut av regionen til storbyer som **Trondheim eller Oslo** fremfor å flytte til en naboby som møter mange av de samme distriktsutfordringene.
 
