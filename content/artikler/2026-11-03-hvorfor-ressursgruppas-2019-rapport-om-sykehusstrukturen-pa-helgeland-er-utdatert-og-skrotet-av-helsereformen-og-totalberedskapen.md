@@ -22,11 +22,11 @@ Da Ekstern ressursgruppe la fram rapporten *Helgelandssykehuset 2025* den 19\. m
 Siden den gang har virkeligheten innhentet skrivebordsplanen. Ikke bare har staten vraket modellen med ett sykehus, og ikke bare krever den nye helsereformen og totalberedskapen lokale tjenester. Tallene etter at akuttsykehuset i Mosjøen mistet døgnfunksjonene sine høsten 2025, viser også at ambulanse- og transportkostnadene øker langt mer enn noen i 2019-prosessen ville regne på.
 
 > **Kort fortalt**
-
-* **Regningen som ble utelatt i 2019:** Ressursgruppen la ikke inn økte ambulansekostnader i sin innstilling for ett sykehus i Mo i Rana, og Deloittes analyse avsatte bare 14–21 millioner kroner i året.
-* **Fasiten etter Mosjøen:** Bare flyttingen av akuttfunksjoner fra Mosjøen har gitt **18,2 millioner kroner** i beregnet årlig merkostnad til ambulanse og pasientreiser, og kjørte kilometer for Mosjøen-ambulansene økte med **182 prosent** det første kvartalet etter omleggingen.
-* **Underskudd på over hundre millioner:** I 2024 brukte Helgelandssykehuset **302 millioner kroner** på ambulanse mot en ramme på **168 millioner kroner** – et etterslep på 134 millioner kroner.
-* **Utdatert på alle fronter:** Både regjeringens vedtak om to akuttsykehus, sviktende inntektstall i Mo i Rana, Helsereformutvalget (NOU 2026: 12) og Forsvarets forskningsinstitutts beredskapsrapport (26/010) peker i stikk motsatt retning av 2019-rapporten.
+>
+> * **Regningen som ble utelatt i 2019:** Ressursgruppen la ikke inn økte ambulansekostnader i sin innstilling for ett sykehus i Mo i Rana, og Deloittes analyse avsatte bare 14–21 millioner kroner i året.
+> * **Fasiten etter Mosjøen:** Bare flyttingen av akuttfunksjoner fra Mosjøen har gitt **18,2 millioner kroner** i beregnet årlig merkostnad til ambulanse og pasientreiser, og kjørte kilometer for Mosjøen-ambulansene økte med **182 prosent** det første kvartalet etter omleggingen.
+> * **Underskudd på over hundre millioner:** I 2024 brukte Helgelandssykehuset **302 millioner kroner** på ambulanse mot en ramme på **168 millioner kroner** – et etterslep på 134 millioner kroner.
+> * **Utdatert på alle fronter:** Både regjeringens vedtak om to akuttsykehus, sviktende inntektstall i Mo i Rana, Helsereformutvalget (NOU 2026: 12) og Forsvarets forskningsinstitutts beredskapsrapport (26/010) peker i stikk motsatt retning av 2019-rapporten.
 
 ---
 
