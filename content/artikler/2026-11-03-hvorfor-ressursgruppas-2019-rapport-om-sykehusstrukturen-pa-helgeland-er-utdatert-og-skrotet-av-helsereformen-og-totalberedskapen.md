@@ -26,7 +26,6 @@ Siden den gang har virkeligheten innhentet skrivebordsplanen. Ikke bare har stat
 * **Regningen som ble utelatt i 2019:** Ressursgruppen la ikke inn økte ambulansekostnader i sin innstilling for ett sykehus i Mo i Rana, og Deloittes analyse avsatte bare 14–21 millioner kroner i året.
 * **Fasiten etter Mosjøen:** Bare flyttingen av akuttfunksjoner fra Mosjøen har gitt **18,2 millioner kroner** i beregnet årlig merkostnad til ambulanse og pasientreiser, og kjørte kilometer for Mosjøen-ambulansene økte med **182 prosent** det første kvartalet etter omleggingen.
 * **Underskudd på over hundre millioner:** I 2024 brukte Helgelandssykehuset **302 millioner kroner** på ambulanse mot en ramme på **168 millioner kroner** – et etterslep på 134 millioner kroner.
-* **Hvis ett sykehus – hvorfor ikke midt på Helgeland?** Egne reisetidstall fra 2018 viser at et geografisk midtpunkt nær Holandsvika gir **57,3 minutter** i vektet snitt-reisetid, mot **70,6 minutter** for Mo i Rana.
 * **Utdatert på alle fronter:** Både regjeringens vedtak om to akuttsykehus, sviktende inntektstall i Mo i Rana, Helsereformutvalget (NOU 2026: 12) og Forsvarets forskningsinstitutts beredskapsrapport (26/010) peker i stikk motsatt retning av 2019-rapporten.
 
 ---
@@ -37,7 +36,7 @@ Hele anbefalingen fra Ekstern ressursgruppe i mars 2019 bygde på at Helgelandss
 
 Beslutningstakerne forkastet denne modellen. Både Helse Nord RHF i desember 2019 og helseministeren i foretaksmøtet 27\. januar 2020 vedtok i stedet en **todelt modell** med akuttsykehus i både Mo i Rana og Sandnessjøen. I 2024 og 2025 ble denne linjen bekreftet på nytt som ett foretak med to likeverdige akuttsykehus.
 
-Dermed falt selve hovedforutsetningen for 2019-rapporten bort allerede året etter at den ble skrevet. Å bruke beregninger fra en modell med ett sykehus som sannhetsbevis i en vedtatt to-sykehusmodell, gir et skjevt bilde av dagens virkelighet.
+Dermed falt selve hovedforutsetningen for 2019-rapporten bort allerede året etter at den ble skrevet. Når regionen har to akuttsykehus i stedet for ett, fordeler pasienter, inntekter, fagfolk og ambulanseturer seg helt annerledes. Regnestykkene fra en plan med ett sykehus kan derfor ikke brukes til å styre den to-sykehusmodellen Helgeland faktisk har i dag.
 
 ---
 
@@ -72,7 +71,7 @@ I tillegg kom **2,4 millioner kroner** i opptrappingskostnader før flyttingen t
 
 ### Kjørte kilometer skjøt i været med 182 prosent
 
-Virksomhetsrapportene for 2025 og 2026 viser at antall ambulanseoppdrag i Mosjøen nesten ikke steg etter omleggingen, men fordi pasientene måtte fraktes langt forbi eget sykehus gjennom lange tunneler til Mo i Rana og Sandnessjøen, eksploderte kjørelengden og tiden per oppdrag:
+Virksomhetsrapportene for 2025 og 2026 viser at antall ambulanseoppdrag i Mosjøen nesten ikke steg etter omleggingen. Men fordi pasientene måtte fraktes langt forbi eget sykehus gjennom lange tunneler til Mo i Rana og Sandnessjøen, eksploderte kjørelengden og tiden per oppdrag:
 
 | Periode (Vefsn ambulansestasjon)  | Antall oppdrag | Kjørte kilometer   | Timer i oppdrag     | Antall biler |
 | --------------------------------- | -------------- | ------------------ | ------------------- | ------------ |
@@ -113,57 +112,24 @@ Selv om man ser bort fra driftstallene i 2026, står 2019-rapporten i strid med 
 
 ---
 
-## 6\. Hvis ett sykehus – hvorfor ikke midt på Helgeland? Holandsvika og reisetidene
+## 6\. Tallene fra veien avslører 2019-planens største hull
 
-Selv dersom man likevel skulle se på tanken om **ett felles akuttsykehus** for hele Helgeland, viser sykehusets egne tall og utredninger at **Mo i Rana** er det svakeste geografiske valget – mens et knutepunkt **midt på Helgeland**, som **Holandsvika (Nyland øst)** rundt én mil nord for Mosjøen, gir helt andre forutsetninger.
-
-![Reisetider sykehuslokasjoner](/images/reisetider_holandsvika_vs_byene.png)
-_Reisetider Holandsvika_
-
-### Knutepunktet der vei, tog og båt møtes
-
-* **Samferdsel på ett sted:** Fylkesvei 78 går rett gjennom Holandsvika og knytter området direkte til Mosjøen, Sandnessjøen og Mo i Rana. Nordlandsbanen passerer gjennom området ved den nedlagte togstasjonen, og i et høringsinnspill fra 2021 anslås det at et nytt togstopp vil gjøre at over 50 prosent av pasientgrunnlaget kan ta toget til sykehuset. Området ligger også ved Vefsnfjorden med etablert kaianlegg og havneplaner for dypvannskai.
-* **Best på luftambulanse:** Et internt notat fra Luftambulansetjenesten (24\. mai 2018) konkluderte med at en plassering i Holandsvika (Nyland) gir færrest begrensninger og flest ruter inn og ut for ambulansehelikopter.
-
-### Reisetidstallene fra 2018 slår fast forskjellen
-
-Tall fra Enhet for prehospitale tjenester i Helgelandssykehuset (2018) viser hvordan reisetiden med ambulanse (bil eller båt) slår ut for kommunene på Helgeland (unntatt Bindal, som sokner til Namsos). Siden Holandsvika ligger én mil nord for Mosjøen på vei mot Leirfjord, havner reisetiden dit mellom verdiene for **Vefsn** og det geografiske midtpunktet **«Midt»**:
-
-| Kommune / mål                   | Vefsn        | Midt (nær Holandsvika) | Alstahaug (Sandnessjøen) | Leirfjord    | Rana (Mo i Rana) |
-| ------------------------------- | ------------ | ---------------------- | ------------------------ | ------------ | ---------------- |
-| **Vektet snitt (80 625 innb.)** | **62,0 min** | **57,3 min**           | **64,9 min**             | **58,4 min** | **70,6 min**     |
-| **Rana** (27 562 innb.)         | 60 min       | 43 min                 | 75 min                   | 60 min       | 11 min           |
-| **Vefsn** (13 504 innb.)        | 11 min       | 17 min                 | 42 min                   | 27 min       | 60 min           |
-| **Brønnøy** (9 335 innb.)       | 135 min      | 152 min                | 107 min\*                | 122 min\*    | 195 min          |
-| **Alstahaug** (8 001 innb.)     | 42 min       | 33 min                 | 12 min                   | 15 min       | 75 min           |
-| **Hattfjelldal** (1 326 innb.)  | 55 min       | 72 min                 | 97 min                   | 82 min       | 112 min          |
-| **Sømna** (2 142 innb.)         | 155 min      | 172 min                | 137 min\*                | 152 min      | 215 min          |
-
-*(Tall med* *\** *inkluderer ambulansebåt. Kilde: Enhet for prehospitale tjenester i Helgelandssykehuset, 2018.)*
-
-* **Lavest snitt og færrest ambulanser:** Et sykehus midt på Helgeland gir den laveste gjennomsnittlige reisetiden i regionen (**57,3 minutter** i *Midt* og **62,0 minutter** i *Vefsn*), **8 til 13 minutter** kortere enn Mo i Rana (**70,6 minutter**). Prehospital enhet beregnet også at ett sykehus i Vefsn krever **16 bilambulanser** (2 nye, 14 mill. kr), mot **17** i Alstahaug/Leirfjord (21 mill. kr) og **18** i Rana/Hemnes (28 mill. kr).
-* **Under én time for de største miljøene:** Fra et midtpunkt nord for Mosjøen når både Rana (43–60 min), Alstahaug (33–42 min), Leirfjord (18–30 min) og Grane (25–42 min) sykehuset på under én time, samtidig som pasienter i Brønnøy og Sømna slipper over tre timers ambulansetur til Mo i Rana.
-
-### Hvorfor Holandsvika likevel aldri ble utredet
-
-Da Vefsn kommune nominerte tomten *Nyland øst* i 2021, avviste Helgelandssykehuset den allerede i første grovsiling i Swecos tomteutredning (**Styresak 34-2021**), fordi tomten lå utenfor regjeringens geografiske ramme for *«Sandnessjøen og omegn»*. Dermed har verken Oslo Economics, Ekstern ressursgruppe eller Sweco noen gang gjennomført en full utredning av Holandsvika.
-
-I tillegg peker kildene på konkrete lokale hindringer der i dag: Holandsvika mangler et etablert bymiljø, det ligger ikke inne investeringer til vann og avløp i Vefsns økonomiplan for 2024–2027, grunnforholdene krever fjerning av 500 000–800 000 kubikkmeter silt og leire i et område med kvikkleiresoner i nærheten, og Vefsn kommune har allerede regulert og bundet opp området gjennom opsjoner og intensjonsavtaler for grønn industri.
-
----
-
-## 7\. Konklusjon: 2019-planen holder verken på papiret eller på veien
-
-Når 2019-rapporten fra Ekstern ressursgruppe fortsatt brukes i debatten på Helgeland, hviler argumentasjonen på et grunnlag som ikke lenger finnes. Hovedmodellen med ett sykehus i Mo i Rana ble vraket av staten allerede i 2020, befolkningen bor tyngst i sør, inntektskalkylene i nord har sviktet, og både Helsereformutvalget og totalberedskapen krever lokale tjenester og reservekapasitet.
+Når 2019-rapporten fra Ekstern ressursgruppe fortsatt brukes i debatten på Helgeland, hviler argumentasjonen på et grunnlag som ikke lenger finnes. Hovedmodellen med ett sykehus ble vraket av staten i 2020, befolkningen bor tyngst i sør, inntektskalkylene i nord har sviktet, og både Helsereformutvalget og totalberedskapen krever lokale tjenester og reservekapasitet.
 
 Aller tydeligst er likevel fasiten på veien: Kostnadene ved å sette pasienter og akuttberedskap på hjul ble utelatt av ressursgruppen og kraftig undervurdert av Deloitte i 2019\. Etter nedleggelsen av døgnfunksjonene i Mosjøen betaler Helgelandssykehuset nå prisen i form av mangedoblet ambulansekjøring, økt slitasje på bilene og et årlig etterslep på over hundre millioner kroner i ambulanse og pasienttransport.
 
-Og selv om man skulle vende tilbake til tanken om *ett* felles sykehus på Helgeland, viser sykehusets egne tall fra 2018 at Mo i Rana kommer dårligst ut på reisetid og ambulansebehov. Skulle én lokalisering noen gang ha båret hele regionen, måtte det ha vært midt på Helgeland – ved et samferdselsknutepunkt som Holandsvika, der vei, tog og sjø møtes. I dagens vedtatte virkelighet er konklusjonen desto klarere: **2019-rapporten kan ikke brukes til å styre verken helsetilbudet eller beredskapen på Helgeland i 2026.**
+### Oppsummering: Hvis Helgeland bare skulle hatt ett akuttsykehus, måtte det ligget i Holandsvika
 
----
+Skulle man likevel vendt tilbake til tanken om ett felles akuttsykehus for hele regionen, viser sykehusets egne tall fra 2018 at Mo i Rana er det svakeste geografiske valget. Da måtte sykehuset ligget midt på Helgeland – ved knutepunktet **Holandsvika** rundt én mil nord for Mosjøen, der fylkesvei 78, Nordlandsbanen og Vefsnfjorden møtes.
+
+* **Kortest reisetid og færrest ambulanser:** Tall fra Prehospital enhet (2018) viser at et geografisk midtpunkt nær Holandsvika gir **57,3 minutter** i befolkningsvektet snitt-reisetid (og Vefsn **62,0 minutter**), mot **64,9 minutter** i Sandnessjøen og **70,6 minutter** i Mo i Rana. Et sykehus i Vefsn krever også færrest bilambulanser (16 biler mot 17 i Sandnessjøen og 18 i Mo i Rana), og Luftambulansetjenesten konkluderte i mai 2018 med at Holandsvika gir færrest begrensninger for helikopter.
+* **Aldri utredet:** Tomten i Holandsvika (Nyland øst) ble likevel avvist allerede i første siling i 2021 fordi den lå utenfor grensen for «Sandnessjøen og omegn» – og området er i dag i stedet regulert til grønn industri.
+
+![Reisetider sykehuslokasjoner](/images/reisetider_holandsvika_vs_byene.png)
+_Reisetider Holandsvika_
 
 ### Kildegrunnlag
 
 * **Utredninger fra 2018–2021:** Ekstern ressursgruppe (*Helgelandssykehuset 2025*, 19\. mars 2019); Prehospital enhet i Helgelandssykehuset (*Pasienttransport på Helgeland – akutte transporter og planlagte reiser*, 1\. juni 2018); Luftambulansetjenesten HF (notat 24\. mai og 6\. august 2018); Deloitte (*Alternativskillende økonomisk analyse / bæreevneanalyse*, Styresak 27-2019 av 27\. mars 2019); Oslo Economics (*Analyse av lokalisering av et stort akuttsykehus på Helgeland*, 12\. oktober 2018); KPMG (*Rapport undersøkelse av varslingssaker*, 18\. oktober 2019, Styresak 7/2020); Sweco (*Tomteutredning Nye Helgelandssykehuset*, Styresak 34-2021).
 * **Politiske vedtak og styredokumenter 2020–2026:** Foretaksmøteprotokoller for Helgelandssykehuset HF og Helse Nord RHF (2020–2025); Helgelandssykehuset HF Styresak 2-2025 (*Funksjons- og oppgavefordeling*, 24\. januar 2025); Helse Nord RHF Styresak 22-2025 (14\. mars 2025); Virksomhetsrapporter og budsjettinnspill i Helgelandssykehuset HF 2025–2026 (inkludert Styresak 74-2026 per august 2026, Styresak 86-2026 per september 2026, styremøte 28\. oktober 2026 og innspill til ØLP 2027–2030).
-* **Befolkning, lokalt næringsliv, helsereform og beredskap:** Statistisk sentralbyrå (befolkningstall per 1\. januar 2026); Vefsn kommune (*Økonomiplan 2024–2027* og nærings-/industriutredninger for Holandsvika/Nyland øst); Helsereformutvalget (NOU 2026: 12 *«Én helsetjeneste»*, november 2026); Forsvarets forskningsinstitutt (*FFI-Rapport 26/010: Nasjonal forsyningssikkerhet i krise og krig*, mars 2026); Helgelandsrådets NTP-innspill (2026); Regjeringen (*Nasjonal sikkerhetsstrategi* og *Meld. St. 9 (2024–2025) Totalberedskapsmeldingen*).
+* **Befolkning, lokalt næringsliv, helsereform og beredskap:** Statistisk sentralbyrå (befolkningstall per 1\. januar 2026); Vefsn kommune (regulering og industriutredninger for Holandsvika/Nyland øst); Helsereformutvalget (NOU 2026: 12 *«Én helsetjeneste»*, november 2026); Forsvarets forskningsinstitutt (*FFI-Rapport 26/010: Nasjonal forsyningssikkerhet i krise og krig*, mars 2026); Helgelandsrådets NTP-innspill (2026); Regjeringen (*Nasjonal sikkerhetsstrategi* og *Meld. St. 9 (2024–2025) Totalberedskapsmeldingen*).
