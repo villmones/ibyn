@@ -55,7 +55,7 @@ Når vilkårene som ble satt for nedleggelsen aldri ble finansiert eller innfrid
 
 I årevis har sentraliseringstilhengerne gjentatt at små steder ikke klarer å skaffe leger. Det brukes fortsatt som det tyngste argumentet mot å gjenreise et lokalsykehus i Mosjøen.
 
-I desember 2026 punkterte Vefsn kommune denne påstanden fullstendig. Da kommunen lyste ut seks nye legestillinger med kort søknadsfrist i såkalt nordsjøturnus – to uker på jobb og fire uker fri – meldte det seg **99 søkere**. Blant dem var det erfarne allmennleger, samfunnsmedisinere og sittende kommuneoverleger.
+I desember 2026 punkterte Vefsn kommune denne påstanden fullstendig. Da kommunen lyste ut seks nye legestillinger med kort søknadsfrist i såkalt nordsjøturnus – to uker på jobb og fire uker fri – meldte det seg **99 søkere**. Blant dem var det erfarne allmennleger, samfunnsmedisinere og sittende kommuneoverleger. Kommunen hadde sett samme effekt allerede i november 2025, da den ansatte nattleger på legevakten i nordsjøturnus og fikk mange gode søkere.
 
 Allerede i 2017 og 2018 viste sykehusets egne tall at Mosjøen hadde 12,5 søkere per utlyst legestilling, mot 7,2 i Mo i Rana. Fagfolk skyr ikke Mosjøen. De skyr uforutsigbare vaktordninger og en ledelse som avviser fleksible turnuser.
 
