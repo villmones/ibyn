@@ -942,7 +942,6 @@
     </footer>
 
     <script>
-        // EMERGENCY SWITCH: Set to true to display a pause notice and hide all articles
         // AUTOMATIC NEW YEAR SWITCH: Triggers at midnight Norwegian time (CET) on Jan 1, 2027
         // Set FORCE_NEW_YEAR to true to activate immediately, or visit ?nyttar to preview
         const FORCE_NEW_YEAR = false;
@@ -1109,8 +1108,6 @@
 
             // Halt remaining article and widget scripts
             throw new Error('New Year screen active.');
-        }
-            throw new Error("Site intentionally offline.");
         }
 
         const GITHUB_OWNER = 'villmones';
