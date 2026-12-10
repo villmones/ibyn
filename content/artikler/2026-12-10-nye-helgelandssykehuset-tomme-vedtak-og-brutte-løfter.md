@@ -69,7 +69,7 @@ I dag styrer helseforetaksmodellen sykehusene som konkurrerende bedrifter som ja
 
 Etterkrigstidens politikere bygget sykehus i Mosjøen med tomme lommer og sterk vilje. Dagens politikere har penger på bok, 99 leger i kø og et styringssystem som har vist at ufinansierte vedtak bare gir nedleggelser.
 
-Spørsmålet er ikke lenger om akuttsykehuset i Mosjøen kan gjenreises. Spørsmålet er hvor lenge de folkevalgte vil gjemme seg bak tomme vedtak og et styringssystem de selv har makt til å skrote.
+Spørsmålet er hvor lenge de folkevalgte vil gjemme seg bak tomme vedtak og et styringssystem de selv har makt til å skrote.
 
 ---
 
