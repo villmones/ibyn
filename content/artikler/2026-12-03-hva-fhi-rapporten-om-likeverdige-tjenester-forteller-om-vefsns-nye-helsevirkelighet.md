@@ -97,7 +97,7 @@ Fasiten høsten 2026 (styresak 86-2026 og 96-2026) ble et sviende nederlag for d
 
 * Fordi avstandseffekten reduserte innleggelsene og forkortet liggetidene, raste den faktiske ISF-indeksen på Mo ned til **1,17**.
 * Totalt tapte Helgelandssykehuset over **13 millioner kroner i sviktende ISF-inntekter** – til tross for at det totale pasientvolumet var høyt.
-* I tillegg oppsto pasientflukten som Oslo Economics advarte mot allerede i 2018: Pasienter fra sørlige og indre deler av Helgeland søker seg i økende grad sørover til Sykehusene i Trøndelag fremfor å reise nordover til Mo.
+* I tillegg oppsto pasientflukten som Oslo Economics advarte mot allerede i 2018: Pasienter fra sørlige og indre deler av Helgeland søker seg i økende grad sørover til sykehusene i Trøndelag fremfor å reise nordover til Mo.
 
 I styremøtet 28\. oktober 2026 måtte økonomiledelsen innrømme at de hadde lagt til grunn urealistiske forutsetninger i budsjettet. De hadde oversett at man ikke bare kan flytte et pasientgrunnlag i et regneark uten at selve avstanden endrer pasientatferden og forbruket av sykehustjenester.
 
