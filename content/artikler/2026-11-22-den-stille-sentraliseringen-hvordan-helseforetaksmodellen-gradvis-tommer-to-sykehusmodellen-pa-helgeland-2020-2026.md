@@ -31,7 +31,7 @@ Vedtaket fastslo at Helgelandssykehuset skulle organiseres som ett helseforetak 
 
 ### Hvorfor ble Mosjøen utelatt? Tanken om et felles nybygg sør for Korgfjellet
 
-Et av de mest brennbare spørsmålene i ettertid er hvorfor Mosjøen ikke ble nevnt med et eget akuttsykehus i 2020-vedtaket. Svaret forklares av den politiske forhistorien og den opprinnelige alliansen sør for Korgfjellet.
+Et av de mest brennbare spørsmålene i ettertid er hvorfor Mosjøen ikke ble nevnt i 2020-vedtaket. Svaret forklares av den politiske forhistorien og den opprinnelige alliansen sør for Korgfjellet.
 
 I årene 2018–2019 sto tolv kommuner på Helgeland – anført av Vefsn, Alstahaug og kyst- og sør-kommunene – samlet bak et felles krav om å etablere ett stort, felles akuttsykehus for hele regionen plassert sentralt sør for Korgfjellet. Målet var å forhindre at Mo i Rana ble enehersker, samtidig som man ville samle ressursene i et framtidsrettet storsykehus som erstattet de gamle, nedslitte sykehusbyggene i både Mosjøen og Sandnessjøen.
 
@@ -45,11 +45,9 @@ Fordi det nye akuttsykehuset «i omegnen» var forutsatt å dekke Mosjøen og op
 
 ### Det store tomrommet i 2020: Ingen spesialistløfter til Mosjøen
 
-Konsekvensen av denne forutsetningen var at Mosjøen ble stående helt uten forpliktende spesialistfunksjoner i selve 2020-vedtaket. I ettertid har det fra enkelte hold blitt fremstilt som om Mosjøen allerede i 2020 ble tilgodesett med en definert rolle med dagkirurgi, skadepoliklinikk og spesialisttjenester. En gransking av de faktiske dokumentene viser at dette ikke stemmer.
-
 I foretaksmøtet 27\. januar 2020 sluttet helseminister Bent Høie seg formelt til styrevedtaket i Helse Nord RHF (sak 137-2019). Der var Mosjøen overhodet ikke omtalt som et sykehus med konkrete spesialistfunksjoner, men ble utelukkende henvist til et åpent, uforpliktende utredningspunkt for samlokalisering med kommunen:
 
-&gt; *«I konseptfasen utredes etablering av polikliniske somatikk-tilbud samlokalisert med kommunale helsetjenester i Mosjøen. Som del av utredningen vurderes også det somatiske tilbudet til pasienter innen psykisk helsevern.»*
+> *«I konseptfasen utredes etablering av polikliniske somatikk-tilbud samlokalisert med kommunale helsetjenester i Mosjøen. Som del av utredningen vurderes også det somatiske tilbudet til pasienter innen psykisk helsevern.»*
 
 I saksframlegget til Helse Nord ble dette tilbudet eksplisitt definert som et **distriktsmedisinsk senter (DMS)**, og det ble uttrykkelig fastslått at det *ikke* skulle være spesialisthelsetjenestesenger i Mosjøen. Høies vedtak i 2020 innebar i realiteten at akuttsykehuset i Mosjøen ble lagt ned, uten at det ble gitt noe konkret innhold i retur i det eksisterende bygget. Det var ingen forpliktelser om dagkirurgi, ingen skadepoliklinikk, ingen egne subspesialiteter, og ingen døgnkontinuerlig slagalarm. Byen og fagmiljøet ble i praksis henvist til et usikkert utredningsspor i en udefinert fremtid – alt i påvente av det nye fellessykehuset som skulle reise seg «i omegnen».
 
