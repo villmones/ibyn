@@ -1,6 +1,6 @@
 ---
 draft: false
-title: "'Nye Helgelandssykehuset' - Tomme vedtak og brutte løfter"
+title: «Nye Helgelandssykehuset» - Tomme vedtak og brutte løfter
 summary: >-
   Det var aldri virkeligheten som stengte akuttsykehuset i Mosjøen. Det var
   tomme løfter, manglende bevilgninger og politikere som kuttet før erstatningen
