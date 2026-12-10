@@ -45,7 +45,7 @@ Slik gikk det ikke:
 * **Kapasitet i Sandnessjøen ble frosset:** De **15 millionene** som skulle øke kapasiteten i Sandnessjøen for å ta imot pasienter fra Mosjøen, ble satt på vent. Bare **45 millioner kroner** til vanlig vedlikehold ble stående igjen.
 * **Ulovlige forhold og frosne medisiner:** Døgnpostene i Mosjøen ble stengt uten at en ny ambulansestasjon sto klar. Det ga gjentatte pålegg fra Arbeidstilsynet om uforsvarlige bo- og arbeidsforhold i kjelleren fra 1961, og varsler om akuttmedisiner som fryser i bilene om vinteren.
 
-Det ble også lovet opprusting ved de to gjenværende akuttsykehusene. I Mo i Rana ble intensivavdelingen utvidet med 6,3 årsverk for å ta imot pasientene fra sør. Nå har kuttene kommet til Rana også: I desember 2026 fjernes seks årsverk fra intensiven, og fire spesialsykepleiere omplasseres – inkludert fagfolk sykehuset nylig hentet nordover.
+Det ble også lovet opprusting ved de to gjenværende akuttsykehusene. I Mo i Rana ble intensivavdelingen utvidet med 6,3 årsverk for å ta imot pasientene fra sør. Da pasientstrømmen fra Mosjøen ikke slo til som beregnet, rammet kuttene Rana også: I desember 2026 fjernes seks årsverk fra intensiven, og fire spesialsykepleiere omplasseres – inkludert fagfolk sykehuset nylig hentet nordover.
 
 Når vilkårene som ble satt for nedleggelsen aldri ble finansiert eller innfridd – og selv de gjenværende akuttsykehusene nå må kutte – faller også hele grunnlaget for å tviholde på den.
 
