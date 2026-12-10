@@ -943,31 +943,173 @@
 
     <script>
         // EMERGENCY SWITCH: Set to true to display a pause notice and hide all articles
-        const SITE_OFFLINE = false;
+        // AUTOMATIC NEW YEAR SWITCH: Triggers at midnight Norwegian time (CET) on Jan 1, 2027
+        // Set FORCE_NEW_YEAR to true to activate immediately, or visit ?nyttar to preview
+        const FORCE_NEW_YEAR = false;
+        const NEW_YEAR_START = new Date('2027-01-01T00:00:00+01:00');
+        const isPreviewMode = new URLSearchParams(window.location.search).has('nyttar');
+        const showNewYearScreen = FORCE_NEW_YEAR || isPreviewMode || Date.now() >= NEW_YEAR_START.getTime();
 
-        if (SITE_OFFLINE) {
+        if (showNewYearScreen) {
             document.addEventListener('DOMContentLoaded', () => {
-                updatePaperDateline();
-                fetchWeather();
-                fetchPowerPriceNO4();
-                const catNav = document.getElementById('category-nav');
-                if (catNav) catNav.style.display = 'none';
-                
-                document.querySelector('main').innerHTML = `
-                    <article class="full-article" style="max-width: 760px; margin: 3rem auto;">
-                        <div class="full-article-inner">
-                            <span class="kicker">DRIFTSMELDING &bull; MIDLERTIDIG PAUSE</span>
-                            <h1 style="font-size: 2.1rem; margin-bottom: 1.2rem;">Nettstedet har tatt en pause</h1>
-                            <div class="article-body" style="margin-top: 1rem; padding-top: 1.2rem;">
-                                <p><strong>iByn.no</strong> er et uavhengig, privat informasjonsprosjekt med fokus på Mosjøen og Vefsn. Nettstedet har for tiden tatt en pause, og publisering av nytt innhold er midlertidig stilt i bero.</p>
-                                <p style="margin-bottom: 0; color: var(--muted-color); font-size: 0.95rem;">
-                                    Takk for besøket.
-                                </p>
-                            </div>
+                document.title = 'Godt nyttår! – iByn';
+
+                // Replace the entire page with a fullscreen New Year greeting
+                document.body.style.margin = '0';
+                document.body.style.padding = '0';
+                document.body.style.overflow = 'hidden';
+                document.body.style.background = '#0b1120';
+
+                document.body.innerHTML = `
+                    <div id="ny-screen" style="
+                        position: fixed;
+                        inset: 0;
+                        display: flex;
+                        flex-direction: column;
+                        align-items: center;
+                        justify-content: center;
+                        text-align: center;
+                        padding: 2rem;
+                        background: radial-gradient(circle at 50% 35%, #1e293b 0%, #0b1120 75%);
+                        color: #f8fafc;
+                        z-index: 99999;
+                        overflow: hidden;
+                    ">
+                        <canvas id="ny-canvas" style="
+                            position: absolute;
+                            inset: 0;
+                            width: 100%;
+                            height: 100%;
+                            pointer-events: none;
+                        "></canvas>
+
+                        <div style="position: relative; z-index: 2; max-width: 720px;">
+                            <div style="
+                                font-family: 'Times New Roman', Times, serif;
+                                font-size: clamp(1.8rem, 4vw, 2.6rem);
+                                font-weight: 900;
+                                letter-spacing: -1px;
+                                color: #f8fafc;
+                                margin-bottom: 1.5rem;
+                            ">iByn</div>
+
+                            <h1 style="
+                                font-family: 'Georgia', serif;
+                                font-size: clamp(2.8rem, 8vw, 5.5rem);
+                                font-weight: 700;
+                                line-height: 1.1;
+                                margin: 0 0 1.2rem 0;
+                                color: #ffffff;
+                                text-shadow: 0 4px 24px rgba(0, 0, 0, 0.45);
+                            ">Godt nyttår!</h1>
+
+                            <div style="
+                                width: 72px;
+                                height: 3px;
+                                background: #b91c1c;
+                                margin: 0 auto 1.6rem auto;
+                            "></div>
+
+                            <p style="
+                                font-family: system-ui, -apple-system, sans-serif;
+                                font-size: clamp(1rem, 2.2vw, 1.25rem);
+                                line-height: 1.65;
+                                color: #cbd5e1;
+                                margin: 0 auto 2rem auto;
+                                max-width: 560px;
+                            ">
+                                Takk for følget, lesetiden og engasjementet gjennom 2026.<br>
+                                Ønsker alle i Mosjøen, Vefsn og resten av Helgeland et riktig godt 2027.
+                            </p>
+
+                            <p style="
+                                font-family: system-ui, -apple-system, sans-serif;
+                                font-size: 0.85rem;
+                                letter-spacing: 0.5px;
+                                color: #94a3b8;
+                                margin: 0;
+                            ">
+                                &copy; Geir Villmones / iByn.no
+                            </p>
                         </div>
-                    </article>
+                    </div>
                 `;
+
+                // Subtle canvas fireworks animation (disabled if user prefers reduced motion)
+                if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+                    const canvas = document.getElementById('ny-canvas');
+                    const ctx = canvas.getContext('2d');
+                    const particles = [];
+                    const palette = ['#f8fafc', '#fbbf24', '#f87171', '#60a5fa', '#e2e8f0'];
+
+                    const resize = () => {
+                        canvas.width = window.innerWidth;
+                        canvas.height = window.innerHeight;
+                    };
+                    resize();
+                    window.addEventListener('resize', resize);
+
+                    // Spawn a single firework burst at a random upper-screen coordinate
+                    const spawnBurst = () => {
+                        const x = Math.random() * canvas.width * 0.8 + canvas.width * 0.1;
+                        const y = Math.random() * canvas.height * 0.45 + canvas.height * 0.1;
+                        const color = palette[Math.floor(Math.random() * palette.length)];
+                        const count = 36;
+
+                        for (let i = 0; i < count; i++) {
+                            const angle = (Math.PI * 2 * i) / count + (Math.random() - 0.5) * 0.2;
+                            const speed = 1.2 + Math.random() * 2.8;
+                            particles.push({
+                                x,
+                                y,
+                                vx: Math.cos(angle) * speed,
+                                vy: Math.sin(angle) * speed,
+                                alpha: 1,
+                                decay: 0.01 + Math.random() * 0.012,
+                                size: 1.5 + Math.random() * 1.8,
+                                color
+                            });
+                        }
+                    };
+
+                    // Animation loop with gentle fade trail
+                    const tick = () => {
+                        ctx.fillStyle = 'rgba(11, 17, 32, 0.18)';
+                        ctx.fillRect(0, 0, canvas.width, canvas.height);
+
+                        for (let i = particles.length - 1; i >= 0; i--) {
+                            const p = particles[i];
+                            p.x += p.vx;
+                            p.y += p.vy;
+                            p.vy += 0.03; // Light gravity
+                            p.alpha -= p.decay;
+
+                            if (p.alpha <= 0) {
+                                particles.splice(i, 1);
+                                continue;
+                            }
+
+                            ctx.globalAlpha = p.alpha;
+                            ctx.fillStyle = p.color;
+                            ctx.beginPath();
+                            ctx.arc(p.x, p.y, p.size, 0, Math.PI * 2);
+                            ctx.fill();
+                        }
+
+                        ctx.globalAlpha = 1;
+                        requestAnimationFrame(tick);
+                    };
+
+                    spawnBurst();
+                    setTimeout(spawnBurst, 450);
+                    setInterval(spawnBurst, 1600);
+                    requestAnimationFrame(tick);
+                }
             });
+
+            // Halt remaining article and widget scripts
+            throw new Error('New Year screen active.');
+        }
             throw new Error("Site intentionally offline.");
         }
 
