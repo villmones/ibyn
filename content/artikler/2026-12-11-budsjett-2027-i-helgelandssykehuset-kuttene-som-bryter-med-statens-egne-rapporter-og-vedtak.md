@@ -6,9 +6,9 @@ title: >-
 summary: >-
   Til styremøtet 16\. desember 2026 legger administrerende direktør i
   Helgelandssykehuset HF fram et nytt budsjett med knallharde innstramminger. I
-  **Styresak 105-2026 Budsjett 2027** skal foretaket spare **73,0 millioner
-  kroner** (110,8 millioner kroner før risikovekting) for å levere et overskudd
-  på **25 millioner kroner** i 2027.
+  Styresak 105-2026 Budsjett 2027 skal foretaket spare 73,0 millioner kroner
+  (110,8 millioner kroner før risikovekting) for å levere et overskudd på 25
+  millioner kroner i 2027.
 image: /images/budsjett_2027_hsyk_brutt_logikk.png
 kicker: HELSE
 date: 2026-12-11
