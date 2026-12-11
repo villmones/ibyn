@@ -88,3 +88,17 @@ Den mest grunnleggende sprekken i **Budsjett 2027** skyldes ikke bare lokale val
 Flertallet i Helsereformutvalget (**NOU 2026: 12, kapittel 32**) konkluderer derfor med at dagens modell ikke fungerer. Flertallet anbefaler å **avvikle de regionale helseforetakene**, fjerne stykkprisfinansieringen for øyeblikkelig hjelp i sykehusene, og flytte finansieringen av større sykehusinvesteringer direkte over til Stortinget og statsbudsjettet.
 
 Inntil en slik reform blir gjennomført, står Helgelandssykehusets **Budsjett 2027** igjen som et skoleeksempel på det utvalget advarer mot: Et budsjett som på papiret gir 25 millioner kroner i pluss, men som i virkeligheten bygger ned beredskapen, sliter ut fagfolkene og skyver regningen over på kommunene, ambulansetjenesten og pasientene. Når styret setter seg ved bordet onsdag 16\. desember og eventuelt vedtar dette budsjettet uten at verken den nye ambulansestasjonen eller de 21 millionene til intermediærsenger i Mosjøen er gjort rede for, tar de samtidig ansvar for å gjøre papirtallene viktigere enn beredskapen i distriktet.
+
+---
+
+## Kilder
+
+* **Budsjett 2027 og tiltaksplan:** Helgelandssykehuset HF, Styresak 105-2026 *Budsjett 2027* (datert 9\. desember 2026, til styremøte 16\. desember 2026, inkludert Vedlegg 1 og Vedlegg 2).
+* **Intermediærpost i Mosjøen og Vefsna Helseklynge:** Helgelandssykehuset HF, Styresak 34-2026 *Plan for etablering av Vefsna Helseklynge og intermediærpost i Mosjøen* (datert 23\. april 2026, behandlet 29\. april 2026, inkludert Vedlegg 2 *Revidert søknad Vefsna Helseklynge* av 18\. februar 2026 og Vedlegg 3 *Tilsagnsbrev fra Helse Nord RHF* av 24\. februar 2026); Helse Nord RHF, *Foretaksmøteprotokoll 28\. august 2026* (særskilt tilskudd til Intermediærpost Mosjøen); Vefsn kommune, *Økonomiplan 2027–2030 og Budsjett 2027 – Kommunedirektørens innstilling* (til behandling 16\. desember 2026).
+* **Ny ambulansestasjon i Mosjøen:** Helgelandssykehuset HF, Styresak 114-2024 *Budsjett 2025*, Styresak 48-2025 *Ny ambulansestasjon Mosjøen* (26\. mai 2025) og Styresak 93-2025 *Investeringer 2026–2029*, samt Statsforvalteren i Nordlands klagevedtak i november 2026.
+* **Besøksrestriksjoner og smittepress:** Helgelandssykehuset HF, pressemelding/informasjon *Besøksrestriksjoner i sengeposter i Helgelandssykehuset* (desember 2026).
+* **Pasientstrømmer, sengebelegg og ambulansetid:** Helgelandssykehuset HF, Styresak 66-2026 *Pasientforløp og pasientsikkerhet etter funksjons- og oppgavefordeling – Pasientstrømanalyse* (datert 19\. august 2026).
+* **Utstyrshavarier, økonomi og samhandlingsavvik:** Helgelandssykehuset HF, Styresak 86-2026 *Virksomhetsrapport pr. september 2026* (datert 21\. oktober 2026) og transkript fra styremøtet 28\. oktober 2026.
+* **Strukturvedtak og fødetilbud:** Protokoller fra foretaksmøter i Helse Nord RHF 3\. juli 2024, 30\. august 2024, 24\. mars 2025 og 4\. juli 2025, samt *Nasjonal helse- og samhandlingsplan* (Meld. St. 9 (2023–2024)).
+* **Bemanningskrise og press på kommunene:** *Helsepersonellplan 2040* (Meld. St. 11 (2025–2026)), NOU 2026: 6 *«Den nye velferdskommunen»* og Folkehelseinstituttets rapport *Tilgang til likeverdige kommunale tjenester* (oktober 2026).
+* **Helseberedskap og styringsmodell:** Helsereformutvalget, NOU 2026: 12 *«Én helsetjeneste»* (kapittel 6.2.4, 13, 14, 28 og 32).
