@@ -1,5 +1,5 @@
 ---
-draft: false
+draft: true
 title: >-
   Budsjett 2027 i Helgelandssykehuset. Kuttene som bryter med statens egne
   rapporter og vedtak
