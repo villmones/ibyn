@@ -542,13 +542,30 @@
         }
 
         .ibyn-toc-list li {
+            display: flex;
+            align-items: baseline;
+            gap: 0.45rem;
             margin-bottom: 0.35rem;
             line-height: 1.4;
         }
 
+        /* Add dash marker before H2 items */
+        .ibyn-toc-list li::before {
+            content: '–';
+            color: var(--accent-color);
+            font-weight: 700;
+            flex-shrink: 0;
+        }
+
         .ibyn-toc-list li.toc-h3 {
-            padding-left: 1rem;
+            padding-left: 1.1rem;
             font-size: 0.88rem;
+        }
+
+        /* Use a subtle dot marker for H3 sub-items */
+        .ibyn-toc-list li.toc-h3::before {
+            content: '·';
+            color: var(--muted-color);
         }
 
         .ibyn-toc-list a {
