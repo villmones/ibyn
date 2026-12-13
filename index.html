@@ -493,6 +493,74 @@
         .full-article .article-body h3 {
             margin: 1.8rem 0 0.8rem;
             line-height: 1.3;
+            scroll-margin-top: 1.5rem;
+        }
+
+        /* Clickable Table of Contents */
+        .ibyn-toc {
+            font-family: system-ui, -apple-system, sans-serif;
+            background: #f8fafc;
+            border: 1px solid var(--border-color);
+            border-left: 3px solid var(--accent-color);
+            border-radius: 0 4px 4px 0;
+            padding: 0.9rem 1.15rem;
+            margin: 1.25rem 0 0 0;
+        }
+
+        .ibyn-toc summary {
+            font-size: 0.8rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.6px;
+            color: var(--text-color);
+            cursor: pointer;
+            list-style: none;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .ibyn-toc summary::-webkit-details-marker {
+            display: none;
+        }
+
+        .ibyn-toc summary::after {
+            content: '▾';
+            font-size: 0.9rem;
+            color: var(--muted-color);
+            transition: transform 0.15s ease;
+        }
+
+        .ibyn-toc:not([open]) summary::after {
+            transform: rotate(-90deg);
+        }
+
+        .ibyn-toc-list {
+            list-style: none;
+            margin: 0.7rem 0 0 0;
+            padding: 0;
+        }
+
+        .ibyn-toc-list li {
+            margin-bottom: 0.35rem;
+            line-height: 1.4;
+        }
+
+        .ibyn-toc-list li.toc-h3 {
+            padding-left: 1rem;
+            font-size: 0.88rem;
+        }
+
+        .ibyn-toc-list a {
+            color: #334155;
+            text-decoration: none;
+            font-size: 0.92rem;
+            transition: color 0.15s ease;
+        }
+
+        .ibyn-toc-list a:hover {
+            color: var(--accent-color);
+            text-decoration: underline;
         }
 
         /* Constrain all images within screen width */
@@ -1380,6 +1448,73 @@
             });
         }
 
+        // Build a clickable Table of Contents from h2 and h3 headings inside the article body
+        function buildTableOfContents(container) {
+            if (!container) return;
+            const body = container.querySelector('.article-body');
+            if (!body) return;
+
+            const headings = Array.from(body.querySelectorAll('h2, h3'));
+            // Only show TOC when the article has at least 2 headings
+            if (headings.length < 2) return;
+
+            const usedIds = new Set();
+            const list = document.createElement('ul');
+            list.className = 'ibyn-toc-list';
+
+            headings.forEach((heading, index) => {
+                const text = heading.textContent.trim();
+                if (!text) return;
+
+                // Generate a clean, unique slug ID for each heading
+                let baseId = text
+                    .toLowerCase()
+                    .replace(/æ/g, 'ae')
+                    .replace(/ø/g, 'o')
+                    .replace(/å/g, 'a')
+                    .replace(/[^a-z0-9]+/g, '-')
+                    .replace(/^-+|-+$/g, '') || `seksjon-${index + 1}`;
+
+                let uniqueId = baseId;
+                let counter = 2;
+                while (usedIds.has(uniqueId)) {
+                    uniqueId = `${baseId}-${counter++}`;
+                }
+                usedIds.add(uniqueId);
+                heading.id = uniqueId;
+
+                const li = document.createElement('li');
+                if (heading.tagName === 'H3') li.className = 'toc-h3';
+
+                const link = document.createElement('a');
+                link.href = `#${uniqueId}`;
+                link.textContent = text;
+                link.addEventListener('click', (e) => {
+                    // Prevent hashchange from triggering handleRoute() and scrolling to top
+                    e.preventDefault();
+                    heading.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                });
+
+                li.appendChild(link);
+                list.appendChild(li);
+            });
+
+            if (list.children.length < 2) return;
+
+            const toc = document.createElement('details');
+            toc.className = 'ibyn-toc';
+            toc.open = true;
+
+            const summary = document.createElement('summary');
+            summary.textContent = 'Innhold i denne analysen';
+
+            toc.appendChild(summary);
+            toc.appendChild(list);
+
+            // Insert TOC directly above the article body
+            body.parentNode.insertBefore(toc, body);
+        }
+
         function renderCategoryNav() {
             const navContainer = document.getElementById('category-nav');
             const kickers = [...new Set(allArticles.map(a => (a.kicker || 'ANALYSE').toUpperCase()))];
@@ -1677,6 +1812,7 @@
             `;
             setupImageZoom();
             enhanceMarkdownTables(fullContainer);
+            buildTableOfContents(fullContainer);
             updateReportSchema(article);
         }
 
