@@ -42,7 +42,7 @@ Det tydeligste bruddet i budsjettet handler om sengekapasiteten. I **Styresak 10
 
 Denne planen kolliderer direkte med det sykehuset selv dokumenterte i **Styresak 66-2026 Pasientforløp og pasientsikkerhet etter funksjons- og oppgavefordeling** (datert 19\. august 2026). Analysen viste at da akuttsykehuset i Mosjøen ble lagt ned i oktober 2025, ble bare **9 av de 13 medisinske sengene** erstattet ved de to andre sykehusene. Resultatet vinteren 2025/26 var et gjennomsnittlig belegg på **93,1 prosent** på medisinsk sengepost i Mo i Rana og **86,5 prosent** i Sandnessjøen – begge godt over den anbefalte grensen på 85 prosent.
 
-&gt; «Det har oppstått uklarhet om hvilket akuttsykehus pasienten skulle sendes til, slik at ambulansen måtte endre destinasjon underveis i oppdraget.» — Fra Styresak 66-2026 (19\. august 2026).
+> «Det har oppstått uklarhet om hvilket akuttsykehus pasienten skulle sendes til, slik at ambulansen måtte endre destinasjon underveis i oppdraget.» — Fra Styresak 66-2026 (19\. august 2026).
 
 At sengepostene allerede står under hardt press om vinteren, ble understreket på nytt i desember 2026\. Da gikk Helgelandssykehuset ut med en pressemelding om **besøksrestriksjoner på medisinske og kirurgiske sengeposter i Sandnessjøen og Mo i Rana** på grunn av høyt smittetrykk av luftveisinfeksjoner. For å beskytte sårbare pasienter mot smitte ber sykehuset pårørende om å begrense besøkene til faste besøkstider, og regner med at situasjonen vil vare til over nyttår.
 
