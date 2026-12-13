@@ -29,7 +29,7 @@ Allerede høsten 2022 ble byggeprosjektet stilt i bero fordi økonomien sviktet.
 
 Det som faktisk kom ut av «Nye Helgelandssykehuset», er et nybygd kommunalt distriktsmedisinsk senter i Brønnøysund til 223 millioner kroner. Akuttsykehuset i Mosjøen ble lagt ned uten at det lovede hovedsykehuset sør for Korgfjellet noen gang ble bygget. Samtidig som byggene ble holdt på vent i påvente av et nytt sykehus, vokste vedlikeholdsetterslepet til 962 millioner kroner – i tillegg til 170 millioner kroner i medisinsk utstyr som har passert teknisk levetid.
 
-Nå er foretaket presset ned på en ordinær investeringsramme på bare 50 til 55 millioner kroner i året fra 2027\. Da styret i 2025 ba om én milliard kroner over fem år for å redde bygg og utstyr, var svaret nei. Det samme mønsteret gjentok seg da staten i 2025 ga oppdrag om å utrede en ny felles sengepost (intermediærpost) i Mosjøen uten å sende med én krone i finansiering. Resultatet ble en halvferdig omstilling der regningen havnet i lokalsamfunnet.
+Nå er foretaket presset ned på en ordinær investeringsramme på bare 50 til 55 millioner kroner i året fra 2027\. Da styret i 2025 ba om én milliard kroner over fem år for å redde bygg og utstyr, var svaret nei.  Resultatet ble en halvferdig omstilling der regningen havnet i lokalsamfunnet.
 
 ---
 
