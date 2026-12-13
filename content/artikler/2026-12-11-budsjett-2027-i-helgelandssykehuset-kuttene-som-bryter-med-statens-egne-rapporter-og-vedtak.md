@@ -1,7 +1,7 @@
 ---
 draft: false
 title: >-
-  Budsjett 2027 i Helgelandssykehuset. Kuttene som bryter med statens egne
+  Budsjett 2027 i Helgelandssykehuset. Kuttene som utfordrer statens egne
   rapporter og vedtak
 summary: >-
   Til styremøtet 16. desember 2026 legger administrerende direktør i
