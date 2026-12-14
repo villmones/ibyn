@@ -242,11 +242,15 @@
             color: white;
         }
 
-        /* Main Container */
+        /* Main Container - no top margin so stat-bar sits flush under header */
         main {
             max-width: 1140px;
-            margin: 2rem auto;
+            margin: 0 auto 2rem;
             padding: 0 1rem;
+        }
+
+        #newspaper-frontpage {
+            margin-top: 1.5rem;
         }
 
         /* Visible frontpage disclaimer clarifying platform purpose */
@@ -266,9 +270,10 @@
         .stat-bar {
             background: var(--card-bg);
             border: 1px solid var(--border-color);
+            border-top: none; /* Flush against the header bottom border */
             border-left: 4px solid var(--accent-color);
-            padding: 0 1.2rem; /* No top/bottom padding */
-            margin-bottom: 1.5rem;
+            padding: 0 0 0 1.2rem; /* No top, right, or bottom padding */
+            margin-bottom: 0;
             display: flex;
             align-items: center;
             gap: 1rem;
@@ -723,12 +728,12 @@
             line-height: 1.5;
         }
 
-        /* Single Article View (Full Story) */
+        /* Single Article View (Full Story) - keep top spacing below header */
         #single-article-view {
             display: none;
             width: 100%;
             max-width: 800px;
-            margin: 0 0 3rem 0;
+            margin: 1.5rem 0 3rem 0;
         }
 
         .back-button {
@@ -1224,7 +1229,7 @@
             /* Remove outer horizontal padding on main container for mobile */
             main { 
                 padding: 0; 
-                margin: 1rem auto; 
+                margin: 0 auto 1rem; 
             }
 
             /* Make cards span edge-to-edge without side borders */
@@ -1258,11 +1263,15 @@
             .stat-bar {
                 flex-direction: column;
                 align-items: stretch;
-                gap: 0.5rem;
+                gap: 0.4rem;
                 border-left: none;
                 border-right: none;
-                border-top: 3px solid var(--accent-color);
-                padding: 0 0.75rem; /* No top/bottom padding on mobile */
+                border-top: none;
+                padding: 0.4rem 0 0 0;
+            }
+
+            .stat-bar-label {
+                padding: 0 0.75rem;
             }
 
             .stat-combobox {
