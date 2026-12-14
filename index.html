@@ -547,6 +547,32 @@
             transform: translateY(-1px);
         }
 
+        /* Optional methodology / footnote box at the bottom of statistics modal */
+        .stat-modal-note {
+            font-family: system-ui, -apple-system, sans-serif;
+            font-size: 0.84rem;
+            line-height: 1.5;
+            color: var(--muted-color);
+            background: #f8fafc;
+            border-left: 3px solid #94a3b8;
+            padding: 0.65rem 0.9rem;
+            margin-bottom: 1rem;
+            border-radius: 0 4px 4px 0;
+        }
+
+        .stat-modal-note p {
+            margin-bottom: 0.4rem;
+        }
+
+        .stat-modal-note p:last-child {
+            margin-bottom: 0;
+        }
+
+        .stat-modal-note a {
+            color: var(--accent-color);
+            text-decoration: underline;
+        }
+
         .stat-modal-meta {
             font-family: system-ui, -apple-system, sans-serif;
             font-size: 0.8rem;
@@ -1377,6 +1403,7 @@
             <canvas id="stat-chart-canvas"></canvas>
         </div>
         <div id="stat-modal-action" class="stat-modal-action" style="display: none;"></div>
+        <div id="stat-modal-note" class="stat-modal-note" style="display: none;"></div>
         <div class="stat-modal-meta">
             <span id="stat-modal-source"></span>
             <span id="stat-modal-updated"></span>
@@ -1681,13 +1708,21 @@
                 .replace(/\[([^\]]+)\]\(.*?\)/g, '$1')
                 .replace(/[#>*_`~-]/g, '')
                 .trim();
-            const firstParagraph = plain.split(/\n\s*\n/)[0] || plain;
+            const firstParagraph = plain.split(/
+\s*
+/)[0] || plain;
             return firstParagraph.length > 220 ? firstParagraph.substring(0, 220) + '…' : firstParagraph;
         }
 
         function parseFrontmatter(rawText, filename) {
             const slug = filename.replace(/\.md$/, '');
-            const frontmatterRegex = /^---\r?\n([\s\S]*?)\r?\n---\r?\n?([\s\S]*)$/;
+            const frontmatterRegex = /^---
+?
+([\s\S]*?)
+?
+---
+?
+?([\s\S]*)$/;
             const match = rawText.match(frontmatterRegex);
 
             const metadata = {
@@ -1707,13 +1742,16 @@
                 const yamlBlock = match[1];
                 metadata.body = match[2].trim();
 
-                const lines = yamlBlock.split(/\r?\n/);
+                const lines = yamlBlock.split(/
+?
+/);
                 let currentKey = null;
                 let multilineBuffer = [];
 
                 const saveField = (key, buffer) => {
                     if (!key || buffer.length === 0) return;
-                    const joinChar = (key === 'body') ? '\n' : ' ';
+                    const joinChar = (key === 'body') ? '
+' : ' ';
                     metadata[key] = buffer.join(joinChar).replace(/^["']([\s\S]*)["']$/, '$1').trim();
                 };
 
@@ -1729,12 +1767,12 @@
                         } else if (val !== '') {
                             multilineBuffer = [val];
                         }
-                    } else if (currentKey && (line.startsWith(' ') || line.startsWith('\t') || line.trim() === '')) {
+                    } else if (currentKey && (line.startsWith(' ') || line.startsWith('	') || line.trim() === '')) {
                         multilineBuffer.push(line.replace(/^\s{2}/, ''));
                     }
                 }
                 saveField(currentKey, multilineBuffer);
-                if (metadata.body) metadata.body = metadata.body.replace(/\\([#*_`~\[\]()>-])/g, '$1');
+                if (metadata.body) metadata.body = metadata.body.replace(/\([#*_`~\[\]()>-])/g, '$1');
             }
             return metadata;
         }
@@ -2454,7 +2492,7 @@
             const q = query.trim().toLowerCase();
             const matches = statsData.filter(item => {
                 if (!q) return true;
-                const haystack = `${item.title || ''} ${item.category || ''} ${item.summary || ''} ${(item.keywords || []).join(' ')}`.toLowerCase();
+                const haystack = `${item.title || ''} ${item.category || ''} ${item.summary || ''} ${item.note || ''} ${(item.keywords || []).join(' ')}`.toLowerCase();
                 return haystack.includes(q);
             });
 
@@ -2524,7 +2562,7 @@
             });
         }
 
-        // Open modal and render Markdown summary, optional image, Chart.js graph, and optional article button
+        // Open modal and render Markdown summary, optional image, Chart.js graph, action button, and footnote
         function openStatModal(statId) {
             const item = statsData.find(s => s.id === statId);
             if (!item) return;
@@ -2538,6 +2576,7 @@
             const imageEl = document.getElementById('stat-modal-image');
             const chartContainer = document.getElementById('stat-chart-container');
             const actionEl = document.getElementById('stat-modal-action');
+            const noteEl = document.getElementById('stat-modal-note');
             const sourceEl = document.getElementById('stat-modal-source');
             const updatedEl = document.getElementById('stat-modal-updated');
 
@@ -2589,6 +2628,20 @@
                 } else {
                     actionEl.innerHTML = '';
                     actionEl.style.display = 'none';
+                }
+            }
+
+            if (noteEl) {
+                if (item.note && item.note.trim() !== '') {
+                    const noteText = item.note.trim();
+                    const prefixed = /^(\*\*)?merknad\s*:/i.test(noteText)
+                        ? noteText
+                        : `**Merknad:** ${noteText}`;
+                    noteEl.innerHTML = window.marked ? marked.parse(prefixed) : prefixed;
+                    noteEl.style.display = 'block';
+                } else {
+                    noteEl.innerHTML = '';
+                    noteEl.style.display = 'none';
                 }
             }
 
