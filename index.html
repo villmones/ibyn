@@ -2341,16 +2341,18 @@
         // STATISTICS COMBOBOX & CHART.JS MODAL
         // ==========================================
         const STATS_PATH = 'content/statistikk.json';
+        // Set ENABLE_STATS to true when ready to launch for all visitors, or use ?statistikk in the URL to preview
+        const ENABLE_STATS = false;
+        const showStatsFeature = ENABLE_STATS || new URLSearchParams(window.location.search).has('statistikk');
+
         let statsData = [];
         let activeStatChart = null;
 
         // Fetch statistics JSON from local path with GitHub raw fallback
         async function loadStatistics() {
-            const cacheParam = `?t=${Math.floor(Date.now() / 60000)}`;
-            let data = null;
+            if (!showStatsFeature) return;
 
-            try {
-                const localRes = await fetch(`/${STATS_PATH}${cacheParam}`);
+            const cacheParam = `?t=${Math.floor(Date.now() / 60000)}`;
                 if (localRes.ok) {
                     data = await localRes.json();
                 }
