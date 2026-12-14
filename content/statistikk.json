@@ -426,14 +426,16 @@
     "keywords": [
       "statlige arbeidsplasser",
       "sykehus",
+      "brønnøy",
+      "brønnøysund",
       "vefsn",
       "alstahaug",
       "rana",
       "sør-helgeland",
       "nord-helgeland"
     ],
-    "highlight": "Vefsn ligger lavest av byene med 4,1 %, mot 7,7 % i Alstahaug og 7,2 % i Rana",
-    "summary": "Når man slår sammen ordinære statsetater (tabell 12628) og helse- og sosialarbeidere på sykehusene (tabell 07944), blir fordelingen på Helgeland tydelig:\n\n- **Alstahaug:** 577 jobber (7,7 % av 7 465 innbyggere). Nesten alle ligger i sykehussektoren (488).\n- **Rana:** 1 861 jobber (7,2 % av 25 927 innbyggere), med hele 1 144 i ordinære statsetater.\n- **Vefsn:** 549 jobber (4,1 % av 13 475 innbyggere) – 241 i statsetater og 308 i helsesektoren.\n- **Nord mot Sør:** Nord-Helgeland har 5,4 % (1 947 jobber), mens Sør-Helgeland ligger på 4,5 % (1 850 jobber).",
+    "highlight": "Brønnøy topper med 8,7 % og Vefsn ligger lavest med 4,1 %, mot 7,7 % i Alstahaug og 7,2 % i Rana",
+    "summary": "Når man slår sammen ordinære statsetater (tabell 12628) og helse- og sosialarbeidere på sykehusene (tabell 07944), blir fordelingen på Helgeland tydelig:\n\n- **Brønnøy:** 679 jobber (8,7 % av 7 838 innbyggere) – 586 i ordinære statsetater og 93 i helsesektoren.\n- **Alstahaug:** 577 jobber (7,7 % av 7 465 innbyggere). Nesten alle ligger i sykehussektoren (488).\n- **Rana:** 1 861 jobber (7,2 % av 25 927 innbyggere), med hele 1 144 i ordinære statsetater.\n- **Vefsn:** 549 jobber (4,1 % av 13 475 innbyggere) – 241 i statsetater og 308 i helsesektoren.\n- **Nord mot Sør:** Nord-Helgeland har 5,4 % (1 947 jobber), mens Sør-Helgeland ligger på 4,5 % (1 850 jobber).",
     "image": "",
     "articleUrl": "",
     "articleLabel": "",
@@ -444,6 +446,7 @@
       "beginAtZero": true,
       "stacked": true,
       "labels": [
+        "Brønnøy",
         "Alstahaug",
         "Rana",
         "Vefsn",
@@ -454,6 +457,7 @@
         {
           "label": "Statlige etater (% av folketall)",
           "data": [
+            7.5,
             1.2,
             4.4,
             1.8,
@@ -464,6 +468,7 @@
         {
           "label": "Helse/sosial i staten (% av folketall)",
           "data": [
+            1.2,
             6.5,
             2.8,
             2.3,
