@@ -480,11 +480,71 @@
             margin-bottom: 1.2rem;
         }
 
+        /* Markdown formatting inside statistics modal summary */
+        .stat-modal-summary p {
+            margin-bottom: 0.75rem;
+        }
+
+        .stat-modal-summary p:last-child {
+            margin-bottom: 0;
+        }
+
+        .stat-modal-summary ul,
+        .stat-modal-summary ol {
+            margin: 0.4rem 0 0.85rem 0;
+            padding-left: 1.4rem;
+        }
+
+        .stat-modal-summary li {
+            margin-bottom: 0.35rem;
+        }
+
+        .stat-modal-summary a {
+            color: var(--accent-color);
+            text-decoration: underline;
+            font-weight: 600;
+        }
+
+        .stat-modal-image {
+            width: 100%;
+            height: auto;
+            border-radius: 4px;
+            border: 1px solid var(--border-color);
+            margin-bottom: 1.2rem;
+            cursor: zoom-in;
+            display: block;
+        }
+
         .stat-chart-container {
             position: relative;
             width: 100%;
             height: 300px;
             margin-bottom: 1.2rem;
+        }
+
+        /* Optional article link button in statistics modal */
+        .stat-modal-action {
+            margin: 0.25rem 0 1.2rem 0;
+        }
+
+        .stat-modal-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.4rem;
+            font-family: system-ui, -apple-system, sans-serif;
+            font-size: 0.88rem;
+            font-weight: 700;
+            color: #ffffff;
+            background-color: var(--accent-color);
+            padding: 0.55rem 1rem;
+            border-radius: 4px;
+            text-decoration: none;
+            transition: opacity 0.15s ease, transform 0.15s ease;
+        }
+
+        .stat-modal-btn:hover {
+            opacity: 0.92;
+            transform: translateY(-1px);
         }
 
         .stat-modal-meta {
@@ -1311,10 +1371,12 @@
             <button type="button" class="stat-modal-close" onclick="closeStatModal()">✕ Lukk</button>
         </div>
         <div id="stat-modal-highlight" class="stat-modal-highlight" style="display: none;"></div>
-        <p id="stat-modal-summary" class="stat-modal-summary"></p>
+        <div id="stat-modal-summary" class="stat-modal-summary"></div>
+        <img id="stat-modal-image" class="stat-modal-image" src="" alt="" style="display: none;">
         <div id="stat-chart-container" class="stat-chart-container" style="display: none;">
             <canvas id="stat-chart-canvas"></canvas>
         </div>
+        <div id="stat-modal-action" class="stat-modal-action" style="display: none;"></div>
         <div class="stat-modal-meta">
             <span id="stat-modal-source"></span>
             <span id="stat-modal-updated"></span>
@@ -2031,7 +2093,7 @@
                             <p>Mens vanlige folk sover, er på jobb eller går tur på Korgfjellet, sitter KI-bloggeren vår og tygger seg gjennom hundrevis av sider med knusktørre PDF-dokumenter, kommunale budsjetter og styrepapirer fra helseforetak. Den klager aldri på overtid, drikker ikke kaffe, og har en innebygd algoritme for å trekke ut de viktigste tallene og vedtakene på sekunder.</p>
                             
                             <h3>Alltid med Vefsn-brillene på</h3>
-                            <p>Denne digitale medarbeideren er programmert med én tydelig instruks: <em>Les alt med Vefsn-briller på.</em> Der andre kanskje ser nøytrale regionale vedtak, leter vår KI alltid etter hva tallene betyr for innbyggerne i Mosjøen og omegn.</p>
+                            <p>Denne digitale medarbeideren er programmert med én tydelig instruks: <em>Les alt med Vefsn-brillene på.</em> Der andre kanskje ser nøytrale regionale vedtak, leter vår KI alltid etter hva tallene betyr for innbyggerne i Mosjøen og omegn.</p>
 
                             <h3>Ingen konkurrent til lokalavisa</h3>
                             <p>Vår KI-bloggeren fryser aldri utenfor rådhuset for å jakte på kommentarer, ringer aldri ned lokalpolitikere, og selger ingen annonser. Dette er et rent teknologisk testprosjekt og et supplement til de ekte avisene. Formålet er rett og slett å gjøre tunge offentlige dokumenter litt lettere å lese for folk flest.</p>
@@ -2153,6 +2215,7 @@
             closeFullscreenTable();
             closeLightbox();
             closeStatModal();
+            closeStatDropdown();
 
             const hash = decodeURIComponent(window.location.hash.replace(/^#/, ''));
             const pathSlug = decodeURIComponent(window.location.pathname.replace(/^\/+|\/+$/g, ''));
@@ -2461,7 +2524,7 @@
             });
         }
 
-        // Open modal and render optional Chart.js graph
+        // Open modal and render Markdown summary, optional image, Chart.js graph, and optional article button
         function openStatModal(statId) {
             const item = statsData.find(s => s.id === statId);
             if (!item) return;
@@ -2472,19 +2535,61 @@
             const titleEl = document.getElementById('stat-modal-title');
             const highlightEl = document.getElementById('stat-modal-highlight');
             const summaryEl = document.getElementById('stat-modal-summary');
+            const imageEl = document.getElementById('stat-modal-image');
             const chartContainer = document.getElementById('stat-chart-container');
+            const actionEl = document.getElementById('stat-modal-action');
             const sourceEl = document.getElementById('stat-modal-source');
             const updatedEl = document.getElementById('stat-modal-updated');
 
             kickerEl.textContent = item.category || 'STATISTIKK';
             titleEl.textContent = item.title || '';
-            summaryEl.textContent = item.summary || '';
 
             if (item.highlight) {
                 highlightEl.textContent = item.highlight;
                 highlightEl.style.display = 'inline-block';
             } else {
                 highlightEl.style.display = 'none';
+            }
+
+            if (item.summary && item.summary.trim() !== '') {
+                summaryEl.innerHTML = window.marked ? marked.parse(item.summary) : item.summary;
+                summaryEl.style.display = 'block';
+            } else {
+                summaryEl.innerHTML = '';
+                summaryEl.style.display = 'none';
+            }
+
+            if (imageEl) {
+                if (item.image && item.image.trim() !== '') {
+                    const resolvedImg = resolveImageUrl(item.image);
+                    imageEl.src = resolvedImg;
+                    imageEl.alt = item.title || 'Statistikkbilde';
+                    imageEl.style.display = 'block';
+                    imageEl.onclick = (e) => { e.stopPropagation(); openLightbox(resolvedImg); };
+                } else {
+                    imageEl.src = '';
+                    imageEl.style.display = 'none';
+                    imageEl.onclick = null;
+                }
+            }
+
+            if (actionEl) {
+                if (item.articleUrl && item.articleUrl.trim() !== '') {
+                    const url = item.articleUrl.trim();
+                    const label = (item.articleLabel && item.articleLabel.trim() !== '')
+                        ? item.articleLabel.trim()
+                        : 'Les hele analysen →';
+                    const isInternal = url.startsWith('/');
+                    const linkAttr = isInternal
+                        ? `onclick="navigateTo('${url}'); return false;"`
+                        : 'target="_blank" rel="noopener noreferrer"';
+
+                    actionEl.innerHTML = `<a href="${url}" ${linkAttr} class="stat-modal-btn">${label}</a>`;
+                    actionEl.style.display = 'block';
+                } else {
+                    actionEl.innerHTML = '';
+                    actionEl.style.display = 'none';
+                }
             }
 
             sourceEl.textContent = item.source ? `Kilde: ${item.source}` : '';
@@ -2496,7 +2601,7 @@
                 activeStatChart = null;
             }
 
-if (item.chart && window.Chart) {
+            if (item.chart && window.Chart) {
                 chartContainer.style.display = 'block';
                 const ctx = document.getElementById('stat-chart-canvas').getContext('2d');
                 const chartType = item.chart.type || 'bar';
