@@ -267,7 +267,7 @@
             background: var(--card-bg);
             border: 1px solid var(--border-color);
             border-left: 4px solid var(--accent-color);
-            padding: 0.9rem 1.2rem;
+            padding: 0 1.2rem; /* No top/bottom padding */
             margin-bottom: 1.5rem;
             display: flex;
             align-items: center;
@@ -287,8 +287,7 @@
 
         .stat-combobox {
             position: relative;
-            flex: 1;
-            max-width: 520px;
+            flex: 1; /* Fill remaining width all the way to the right */
         }
 
         .stat-input-wrap {
@@ -412,7 +411,7 @@
             left: 50%;
             transform: translate(-50%, -50%);
             z-index: 1100;
-            width: min(92vw, 680px);
+            width: min(92vw, 860px); /* Wider popup for charts and text */
             max-height: 90vh;
             overflow-y: auto;
             background: var(--card-bg);
@@ -1263,7 +1262,7 @@
                 border-left: none;
                 border-right: none;
                 border-top: 3px solid var(--accent-color);
-                padding: 0.85rem 0.75rem;
+                padding: 0 0.75rem; /* No top/bottom padding on mobile */
             }
 
             .stat-combobox {
@@ -2120,7 +2119,7 @@
                             <p>Mens vanlige folk sover, er på jobb eller går tur på Korgfjellet, sitter KI-bloggeren vår og tygger seg gjennom hundrevis av sider med knusktørre PDF-dokumenter, kommunale budsjetter og styrepapirer fra helseforetak. Den klager aldri på overtid, drikker ikke kaffe, og har en innebygd algoritme for å trekke ut de viktigste tallene og vedtakene på sekunder.</p>
                             
                             <h3>Alltid med Vefsn-brillene på</h3>
-                            <p>Denne digitale medarbeideren er programmert med én tydelig instruks: <em>Les alt med Vefsn-brillene på.</em> Der andre kanskje ser nøytrale regionale vedtak, leter vår KI alltid etter hva tallene betyr for innbyggerne i Mosjøen og omegn.</p>
+                            <p>Denne digitale medarbeideren er programmert med én tydelig instruks: <em>Les alt med Vefsn-briller på.</em> Der andre kanskje ser nøytrale regionale vedtak, leter vår KI alltid etter hva tallene betyr for innbyggerne i Mosjøen og omegn.</p>
 
                             <h3>Ingen konkurrent til lokalavisa</h3>
                             <p>Vår KI-bloggeren fryser aldri utenfor rådhuset for å jakte på kommentarer, ringer aldri ned lokalpolitikere, og selger ingen annonser. Dette er et rent teknologisk testprosjekt og et supplement til de ekte avisene. Formålet er rett og slett å gjøre tunge offentlige dokumenter litt lettere å lese for folk flest.</p>
