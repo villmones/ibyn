@@ -669,5 +669,51 @@
       ]
     },
     "note": ""
+  },
+  {
+    "id": "flypassasjerer-helgeland-flyplasser-2025",
+    "title": "Flypassasjerer på Helgeland: Brønnøysund størst – sterk vekst i sør",
+    "category": "SAMFERDSEL",
+    "keywords": [
+      "flyplass",
+      "flypassasjerer",
+      "mosjøen",
+      "kjærstad",
+      "brønnøysund",
+      "sandnessjøen",
+      "mo i rana",
+      "avinor",
+      "fot-ruter",
+      "helgeland"
+    ],
+    "highlight": "422 702 passasjerer i 2025 – Mosjøen økte med 30 % på FOT-rutene siden 2019/20",
+    "summary": "Helgelands fire flyplasser hadde til sammen 422 702 passasjerer i 2025 etter sterk trafikkvekst på de statlige FOT-rutene:\n\n- **Fordeling i 2025:** Brønnøysund var størst med 144 832 passasjerer (34,3 %), fulgt av Mo i Rana med 112 417 (26,6 %), Sandnessjøen med 90 814 (21,5 %) og Mosjøen med 74 639 (17,7 %).\n- **Vekst etter priskutt:** Fra 2019/20 til 2025/26 økte antall betalende FOT-passasjerer med 60 % i Sandnessjøen (51 200 til 82 100), 30 % i Mosjøen (53 800 til 70 200) og 28 % i Mo i Rana (88 000 til 112 500).\n- **Flest reiser sørover:** På alle fire flyplassene er ruten til Trondheim større enn ruten til Bodø, blant annet med 41 600 mot 28 600 passasjerer fra Mosjøen i 2025/26.",
+    "image": "",
+    "articleUrl": "",
+    "articleLabel": "",
+    "source": "Avinor (Trafikkstatistikk 2025) og Oslo Economics (Rapport 2026-86)",
+    "updated": "2026-12-14",
+    "chart": {
+      "type": "bar",
+      "beginAtZero": true,
+      "labels": [
+        "Brønnøysund",
+        "Mo i Rana",
+        "Sandnessjøen",
+        "Mosjøen"
+      ],
+      "datasets": [
+        {
+          "label": "Passasjerer i 2025 (Avinor)",
+          "data": [
+            144832,
+            112417,
+            90814,
+            74639
+          ]
+        }
+      ]
+    },
+    "note": "Søylediagrammet viser totalt antall passasjerer (kommet og reist) i kalenderåret 2025 fra Avinor. Tallene for FOT-rutene i teksten gjelder betalende passasjerer fra april til mars (2019/20–2025/26). Brønnøysund fikk en kommersiell direkterute til Oslo fra 31. mars 2025."
   }
 ]
