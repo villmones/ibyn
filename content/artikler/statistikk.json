@@ -1,0 +1,30 @@
+[
+  {
+    "id": "befolkning-vefsn",
+    "title": "Befolkningsutvikling i Vefsn",
+    "category": "DEMOGRAFI",
+    "keywords": ["innbyggere", "folketall", "mosjøen", "ssb"],
+    "highlight": "13 475 innbyggere (2026)",
+    "summary": "Utvikling i folketallet i Vefsn kommune basert på offisielle tall.",
+    "source": "SSB – Tabell 07459",
+    "updated": "2026-12-01",
+    "chart": {
+      "type": "line",
+      "label": "Innbyggere",
+      "beginAtZero": false,
+      "labels": ["2018", "2020", "2022", "2024", "2026"],
+      "data": [13440, 13273, 13255, 13410, 13475]
+    }
+  },
+  {
+    "id": "sykehus-fakta",
+    "title": "Nøkkeltall: Mosjøen sykehus",
+    "category": "HELSE",
+    "keywords": ["helgelandssykehuset", "akutt", "beredskap"],
+    "highlight": "Kun tekstkort (uten graf)",
+    "summary": "Når 'chart' er satt til null, skjules graffeltet automatisk og popupen vises som et rent faktakort.",
+    "source": "Helgelandssykehuset HF",
+    "updated": "2026-11-20",
+    "chart": null
+  }
+]
