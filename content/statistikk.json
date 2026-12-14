@@ -1,152 +1,32 @@
 [
   {
-    "id": "befolkning-vefsn-helgeland",
-    "title": "Befolkningsutvikling: Vefsn mot Rana og Alstahaug",
+    "id": "befolkning-vefsn-alstahaug-rana",
+    "title": "Befolkningsutvikling: Vefsn og Alstahaug vokser, mens Rana faller",
     "category": "DEMOGRAFI",
     "keywords": [
       "folketall",
       "innbyggere",
       "vefsn",
-      "rana",
+      "mosjøen",
       "alstahaug",
+      "rana",
       "ssb",
       "helgeland"
     ],
-    "highlight": "Vefsn: 13 475 innbyggere (eksempeltall)",
-    "summary": "Sammenligning av folketallsutviklingen i de tre største kommunene på Helgeland:\n\n- **Vefsn:** Stabil oppgang etter 2022 drevet av industriaktivitet og tilflytting.\n- **Rana:** Svak nedgang i perioden, men fortsatt størst på Helgeland.\n- **Alstahaug:** Jevn utvikling rundt 7 400 innbyggere.\n\n*Merk: Tallene i denne malen er illustrasjonstall – bytt dem ut med eksakte SSB-tall fra NotebookLM.*",
+    "highlight": "Vefsn: +248 innbyggere (+1,9 %) fra 2022 til 2026",
+    "summary": "Utviklingen i folketallet per 1. januar fra 2019 til 2026 viser et tydelig skille mellom byene på Helgeland:\n\n- **Vefsn:** Økte fra 13 233 innbyggere i 2022 til 13 481 i 2026 (+248 personer, +1,9 %).\n- **Alstahaug:** Økte fra 7 333 innbyggere i 2022 til 7 489 i 2026 (+156 personer, +2,1 %).\n- **Rana:** Falt fra 26 092 innbyggere i 2022 til 25 844 i 2026 (−248 personer, −1,0 %).\n- **Brønnøy:** Økte fra 7 777 innbyggere i 2022 til 7 841 i 2026 (+64 personer, +0,8 %).",
     "image": "",
-    "articleUrl": "/befolkningsutvikling-vefsn",
-    "articleLabel": "Les hele befolkningsanalysen →",
-    "source": "SSB – Tabell 07459 (eksempelmal)",
+    "articleUrl": "",
+    "articleLabel": "",
+    "source": "SSB – Tabell 11342 (Befolkning per 1. januar 2019–2026)",
     "updated": "2026-12-14",
     "chart": {
       "type": "line",
       "beginAtZero": false,
       "labels": [
-        "2018",
+        "2019",
         "2020",
-        "2022",
-        "2024",
-        "2026"
-      ],
-      "datasets": [
-        {
-          "label": "Vefsn",
-          "data": [
-            13440,
-            13273,
-            13255,
-            13410,
-            13475
-          ]
-        },
-        {
-          "label": "Rana",
-          "data": [
-            26184,
-            26101,
-            25994,
-            25950,
-            25900
-          ]
-        },
-        {
-          "label": "Alstahaug",
-          "data": [
-            7421,
-            7380,
-            7365,
-            7415,
-            7440
-          ]
-        }
-      ]
-    }
-  },
-  {
-    "id": "driftsbudsjett-vefsn-sektor",
-    "title": "Netto driftsutgifter i Vefsn kommune etter sektor",
-    "category": "ØKONOMI",
-    "keywords": [
-      "budsjett",
-      "kommuneøkonomi",
-      "helse",
-      "oppvekst",
-      "skole",
-      "vefsn"
-    ],
-    "highlight": "Helse, omsorg og oppvekst utgjør ca. 68 %",
-    "summary": "Prosentvis fordeling av kommunens netto driftsutgifter:\n\n- **Helse og omsorg (38 %):** Den største utgiftsposten i kommunebudsjettet.\n- **Oppvekst og skole (30 %):** Grunnskole, barnehage og PPT.\n- **Teknisk og samferdsel (18 %):** Kommunale veier, vann, avløp og bygg.\n- **Kultur, administrasjon og annet (14 %):** Øvrige tjenesteområder.",
-    "image": "",
-    "articleUrl": "/budsjett-vefsn-kommune",
-    "articleLabel": "Se gjennomgang av budsjettet →",
-    "source": "Vefsn kommune – Økonomiplan (eksempelmal)",
-    "updated": "2026-12-14",
-    "chart": {
-      "type": "doughnut",
-      "labels": [
-        "Helse og omsorg",
-        "Oppvekst og skole",
-        "Teknisk og samferdsel",
-        "Kultur, administrasjon og annet"
-      ],
-      "datasets": [
-        {
-          "label": "Andel (%)",
-          "data": [
-            38,
-            30,
-            18,
-            14
-          ]
-        }
-      ]
-    }
-  },
-  {
-    "id": "sykehusberedskap-mosjoen",
-    "title": "Akuttberedskap og pasientstrøm ved Mosjøen sykehus",
-    "category": "HELSE",
-    "keywords": [
-      "sykehus",
-      "helgelandssykehuset",
-      "akutt",
-      "beredskap",
-      "mosjøen"
-    ],
-    "highlight": "Kombinerer bilde/infografikk og Markdown-tekst",
-    "summary": "Eksempel på en statistikk som viser **bilde** (klikkbart for fullskjerm-zoom), **Markdown-punktliste** og **artikkelknapp** uten Chart.js-graf:\n\n- **Kort responstid:** Majoriteten av innbyggerne i Vefsn, Grane og Hattfjelldal når sykehuset i Mosjøen innen 30–45 minutter.\n- **Industriberedskap:** Nærhet til kraftkrevende prosessindustri stiller særskilte krav til akuttmedisinsk beredskap.\n- **Kildegrunnlag:** Tall og kart kan hentes direkte fra styredokumenter i [Helgelandssykehuset HF](https://www.helgelandssykehuset.no/).",
-    "image": "/images/ibyn-logo.png",
-    "articleUrl": "/helgelandssykehuset-beredskap",
-    "articleLabel": "Les hele sykehusanalysen →",
-    "source": "Helgelandssykehuset HF – Styredokumenter (eksempelmal)",
-    "updated": "2026-12-14",
-    "chart": null
-  },
-  {
-    "id": "flytrafikk-kjaerstad-mjf",
-    "title": "Passasjerutvikling ved Mosjøen lufthavn, Kjærstad (MJF)",
-    "category": "SAMFERDSEL",
-    "keywords": [
-      "flyplass",
-      "kjærstad",
-      "mjf",
-      "avinor",
-      "widerøe",
-      "passasjerer"
-    ],
-    "highlight": "Stablet søylediagram + bilde + tekst",
-    "summary": "Utvikling i antall reisende over Mosjøen lufthavn, Kjærstad (MJF), fordelt på ordinær rutetrafikk (FOT-ruter) og øvrig trafikk:\n\n1. **FOT-rutene** utgjør ryggraden for næringsliv, helsetjenester og pendling.\n2. **Sommersesongen** gir merkbart utslag i totaltrafikken.\n\n*Bytt ut bildefilen og tallene med oppdatert Avinor-statistikk.*",
-    "image": "/images/ibyn-logo.png",
-    "articleUrl": "",
-    "articleLabel": "",
-    "source": "Avinor – Trafikkstatistikk MJF (eksempelmal)",
-    "updated": "2026-12-14",
-    "chart": {
-      "type": "bar",
-      "beginAtZero": true,
-      "stacked": true,
-      "labels": [
+        "2021",
         "2022",
         "2023",
         "2024",
@@ -155,47 +35,506 @@
       ],
       "datasets": [
         {
-          "label": "Rutetrafikk (FOT)",
+          "label": "Vefsn",
           "data": [
-            64200,
-            67800,
-            69500,
-            71200,
-            72400
+            13403,
+            13278,
+            13268,
+            13233,
+            13342,
+            13469,
+            13475,
+            13481
           ]
         },
         {
-          "label": "Øvrig trafikk",
+          "label": "Rana",
           "data": [
-            3100,
-            3400,
-            3600,
-            3900,
-            4100
+            26315,
+            26184,
+            26083,
+            26092,
+            25980,
+            25994,
+            25927,
+            25844
+          ]
+        },
+        {
+          "label": "Alstahaug",
+          "data": [
+            7415,
+            7447,
+            7394,
+            7333,
+            7300,
+            7421,
+            7465,
+            7489
           ]
         }
       ]
     }
   },
   {
-    "id": "kraft-og-industri-mosjoen",
-    "title": "Kraftforbruk og industriproduksjon i Mosjøen (NO4)",
-    "category": "INDUSTRI",
+    "id": "flytting-sor-mot-nord-helgeland",
+    "title": "Sør-Helgeland har tilflytting – Nord-Helgeland har stort flyttetap",
+    "category": "DEMOGRAFI",
     "keywords": [
-      "alcoa",
-      "strøm",
-      "no4",
-      "kraft",
-      "industri",
-      "øyfjellet"
+      "flytting",
+      "innvandring",
+      "sør-helgeland",
+      "nord-helgeland",
+      "folkevekst",
+      "ssb"
     ],
-    "highlight": "Eksempel på rent tekst- og faktakort",
-    "summary": "Når både `image` er tom (`\"\"`) og `chart` er satt til `null`, vises popupen som et kompakt og oversiktlig faktakort:\n\n- **Prisområde NO4:** Nord-Norge har egne kraftpriser og fritak for merverdiavgift på forbruk.\n- **Prosessindustri:** Aluminiumsverket på Nesbruket er blant regionens største kraftforbrukere og hjørnesteinsbedrifter.\n- **Verdiskaping:** Ringvirkninger i lokal leverandørindustri og havneinfrastruktur.",
+    "highlight": "Netto innenlandsk flytting (2022–2026 kv. 3): +347 i sør mot −1 381 i nord",
+    "summary": "Tallene fra 1. kvartal 2022 til 3. kvartal 2026 viser hvorfor Sør-Helgeland (11 kommuner) vokser, mens Nord-Helgeland (6 kommuner) går tilbake:\n\n- **Innenlandsk flytting:** Sør-Helgeland fikk 347 flere innflyttere enn utflyttere fra andre steder i Norge. Nord-Helgeland mistet 1 381 personer på innenlandsk flytting.\n- **Innvandring:** Nord-Helgeland hadde høy netto innvandring (+1 570), men det veide ikke opp for utflyttingen og fødselsunderskuddet (−280).\n- **Samlet resultat:** Sør-Helgeland vokste med 692 innbyggere i perioden, mens Nord-Helgeland gikk ned med 103.",
     "image": "",
-    "articleUrl": "/",
-    "articleLabel": "Tilbake til alle analyser →",
-    "source": "NVE / Offentlige kilder (eksempelmal)",
+    "articleUrl": "",
+    "articleLabel": "",
+    "source": "SSB – Tabell 01222 (Kvartalsvis befolkningsendring 2022K1–2026K3)",
     "updated": "2026-12-14",
-    "chart": null
+    "chart": {
+      "type": "bar",
+      "beginAtZero": true,
+      "labels": [
+        "Fødselsoverskudd",
+        "Innenlandsk flytting",
+        "Netto innvandring",
+        "Samlet folkevekst"
+      ],
+      "datasets": [
+        {
+          "label": "Sør-Helgeland (11 kom.)",
+          "data": [
+            -280,
+            347,
+            610,
+            692
+          ]
+        },
+        {
+          "label": "Nord-Helgeland (6 kom.)",
+          "data": [
+            -280,
+            -1381,
+            1570,
+            -103
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "eldrebolge-vefsn-sor-helgeland-2050",
+    "title": "Flere over 80 år og færre i arbeidsfør alder fram mot 2050",
+    "category": "DEMOGRAFI",
+    "keywords": [
+      "eldrebølge",
+      "alder",
+      "80+",
+      "framskriving",
+      "2040",
+      "2050",
+      "vefsn",
+      "ssb"
+    ],
+    "highlight": "Vefsn i 2050: +76,9 % flere over 80 år, −15,7 % i alderen 20–66 år",
+    "summary": "SSBs hovedalternativ for befolkningen fra 2026 til 2050 viser en kraftig endring i alderssammensetningen:\n\n- **Vefsn:** Antall innbyggere over 80 år øker fra 900 i 2026 til 1 273 i 2040 og 1 592 i 2050 (+76,9 %). Samtidig faller gruppen i alderen 20–66 år fra 7 910 til 6 668 (−15,7 %).\n- **Sør-Helgeland (11 kom.):** Antall over 80 år øker fra 2 706 i 2026 til 4 978 i 2050 (+84,0 %), mens alderen 20–66 år faller med 13,1 %.\n- **Betydning:** Færre yrkesaktive skal ta vare på nesten dobbelt så mange eldre over 80 år.",
+    "image": "",
+    "articleUrl": "",
+    "articleLabel": "",
+    "source": "SSB – Tabell 14746 (Framskrevet folkemengde 2026–2050)",
+    "updated": "2026-12-14",
+    "chart": {
+      "type": "bar",
+      "beginAtZero": true,
+      "labels": [
+        "2026",
+        "2040",
+        "2050"
+      ],
+      "datasets": [
+        {
+          "label": "Vefsn 80+ år",
+          "data": [
+            900,
+            1273,
+            1592
+          ]
+        },
+        {
+          "label": "Vefsn 20–66 år",
+          "data": [
+            7910,
+            6852,
+            6668
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "ambulansetid-indre-helgeland",
+    "title": "Ambulansetiden ble mer enn doblet etter nedleggelsen i Mosjøen",
+    "category": "HELSE",
+    "keywords": [
+      "ambulanse",
+      "oppdragstid",
+      "mosjøen",
+      "vefsn",
+      "grane",
+      "hattfjelldal",
+      "beredskap",
+      "akuttsykehus"
+    ],
+    "highlight": "Median oppdragstid økte med 126 %: fra 92 til 208 minutter",
+    "summary": "Helgelandssykehusets egen pasientstrømsanalyse viser hvordan flyttingen av akuttfunksjonene fra Mosjøen 1. oktober 2025 slo ut for ambulansene på Indre Helgeland:\n\n- **Over tre og en halv time per tur:** Median oppdragstid (inkludert retur) for akutte ambulanseoppdrag i Vefsn, Grane og Hattfjelldal økte fra 92 minutter før omleggingen til 208 minutter etterpå.\n- **Nesten tredoblet kjørelengde:** Ved Vefsn ambulansestasjon økte kjørte kilometer med 182 % (fra 19 239 km til 54 339 km i siste kvartal 2025).\n- **Fulle sengeposter:** Vinteren 2025/26 hadde medisinsk sengepost i Mo i Rana 93,1 % belegg og Sandnessjøen 86,5 % – begge over den anbefalte grensen på 85 %.",
+    "image": "",
+    "articleUrl": "",
+    "articleLabel": "",
+    "source": "Helgelandssykehuset HF – Styresak 66-2026 (Pasientstrømanalyse, august 2026)",
+    "updated": "2026-12-14",
+    "chart": {
+      "type": "bar",
+      "beginAtZero": true,
+      "labels": [
+        "Før omlegging",
+        "Etter 1. okt. 2025"
+      ],
+      "datasets": [
+        {
+          "label": "Median oppdragstid inkl. retur (minutter)",
+          "data": [
+            92,
+            208
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "pasientstrommer-vefsn-etter-fof",
+    "title": "Over hver tredje medisinske pasient fra Vefsn ender i Sandnessjøen",
+    "category": "HELSE",
+    "keywords": [
+      "pasientstrøm",
+      "vefsn",
+      "sandnessjøen",
+      "mo i rana",
+      "innleggelser",
+      "hsyk"
+    ],
+    "highlight": "63 % til Mo i Rana, 37 % til Sandnessjøen – og 15 % færre innleggelser",
+    "summary": "Helse Nord RHF flyttet i mars 2025 Vefsn kommune til Mo i Rana for akutt indremedisin, med unntak for hjerneslag og tidskritiske tilstander. Tallene fra august 2026 viser likevel et annet bilde i praksis:\n\n- **Fordeling av medisinske pasienter:** 63 % av medisinske pasienter fra Vefsn ble behandlet i Mo i Rana, mens hele 37 % endte i Sandnessjøen.\n- **Nedgang i innleggelser:** Totalt antall innleggelser fra Vefsn falt med 15 % etter omleggingen, fra 2 083 til 1 769.\n- **Erstatningssenger:** Bare 9 av de 13 medisinske sengene som forsvant i Mosjøen ble erstattet i Mo i Rana og Sandnessjøen.",
+    "image": "",
+    "articleUrl": "",
+    "articleLabel": "",
+    "source": "Helgelandssykehuset HF – Styresak 66-2026 (august 2026)",
+    "updated": "2026-12-14",
+    "chart": {
+      "type": "doughnut",
+      "labels": [
+        "Mo i Rana (63 %)",
+        "Sandnessjøen (37 %)"
+      ],
+      "datasets": [
+        {
+          "label": "Andel medisinske pasienter fra Vefsn (%)",
+          "data": [
+            63,
+            37
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "helsearbeidere-stat-og-kommune-2024-2025",
+    "title": "Helsearbeidere i 2025: Sykehuset i Vefsn mistet 51, kommunen tok inn 19",
+    "category": "HELSE",
+    "keywords": [
+      "helsepersonell",
+      "sykepleier",
+      "vefsn",
+      "alstahaug",
+      "rana",
+      "sykehus",
+      "ssb"
+    ],
+    "highlight": "Vefsn mistet 32 helse- og sosialarbeidere i offentlig sektor (2024–2025)",
+    "summary": "Tall fra 4. kvartal 2024 til 4. kvartal 2025 viser hvordan nedleggelsen i Mosjøen slo ut i offentlig sektor:\n\n- **Vefsn:** Sykehuset (statsforvaltningen) gikk fra 359 til 308 sysselsatte (−51 personer, hvorav −36 sykepleiere). Vefsn kommune økte fra 597 til 616 (+19), men samlet tapte Vefsn 32 helsearbeidere.\n- **Alstahaug:** Sykehuset økte fra 455 til 488 (+33), mens kommunen gikk ned fra 291 til 285 (−6). Netto +27.\n- **Rana:** Sykehuset økte fra 704 til 717 (+13), mens kommunen gikk ned fra 1 038 til 1 017 (−21). Netto −8.",
+    "image": "",
+    "articleUrl": "",
+    "articleLabel": "",
+    "source": "SSB – Tabell 07944 (Sysselsatte med helse- og sosialfaglig utdanning, 4. kvartal 2024–2025)",
+    "updated": "2026-12-14",
+    "chart": {
+      "type": "bar",
+      "beginAtZero": true,
+      "labels": [
+        "Vefsn",
+        "Alstahaug",
+        "Rana"
+      ],
+      "datasets": [
+        {
+          "label": "Endring i staten / sykehus (2024–2025)",
+          "data": [
+            -51,
+            33,
+            13
+          ]
+        },
+        {
+          "label": "Endring i kommunen (2024–2025)",
+          "data": [
+            19,
+            -6,
+            -21
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "statlige-jobber-og-sykehus-per-innbygger",
+    "title": "Statlige jobber og sykehuspersonell i forhold til folketallet (2025)",
+    "category": "ARBEIDSLIV",
+    "keywords": [
+      "statlige arbeidsplasser",
+      "sykehus",
+      "vefsn",
+      "alstahaug",
+      "rana",
+      "sør-helgeland",
+      "nord-helgeland"
+    ],
+    "highlight": "Vefsn ligger lavest av byene med 4,1 %, mot 7,7 % i Alstahaug og 7,2 % i Rana",
+    "summary": "Når man slår sammen ordinære statsetater (tabell 12628) og helse- og sosialarbeidere på sykehusene (tabell 07944), blir fordelingen på Helgeland tydelig:\n\n- **Alstahaug:** 577 jobber (7,7 % av 7 465 innbyggere). Nesten alle ligger i sykehussektoren (488).\n- **Rana:** 1 861 jobber (7,2 % av 25 927 innbyggere), med hele 1 144 i ordinære statsetater.\n- **Vefsn:** 549 jobber (4,1 % av 13 475 innbyggere) – 241 i statsetater og 308 i helsesektoren.\n- **Nord mot Sør:** Nord-Helgeland har 5,4 % (1 947 jobber), mens Sør-Helgeland ligger på 4,5 % (1 850 jobber).",
+    "image": "",
+    "articleUrl": "",
+    "articleLabel": "",
+    "source": "SSB – Tabell 12628, 07944 og 11342 (2025)",
+    "updated": "2026-12-14",
+    "chart": {
+      "type": "bar",
+      "beginAtZero": true,
+      "stacked": true,
+      "labels": [
+        "Alstahaug",
+        "Rana",
+        "Vefsn",
+        "Nord-Helgeland",
+        "Sør-Helgeland"
+      ],
+      "datasets": [
+        {
+          "label": "Statlige etater (% av folketall)",
+          "data": [
+            1.2,
+            4.4,
+            1.8,
+            3.4,
+            2.4
+          ]
+        },
+        {
+          "label": "Helse/sosial i staten (% av folketall)",
+          "data": [
+            6.5,
+            2.8,
+            2.3,
+            2.0,
+            2.2
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "sysselsatte-arbeidsplasser-2020-2025",
+    "title": "Arbeidsplasser på Helgeland: Brønnøy og Alstahaug vokser, Rana bremser",
+    "category": "ARBEIDSLIV",
+    "keywords": [
+      "arbeidsplasser",
+      "sysselsatte",
+      "vefsn",
+      "alstahaug",
+      "brønnøy",
+      "rana",
+      "industri",
+      "ssb"
+    ],
+    "highlight": "Sør-Helgeland økte med +95 jobber i 2025, mens Nord-Helgeland mistet 201",
+    "summary": "Antall sysselsatte etter arbeidssted (4. kvartal 2020–2025) viser ulike svingninger i regionen:\n\n- **Vefsn:** Hadde 6 783 arbeidsplasser i 2025 (ned 151 siden 2020, men stabilt med −7 fra 2024). Metallindustri økte med +154 jobber fra 2020 til 2025.\n- **Alstahaug og Brønnøy:** Alstahaug økte med +90 jobber i 2025 (til 3 974), og Brønnøy økte med +83 (til 4 165).\n- **Rana:** Har flest arbeidsplasser (13 545 i 2025) og sterkest vekst siden 2020 (+471), men mistet 193 jobber fra 2024 til 2025.",
+    "image": "",
+    "articleUrl": "",
+    "articleLabel": "",
+    "source": "SSB – Tabell 13470 (Sysselsatte etter næring og arbeidssted, 4. kvartal 2020–2025)",
+    "updated": "2026-12-14",
+    "chart": {
+      "type": "line",
+      "beginAtZero": false,
+      "labels": [
+        "2020",
+        "2021",
+        "2022",
+        "2023",
+        "2024",
+        "2025"
+      ],
+      "datasets": [
+        {
+          "label": "Sør-Helgeland (11 kom.)",
+          "data": [
+            19248,
+            19198,
+            19361,
+            19265,
+            19208,
+            19303
+          ]
+        },
+        {
+          "label": "Nord-Helgeland (6 kom.)",
+          "data": [
+            17114,
+            17475,
+            17855,
+            18035,
+            17861,
+            17660
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "kvadratmeterpris-enebolig-helgeland",
+    "title": "Boligpriser: Eneboliger i Vefsn og Brønnøy steg i 2024, mens Rana falt",
+    "category": "BOLIG",
+    "keywords": [
+      "boligpris",
+      "kvadratmeterpris",
+      "enebolig",
+      "vefsn",
+      "alstahaug",
+      "rana",
+      "brønnøy",
+      "ssb"
+    ],
+    "highlight": "Vefsn: 23 159 kr/m² (+11 % i 2024) – Rana: 25 067 kr/m² (−6 %)",
+    "summary": "SSBs tall for gjennomsnittlig kvadratmeterpris på solgte eneboliger viser at prisforskjellen mellom byene krympet fra 2023 til 2024:\n\n- **Vefsn:** Steg fra 20 869 kr/m² i 2023 til 23 159 kr/m² i 2024 (+11,0 %).\n- **Brønnøy:** Høyest pris på Helgeland i 2024 med 25 971 kr/m² (+9,6 % fra 2023).\n- **Rana:** Falt fra 26 652 kr/m² i 2023 til 25 067 kr/m² i 2024 (−5,9 %).\n- **Alstahaug:** Falt fra 22 106 kr/m² i 2023 til 20 354 kr/m² i 2024 (−7,9 %).",
+    "image": "",
+    "articleUrl": "",
+    "articleLabel": "",
+    "source": "SSB – Tabell 06035 (Selveierboliger, gjennomsnittlig kvadratmeterpris 2020–2024)",
+    "updated": "2026-12-14",
+    "chart": {
+      "type": "line",
+      "beginAtZero": false,
+      "labels": [
+        "2020",
+        "2021",
+        "2022",
+        "2023",
+        "2024"
+      ],
+      "datasets": [
+        {
+          "label": "Vefsn (kr/m²)",
+          "data": [
+            18699,
+            20048,
+            23769,
+            20869,
+            23159
+          ]
+        },
+        {
+          "label": "Rana (kr/m²)",
+          "data": [
+            22229,
+            24344,
+            27900,
+            26652,
+            25067
+          ]
+        },
+        {
+          "label": "Alstahaug (kr/m²)",
+          "data": [
+            17200,
+            21043,
+            21489,
+            22106,
+            20354
+          ]
+        },
+        {
+          "label": "Brønnøy (kr/m²)",
+          "data": [
+            19219,
+            20564,
+            23758,
+            23686,
+            25971
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "flyreisetid-helgeland-trondheim-vs-tromso",
+    "title": "Flyreisetid fra Sør-Helgeland: Over dobbelt så raskt til Trondheim som til Tromsø",
+    "category": "SAMFERDSEL",
+    "keywords": [
+      "flyplass",
+      "flyruter",
+      "trondheim",
+      "tromsø",
+      "st. olavs",
+      "unn",
+      "sas",
+      "mosjøen",
+      "sandnessjøen",
+      "brønnøysund"
+    ],
+    "highlight": "Mosjøen–Trondheim: 90 min – Mosjøen–Tromsø: 215 min (og SAS kutter ruter)",
+    "summary": "En rapport fra Oslo Economics (2026) slår fast at Helgeland har bedre flyforbindelser sørover til Trondheim enn nordover til Tromsø:\n\n- **Mosjøen (Kjærstad):** 1 time og 30 minutter til Trondheim (fremme 07:25) mot 3 timer og 35 minutter til Tromsø (fremme 11:25).\n- **Sandnessjøen og Brønnøysund:** 1 t 40 min og 1 t 25 min til Trondheim, mot 4 timer til Tromsø.\n- **SAS-kutt fra 18. desember 2026:** I Helgelandssykehusets styresaker (96-2026 og 106-2026) dokumenteres det at SAS legger ned rutene mellom Trondheim, Bodø og Tromsø, noe som rammer rundt 3 000 pasienter fra Helgeland som skal til UNN Tromsø.",
+    "image": "",
+    "articleUrl": "",
+    "articleLabel": "",
+    "source": "Oslo Economics (rapport 2026-86) og Helgelandssykehuset HF (Styresak 96-2026 og 106-2026)",
+    "updated": "2026-12-14",
+    "chart": {
+      "type": "bar",
+      "beginAtZero": true,
+      "labels": [
+        "Mosjøen (Kjærstad)",
+        "Sandnessjøen (Stokka)",
+        "Brønnøysund"
+      ],
+      "datasets": [
+        {
+          "label": "Reisetid til Trondheim (minutter)",
+          "data": [
+            90,
+            100,
+            85
+          ]
+        },
+        {
+          "label": "Reisetid til Tromsø (minutter)",
+          "data": [
+            215,
+            240,
+            240
+          ]
+        }
+      ]
+    }
   }
 ]
