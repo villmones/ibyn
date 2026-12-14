@@ -1,30 +1,201 @@
 [
   {
-    "id": "befolkning-vefsn",
-    "title": "Befolkningsutvikling i Vefsn",
+    "id": "befolkning-vefsn-helgeland",
+    "title": "Befolkningsutvikling: Vefsn mot Rana og Alstahaug",
     "category": "DEMOGRAFI",
-    "keywords": ["innbyggere", "folketall", "mosjøen", "ssb"],
-    "highlight": "13 475 innbyggere (2026)",
-    "summary": "Utvikling i folketallet i Vefsn kommune basert på offisielle tall.",
-    "source": "SSB – Tabell 07459",
-    "updated": "2026-12-01",
+    "keywords": [
+      "folketall",
+      "innbyggere",
+      "vefsn",
+      "rana",
+      "alstahaug",
+      "ssb",
+      "helgeland"
+    ],
+    "highlight": "Vefsn: 13 475 innbyggere (eksempeltall)",
+    "summary": "Sammenligning av folketallsutviklingen i de tre største kommunene på Helgeland:\n\n- **Vefsn:** Stabil oppgang etter 2022 drevet av industriaktivitet og tilflytting.\n- **Rana:** Svak nedgang i perioden, men fortsatt størst på Helgeland.\n- **Alstahaug:** Jevn utvikling rundt 7 400 innbyggere.\n\n*Merk: Tallene i denne malen er illustrasjonstall – bytt dem ut med eksakte SSB-tall fra NotebookLM.*",
+    "image": "",
+    "articleUrl": "/befolkningsutvikling-vefsn",
+    "articleLabel": "Les hele befolkningsanalysen →",
+    "source": "SSB – Tabell 07459 (eksempelmal)",
+    "updated": "2026-12-14",
     "chart": {
       "type": "line",
-      "label": "Innbyggere",
       "beginAtZero": false,
-      "labels": ["2018", "2020", "2022", "2024", "2026"],
-      "data": [13440, 13273, 13255, 13410, 13475]
+      "labels": [
+        "2018",
+        "2020",
+        "2022",
+        "2024",
+        "2026"
+      ],
+      "datasets": [
+        {
+          "label": "Vefsn",
+          "data": [
+            13440,
+            13273,
+            13255,
+            13410,
+            13475
+          ]
+        },
+        {
+          "label": "Rana",
+          "data": [
+            26184,
+            26101,
+            25994,
+            25950,
+            25900
+          ]
+        },
+        {
+          "label": "Alstahaug",
+          "data": [
+            7421,
+            7380,
+            7365,
+            7415,
+            7440
+          ]
+        }
+      ]
     }
   },
   {
-    "id": "sykehus-fakta",
-    "title": "Nøkkeltall: Mosjøen sykehus",
+    "id": "driftsbudsjett-vefsn-sektor",
+    "title": "Netto driftsutgifter i Vefsn kommune etter sektor",
+    "category": "ØKONOMI",
+    "keywords": [
+      "budsjett",
+      "kommuneøkonomi",
+      "helse",
+      "oppvekst",
+      "skole",
+      "vefsn"
+    ],
+    "highlight": "Helse, omsorg og oppvekst utgjør ca. 68 %",
+    "summary": "Prosentvis fordeling av kommunens netto driftsutgifter:\n\n- **Helse og omsorg (38 %):** Den største utgiftsposten i kommunebudsjettet.\n- **Oppvekst og skole (30 %):** Grunnskole, barnehage og PPT.\n- **Teknisk og samferdsel (18 %):** Kommunale veier, vann, avløp og bygg.\n- **Kultur, administrasjon og annet (14 %):** Øvrige tjenesteområder.",
+    "image": "",
+    "articleUrl": "/budsjett-vefsn-kommune",
+    "articleLabel": "Se gjennomgang av budsjettet →",
+    "source": "Vefsn kommune – Økonomiplan (eksempelmal)",
+    "updated": "2026-12-14",
+    "chart": {
+      "type": "doughnut",
+      "labels": [
+        "Helse og omsorg",
+        "Oppvekst og skole",
+        "Teknisk og samferdsel",
+        "Kultur, administrasjon og annet"
+      ],
+      "datasets": [
+        {
+          "label": "Andel (%)",
+          "data": [
+            38,
+            30,
+            18,
+            14
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "sykehusberedskap-mosjoen",
+    "title": "Akuttberedskap og pasientstrøm ved Mosjøen sykehus",
     "category": "HELSE",
-    "keywords": ["helgelandssykehuset", "akutt", "beredskap"],
-    "highlight": "Kun tekstkort (uten graf)",
-    "summary": "Når 'chart' er satt til null, skjules graffeltet automatisk og popupen vises som et rent faktakort.",
-    "source": "Helgelandssykehuset HF",
-    "updated": "2026-11-20",
+    "keywords": [
+      "sykehus",
+      "helgelandssykehuset",
+      "akutt",
+      "beredskap",
+      "mosjøen"
+    ],
+    "highlight": "Kombinerer bilde/infografikk og Markdown-tekst",
+    "summary": "Eksempel på en statistikk som viser **bilde** (klikkbart for fullskjerm-zoom), **Markdown-punktliste** og **artikkelknapp** uten Chart.js-graf:\n\n- **Kort responstid:** Majoriteten av innbyggerne i Vefsn, Grane og Hattfjelldal når sykehuset i Mosjøen innen 30–45 minutter.\n- **Industriberedskap:** Nærhet til kraftkrevende prosessindustri stiller særskilte krav til akuttmedisinsk beredskap.\n- **Kildegrunnlag:** Tall og kart kan hentes direkte fra styredokumenter i [Helgelandssykehuset HF](https://www.helgelandssykehuset.no/).",
+    "image": "/images/ibyn-logo.png",
+    "articleUrl": "/helgelandssykehuset-beredskap",
+    "articleLabel": "Les hele sykehusanalysen →",
+    "source": "Helgelandssykehuset HF – Styredokumenter (eksempelmal)",
+    "updated": "2026-12-14",
+    "chart": null
+  },
+  {
+    "id": "flytrafikk-kjaerstad-mjf",
+    "title": "Passasjerutvikling ved Mosjøen lufthavn, Kjærstad (MJF)",
+    "category": "SAMFERDSEL",
+    "keywords": [
+      "flyplass",
+      "kjærstad",
+      "mjf",
+      "avinor",
+      "widerøe",
+      "passasjerer"
+    ],
+    "highlight": "Stablet søylediagram + bilde + tekst",
+    "summary": "Utvikling i antall reisende over Mosjøen lufthavn, Kjærstad (MJF), fordelt på ordinær rutetrafikk (FOT-ruter) og øvrig trafikk:\n\n1. **FOT-rutene** utgjør ryggraden for næringsliv, helsetjenester og pendling.\n2. **Sommersesongen** gir merkbart utslag i totaltrafikken.\n\n*Bytt ut bildefilen og tallene med oppdatert Avinor-statistikk.*",
+    "image": "/images/ibyn-logo.png",
+    "articleUrl": "",
+    "articleLabel": "",
+    "source": "Avinor – Trafikkstatistikk MJF (eksempelmal)",
+    "updated": "2026-12-14",
+    "chart": {
+      "type": "bar",
+      "beginAtZero": true,
+      "stacked": true,
+      "labels": [
+        "2022",
+        "2023",
+        "2024",
+        "2025",
+        "2026"
+      ],
+      "datasets": [
+        {
+          "label": "Rutetrafikk (FOT)",
+          "data": [
+            64200,
+            67800,
+            69500,
+            71200,
+            72400
+          ]
+        },
+        {
+          "label": "Øvrig trafikk",
+          "data": [
+            3100,
+            3400,
+            3600,
+            3900,
+            4100
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "kraft-og-industri-mosjoen",
+    "title": "Kraftforbruk og industriproduksjon i Mosjøen (NO4)",
+    "category": "INDUSTRI",
+    "keywords": [
+      "alcoa",
+      "strøm",
+      "no4",
+      "kraft",
+      "industri",
+      "øyfjellet"
+    ],
+    "highlight": "Eksempel på rent tekst- og faktakort",
+    "summary": "Når både `image` er tom (`\"\"`) og `chart` er satt til `null`, vises popupen som et kompakt og oversiktlig faktakort:\n\n- **Prisområde NO4:** Nord-Norge har egne kraftpriser og fritak for merverdiavgift på forbruk.\n- **Prosessindustri:** Aluminiumsverket på Nesbruket er blant regionens største kraftforbrukere og hjørnesteinsbedrifter.\n- **Verdiskaping:** Ringvirkninger i lokal leverandørindustri og havneinfrastruktur.",
+    "image": "",
+    "articleUrl": "/",
+    "articleLabel": "Tilbake til alle analyser →",
+    "source": "NVE / Offentlige kilder (eksempelmal)",
+    "updated": "2026-12-14",
     "chart": null
   }
 ]
