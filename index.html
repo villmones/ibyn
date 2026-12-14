@@ -1851,6 +1851,8 @@
                         btn.textContent = '✕ Lukk';
                         btn.setAttribute('aria-label', 'Lukk fullskjermvisning');
                         if (backdrop) backdrop.classList.add('is-open');
+                        // Reset scroll position to the top when opening a new statistic
+                        modal.scrollTop = 0;
                         document.body.style.overflow = 'hidden';
                     }
                 });
