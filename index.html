@@ -43,6 +43,8 @@
     <script id="dynamic-report-jsonld" type="application/ld+json"></script>
     <!-- Include Marked.js to parse Markdown content into HTML -->
     <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+    <!-- Include Chart.js for statistics popups -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js" defer></script>
     <style>
         :root {
             --bg-color: #f8f9fa;
@@ -258,6 +260,243 @@
             padding: 0.65rem 1rem;
             margin-bottom: 1.4rem;
             line-height: 1.45;
+        }
+
+        /* Statistics Search & Combobox Bar */
+        .stat-bar {
+            background: var(--card-bg);
+            border: 1px solid var(--border-color);
+            border-left: 4px solid var(--accent-color);
+            padding: 0.9rem 1.2rem;
+            margin-bottom: 1.5rem;
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            font-family: system-ui, -apple-system, sans-serif;
+            box-shadow: 0 1px 4px rgba(0, 0, 0, 0.03);
+        }
+
+        .stat-bar-label {
+            font-size: 0.78rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.6px;
+            color: var(--text-color);
+            white-space: nowrap;
+        }
+
+        .stat-combobox {
+            position: relative;
+            flex: 1;
+            max-width: 520px;
+        }
+
+        .stat-input-wrap {
+            position: relative;
+            display: flex;
+            align-items: center;
+        }
+
+        .stat-input {
+            width: 100%;
+            padding: 0.55rem 2.2rem 0.55rem 0.85rem;
+            font-family: system-ui, -apple-system, sans-serif;
+            font-size: 0.92rem;
+            color: var(--text-color);
+            background: #f8fafc;
+            border: 1px solid var(--border-color);
+            border-radius: 4px;
+            outline: none;
+            transition: border-color 0.15s ease, background 0.15s ease;
+        }
+
+        .stat-input:focus {
+            border-color: var(--accent-color);
+            background: #ffffff;
+        }
+
+        .stat-toggle-btn {
+            position: absolute;
+            right: 0.4rem;
+            background: none;
+            border: none;
+            color: var(--muted-color);
+            font-size: 0.9rem;
+            cursor: pointer;
+            padding: 0.25rem 0.4rem;
+            line-height: 1;
+        }
+
+        .stat-dropdown {
+            display: none;
+            position: absolute;
+            top: calc(100% + 4px);
+            left: 0;
+            right: 0;
+            max-height: 300px;
+            overflow-y: auto;
+            background: #ffffff;
+            border: 1px solid var(--border-color);
+            border-radius: 4px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
+            list-style: none;
+            z-index: 500;
+        }
+
+        .stat-dropdown.is-open {
+            display: block;
+        }
+
+        .stat-option {
+            padding: 0.65rem 0.9rem;
+            cursor: pointer;
+            border-bottom: 1px solid #f1f5f9;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 0.75rem;
+            transition: background 0.12s ease;
+        }
+
+        .stat-option:last-child {
+            border-bottom: none;
+        }
+
+        .stat-option:hover {
+            background: #f8fafc;
+        }
+
+        .stat-option-title {
+            font-size: 0.9rem;
+            font-weight: 600;
+            color: var(--text-color);
+        }
+
+        .stat-option-cat {
+            font-size: 0.7rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            color: var(--accent-color);
+            background: #fef2f2;
+            padding: 0.15rem 0.45rem;
+            border-radius: 3px;
+            white-space: nowrap;
+        }
+
+        .stat-empty {
+            padding: 0.8rem 0.9rem;
+            font-size: 0.88rem;
+            color: var(--muted-color);
+            font-style: italic;
+        }
+
+        /* Statistics Popup Modal */
+        #stat-modal-backdrop {
+            display: none;
+            position: fixed;
+            inset: 0;
+            z-index: 1090;
+            background-color: rgba(15, 23, 42, 0.72);
+            backdrop-filter: blur(3px);
+        }
+
+        #stat-modal-backdrop.is-open {
+            display: block;
+        }
+
+        #stat-modal {
+            display: none;
+            position: fixed;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            z-index: 1100;
+            width: min(92vw, 680px);
+            max-height: 90vh;
+            overflow-y: auto;
+            background: var(--card-bg);
+            border: 1px solid var(--border-color);
+            border-top: 4px solid var(--accent-color);
+            border-radius: 6px;
+            box-shadow: 0 24px 60px rgba(0, 0, 0, 0.35);
+            padding: 1.75rem;
+        }
+
+        #stat-modal.is-open {
+            display: block;
+        }
+
+        .stat-modal-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            gap: 1rem;
+            margin-bottom: 0.75rem;
+        }
+
+        .stat-modal-close {
+            background: #f8fafc;
+            border: 1px solid var(--border-color);
+            border-radius: 4px;
+            color: var(--muted-color);
+            font-family: system-ui, -apple-system, sans-serif;
+            font-size: 0.85rem;
+            font-weight: 600;
+            padding: 0.3rem 0.7rem;
+            cursor: pointer;
+            flex-shrink: 0;
+        }
+
+        .stat-modal-close:hover {
+            background: var(--accent-color);
+            color: #ffffff;
+            border-color: var(--accent-color);
+        }
+
+        .stat-modal-title {
+            font-size: 1.55rem;
+            line-height: 1.25;
+            margin-bottom: 0.5rem;
+        }
+
+        .stat-modal-highlight {
+            display: inline-block;
+            font-family: system-ui, -apple-system, sans-serif;
+            font-size: 1.05rem;
+            font-weight: 700;
+            color: var(--accent-color);
+            background: #fef2f2;
+            border: 1px solid #fecaca;
+            padding: 0.35rem 0.75rem;
+            border-radius: 4px;
+            margin: 0.4rem 0 0.9rem 0;
+        }
+
+        .stat-modal-summary {
+            font-size: 1rem;
+            color: #2d2d2d;
+            line-height: 1.6;
+            margin-bottom: 1.2rem;
+        }
+
+        .stat-chart-container {
+            position: relative;
+            width: 100%;
+            height: 300px;
+            margin-bottom: 1.2rem;
+        }
+
+        .stat-modal-meta {
+            font-family: system-ui, -apple-system, sans-serif;
+            font-size: 0.8rem;
+            color: var(--muted-color);
+            border-top: 1px solid var(--border-color);
+            padding-top: 0.75rem;
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 0.5rem;
         }
 
         /* Kicker / Category Badge */
@@ -929,6 +1168,30 @@
                 inset: 0.5rem;
                 padding: 0.75rem;
             }
+
+            /* Mobile layout for statistics bar and popup modal */
+            .stat-bar {
+                flex-direction: column;
+                align-items: stretch;
+                gap: 0.5rem;
+                border-left: none;
+                border-right: none;
+                border-top: 3px solid var(--accent-color);
+                padding: 0.85rem 0.75rem;
+            }
+
+            .stat-combobox {
+                max-width: 100%;
+            }
+
+            #stat-modal {
+                width: 95vw;
+                padding: 1.25rem;
+            }
+
+            .stat-chart-container {
+                height: 240px;
+            }
         }
 
         @media (max-width: 640px) {
@@ -997,6 +1260,25 @@
     <main>
         <!-- FRONTPAGE VIEW -->
         <div id="frontpage-view">
+            <!-- Statistics Search & Dropdown Bar -->
+            <div class="stat-bar" id="stat-bar" style="display: none;">
+                <span class="stat-bar-label">📊 Tall &amp; statistikk:</span>
+                <div class="stat-combobox" id="stat-combobox">
+                    <div class="stat-input-wrap">
+                        <input
+                            type="text"
+                            id="stat-search-input"
+                            class="stat-input"
+                            placeholder="Søk eller velg statistikk for Mosjøen og Vefsn..."
+                            autocomplete="off"
+                            aria-label="Søk eller velg statistikk"
+                        >
+                        <button type="button" class="stat-toggle-btn" id="stat-toggle-btn" aria-label="Vis alle statistikker">▾</button>
+                    </div>
+                    <ul class="stat-dropdown" id="stat-dropdown" role="listbox"></ul>
+                </div>
+            </div>
+
             <div id="newspaper-frontpage">
                 <div class="loading-state" style="text-align: center; padding: 3rem;">Henter siste analyser...</div>
             </div>
@@ -1017,6 +1299,27 @@
 
     <!-- FULLSCREEN TABLE BACKDROP -->
     <div id="table-backdrop" onclick="closeFullscreenTable()"></div>
+
+    <!-- STATISTICS POPUP MODAL -->
+    <div id="stat-modal-backdrop" onclick="closeStatModal()"></div>
+    <div id="stat-modal" role="dialog" aria-modal="true" aria-labelledby="stat-modal-title">
+        <div class="stat-modal-header">
+            <div>
+                <span class="kicker" id="stat-modal-kicker">STATISTIKK</span>
+                <h2 class="stat-modal-title" id="stat-modal-title"></h2>
+            </div>
+            <button type="button" class="stat-modal-close" onclick="closeStatModal()">✕ Lukk</button>
+        </div>
+        <div id="stat-modal-highlight" class="stat-modal-highlight" style="display: none;"></div>
+        <p id="stat-modal-summary" class="stat-modal-summary"></p>
+        <div id="stat-chart-container" class="stat-chart-container" style="display: none;">
+            <canvas id="stat-chart-canvas"></canvas>
+        </div>
+        <div class="stat-modal-meta">
+            <span id="stat-modal-source"></span>
+            <span id="stat-modal-updated"></span>
+        </div>
+    </div>
 
     <footer>
         &copy; 2026 Geir Villmones / iByn – Lokal analyse med fokus på Mosjøen og Vefsn 
@@ -1714,7 +2017,7 @@
                         <h1>Møt iByns utrettelige KI-blogger</h1>
                         
                         <div style="text-align: center; margin: 2rem 0;">
-                            <img src="/images/ki-robot-blogger.jpg" alt="En illustrasjon av en robot med Vefsn-briller  og skrivemaskin" style="max-width: 100%; border-radius: 8px; box-shadow: 0 4px 12px rgba(0,0,0,0.1);">
+                            <img src="/images/ki-robot-blogger.jpg" alt="En illustrasjon av en robot med Vefsn-briller og skrivemaskin" style="max-width: 100%; border-radius: 8px; box-shadow: 0 4px 12px rgba(0,0,0,0.1);">
                             <p style="font-size: 0.9rem; opacity: 0.7; margin-top: 0.5rem;">Vår kjære medarbeider i dyp konsentrasjon over postjournalen.</p>
                         </div>
 
@@ -1849,6 +2152,7 @@
             // Ensure any open modal overlays are closed on route change
             closeFullscreenTable();
             closeLightbox();
+            closeStatModal();
 
             const hash = decodeURIComponent(window.location.hash.replace(/^#/, ''));
             const pathSlug = decodeURIComponent(window.location.pathname.replace(/^\/+|\/+$/g, ''));
@@ -2033,11 +2337,223 @@
             }
         }
 
-        // Close fullscreen table or image lightbox on Escape key
+        // ==========================================
+        // STATISTICS COMBOBOX & CHART.JS MODAL
+        // ==========================================
+        const STATS_PATH = 'content/statistikk.json';
+        let statsData = [];
+        let activeStatChart = null;
+
+        // Fetch statistics JSON from local path with GitHub raw fallback
+        async function loadStatistics() {
+            const cacheParam = `?t=${Math.floor(Date.now() / 60000)}`;
+            let data = null;
+
+            try {
+                const localRes = await fetch(`/${STATS_PATH}${cacheParam}`);
+                if (localRes.ok) {
+                    data = await localRes.json();
+                }
+            } catch (e) {}
+
+            if (!Array.isArray(data)) {
+                try {
+                    const rawUrl = `https://raw.githubusercontent.com/${GITHUB_OWNER}/${GITHUB_REPO}/main/${STATS_PATH}${cacheParam}`;
+                    const ghRes = await fetch(rawUrl);
+                    if (ghRes.ok) {
+                        data = await ghRes.json();
+                    }
+                } catch (e) {
+                    console.warn('Could not load statistics JSON:', e);
+                }
+            }
+
+            if (Array.isArray(data) && data.length > 0) {
+                statsData = data;
+                const statBar = document.getElementById('stat-bar');
+                if (statBar) statBar.style.display = 'flex';
+                renderStatOptions('');
+                setupStatComboboxEvents();
+            }
+        }
+
+        // Render filtered options inside the combobox dropdown
+        function renderStatOptions(query) {
+            const dropdown = document.getElementById('stat-dropdown');
+            if (!dropdown) return;
+
+            const q = query.trim().toLowerCase();
+            const matches = statsData.filter(item => {
+                if (!q) return true;
+                const haystack = `${item.title || ''} ${item.category || ''} ${item.summary || ''} ${(item.keywords || []).join(' ')}`.toLowerCase();
+                return haystack.includes(q);
+            });
+
+            if (matches.length === 0) {
+                dropdown.innerHTML = '<li class="stat-empty">Ingen treff på søket.</li>';
+                return;
+            }
+
+            dropdown.innerHTML = matches.map(item => `
+                <li class="stat-option" role="option" data-stat-id="${item.id}">
+                    <span class="stat-option-title">${item.title}</span>
+                    <span class="stat-option-cat">${item.category || 'TALL'}</span>
+                </li>
+            `).join('');
+
+            dropdown.querySelectorAll('.stat-option').forEach(el => {
+                el.addEventListener('click', () => {
+                    const id = el.getAttribute('data-stat-id');
+                    openStatModal(id);
+                    closeStatDropdown();
+                });
+            });
+        }
+
+        function openStatDropdown() {
+            const dropdown = document.getElementById('stat-dropdown');
+            if (dropdown) dropdown.classList.add('is-open');
+        }
+
+        function closeStatDropdown() {
+            const dropdown = document.getElementById('stat-dropdown');
+            if (dropdown) dropdown.classList.remove('is-open');
+        }
+
+        // Attach search, toggle, and outside-click handlers to the combobox
+        function setupStatComboboxEvents() {
+            const input = document.getElementById('stat-search-input');
+            const toggleBtn = document.getElementById('stat-toggle-btn');
+            const combobox = document.getElementById('stat-combobox');
+            if (!input || !toggleBtn || !combobox) return;
+
+            input.addEventListener('focus', () => {
+                renderStatOptions(input.value);
+                openStatDropdown();
+            });
+
+            input.addEventListener('input', () => {
+                renderStatOptions(input.value);
+                openStatDropdown();
+            });
+
+            toggleBtn.addEventListener('click', () => {
+                const dropdown = document.getElementById('stat-dropdown');
+                if (dropdown.classList.contains('is-open')) {
+                    closeStatDropdown();
+                } else {
+                    renderStatOptions(input.value);
+                    openStatDropdown();
+                    input.focus();
+                }
+            });
+
+            document.addEventListener('click', (e) => {
+                if (!combobox.contains(e.target)) {
+                    closeStatDropdown();
+                }
+            });
+        }
+
+        // Open modal and render optional Chart.js graph
+        function openStatModal(statId) {
+            const item = statsData.find(s => s.id === statId);
+            if (!item) return;
+
+            const modal = document.getElementById('stat-modal');
+            const backdrop = document.getElementById('stat-modal-backdrop');
+            const kickerEl = document.getElementById('stat-modal-kicker');
+            const titleEl = document.getElementById('stat-modal-title');
+            const highlightEl = document.getElementById('stat-modal-highlight');
+            const summaryEl = document.getElementById('stat-modal-summary');
+            const chartContainer = document.getElementById('stat-chart-container');
+            const sourceEl = document.getElementById('stat-modal-source');
+            const updatedEl = document.getElementById('stat-modal-updated');
+
+            kickerEl.textContent = item.category || 'STATISTIKK';
+            titleEl.textContent = item.title || '';
+            summaryEl.textContent = item.summary || '';
+
+            if (item.highlight) {
+                highlightEl.textContent = item.highlight;
+                highlightEl.style.display = 'inline-block';
+            } else {
+                highlightEl.style.display = 'none';
+            }
+
+            sourceEl.textContent = item.source ? `Kilde: ${item.source}` : '';
+            updatedEl.textContent = item.updated ? `Oppdatert: ${formatNorwegianDate(item.updated)}` : '';
+
+            // Destroy any previous chart instance before rendering a new one
+            if (activeStatChart) {
+                activeStatChart.destroy();
+                activeStatChart = null;
+            }
+
+            if (item.chart && window.Chart) {
+                chartContainer.style.display = 'block';
+                const ctx = document.getElementById('stat-chart-canvas').getContext('2d');
+                const chartType = item.chart.type || 'bar';
+
+                activeStatChart = new Chart(ctx, {
+                    type: chartType,
+                    data: {
+                        labels: item.chart.labels || [],
+                        datasets: [{
+                            label: item.chart.label || '',
+                            data: item.chart.data || [],
+                            backgroundColor: chartType === 'line' ? 'rgba(185, 28, 28, 0.12)' : 'rgba(185, 28, 28, 0.8)',
+                            borderColor: '#b91c1c',
+                            borderWidth: 2,
+                            tension: 0.25,
+                            fill: chartType === 'line'
+                        }]
+                    },
+                    options: {
+                        responsive: true,
+                        maintainAspectRatio: false,
+                        plugins: {
+                            legend: { display: Boolean(item.chart.label) }
+                        },
+                        scales: {
+                            y: { beginAtZero: Boolean(item.chart.beginAtZero) }
+                        }
+                    }
+                });
+            } else {
+                chartContainer.style.display = 'none';
+            }
+
+            modal.classList.add('is-open');
+            backdrop.classList.add('is-open');
+            document.body.style.overflow = 'hidden';
+
+            // Clear search input after selection
+            const input = document.getElementById('stat-search-input');
+            if (input) input.value = '';
+        }
+
+        // Close statistics modal and clean up Chart.js instance
+        function closeStatModal() {
+            const modal = document.getElementById('stat-modal');
+            const backdrop = document.getElementById('stat-modal-backdrop');
+            if (modal) modal.classList.remove('is-open');
+            if (backdrop) backdrop.classList.remove('is-open');
+
+            if (activeStatChart) {
+                activeStatChart.destroy();
+                activeStatChart = null;
+            }
+            document.body.style.overflow = '';
+        }
+
+        // Close fullscreen table, image lightbox, or statistics modal on Escape key
         document.addEventListener('keydown', (event) => {
             if (event.key === 'Escape') {
                 closeFullscreenTable();
                 closeLightbox();
+                closeStatModal();
+                closeStatDropdown();
             }
         });
 
@@ -2046,6 +2562,7 @@
         document.addEventListener('DOMContentLoaded', () => {
             updatePaperDateline();
             loadArticles();
+            loadStatistics();
             fetchWeather();
             fetchPowerPriceNO4();
 
