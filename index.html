@@ -1708,21 +1708,13 @@
                 .replace(/\[([^\]]+)\]\(.*?\)/g, '$1')
                 .replace(/[#>*_`~-]/g, '')
                 .trim();
-            const firstParagraph = plain.split(/
-\s*
-/)[0] || plain;
+            const firstParagraph = plain.split(/\n\s*\n/)[0] || plain;
             return firstParagraph.length > 220 ? firstParagraph.substring(0, 220) + '…' : firstParagraph;
         }
 
         function parseFrontmatter(rawText, filename) {
             const slug = filename.replace(/\.md$/, '');
-            const frontmatterRegex = /^---
-?
-([\s\S]*?)
-?
----
-?
-?([\s\S]*)$/;
+            const frontmatterRegex = /^---\r?\n([\s\S]*?)\r?\n---\r?\n?([\s\S]*)$/;
             const match = rawText.match(frontmatterRegex);
 
             const metadata = {
@@ -1742,16 +1734,13 @@
                 const yamlBlock = match[1];
                 metadata.body = match[2].trim();
 
-                const lines = yamlBlock.split(/
-?
-/);
+                const lines = yamlBlock.split(/\r?\n/);
                 let currentKey = null;
                 let multilineBuffer = [];
 
                 const saveField = (key, buffer) => {
                     if (!key || buffer.length === 0) return;
-                    const joinChar = (key === 'body') ? '
-' : ' ';
+                    const joinChar = (key === 'body') ? '\n' : ' ';
                     metadata[key] = buffer.join(joinChar).replace(/^["']([\s\S]*)["']$/, '$1').trim();
                 };
 
@@ -1767,12 +1756,12 @@
                         } else if (val !== '') {
                             multilineBuffer = [val];
                         }
-                    } else if (currentKey && (line.startsWith(' ') || line.startsWith('	') || line.trim() === '')) {
+                    } else if (currentKey && (line.startsWith(' ') || line.startsWith('\t') || line.trim() === '')) {
                         multilineBuffer.push(line.replace(/^\s{2}/, ''));
                     }
                 }
                 saveField(currentKey, multilineBuffer);
-                if (metadata.body) metadata.body = metadata.body.replace(/\([#*_`~\[\]()>-])/g, '$1');
+                if (metadata.body) metadata.body = metadata.body.replace(/\\([#*_`~\[\]()>-])/g, '$1');
             }
             return metadata;
         }
