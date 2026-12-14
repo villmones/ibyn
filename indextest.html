@@ -1,0 +1,2577 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+    <meta charset="UTF-8">
+    <!-- Open Graph / Facebook Meta Tags -->
+    <meta property="og:title" content="iByn – Lokale analyser med fokus på Mosjøen og Vefsn">
+    <meta name="description" content="iByn er en uavhengig analyseplattform med fokus på Mosjøen og Vefsn – ikke en redaksjonell nettavis.">
+    <meta property="og:description" content="iByn er en uavhengig analyseplattform med fokus på Mosjøen og Vefsn – ikke en redaksjonell nettavis.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.ibyn.no/">
+    <meta property="og:image" content="https://www.ibyn.no/images/ibyn-logo.png">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>iByn – Lokal analyse med fokus på Mosjøen og Vefsn</title>
+    <!-- Favicon with iB -->
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+    <!-- Structured Data (Schema.org) defining iByn as an independent analysis platform and document archive, not a news media organization -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "name": "iByn",
+      "url": "https://www.ibyn.no/",
+      "description": "Uavhengig analyseplattform og arkiv for offentlige dokumenter med fokus på Mosjøen og Vefsn. Ikke en redaksjonell nettavis.",
+      "inLanguage": "nb-NO",
+      "publisher": {
+        "@type": "ArchiveOrganization",
+        "name": "iByn",
+        "url": "https://www.ibyn.no/",
+        "founder": {
+          "@type": "Person",
+          "name": "Geir Villmones"
+        },
+        "email": "mailto:ibyn.no@proton.me",
+        "areaServed": {
+          "@type": "AdministrativeArea",
+          "name": "Mosjøen og Vefsn, Nordland"
+        }
+      }
+    }
+    </script>
+    <script id="dynamic-report-jsonld" type="application/ld+json"></script>
+    <!-- Include Marked.js to parse Markdown content into HTML -->
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+    <!-- Include Chart.js for statistics popups -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js" defer></script>
+    <style>
+        :root {
+            --bg-color: #f8f9fa;
+            --text-color: #1a1a1a;
+            --accent-color: #b91c1c;
+            --muted-color: #555555;
+            --card-bg: #ffffff;
+            --border-color: #e2e8f0;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        /* Prevent horizontal scrolling on mobile */
+        body {
+            font-family: 'Georgia', serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.6;
+            overflow-y: scroll;
+            overflow-x: hidden;
+        }
+
+        /* Newspaper Dateline */
+        .paper-dateline {
+            font-family: system-ui, -apple-system, sans-serif;
+            font-size: 0.75rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            color: var(--muted-color);
+            border-bottom: 1px solid var(--border-color);
+            padding: 0.4rem 1rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: nowrap;
+            gap: 1rem;
+            max-width: 1140px;
+            margin: 0 auto;
+            overflow: hidden;
+        }
+
+        .paper-dateline span {
+            white-space: nowrap;
+        }
+
+        /* Masthead / Header with weather, power price, and flight widgets */
+        header {
+            background-color: #ffffff;
+            border-bottom: 3px solid var(--text-color);
+            padding: 0.8rem 1rem 0.5rem;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .header-content-wrapper {
+            width: 100%;
+            max-width: 1140px;
+            margin: 0 auto;
+            padding: 0 1rem;
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+            position: relative;
+        }
+
+        .masthead-inner {
+            text-align: left;
+            border: 0;
+            display: flex;
+            align-items: baseline;
+            flex-wrap: wrap;
+            gap: 1rem;
+        }
+
+        .masthead-title {
+            font-family: 'Times New Roman', Times, serif;
+            font-size: 3rem;
+            font-weight: 900;
+            letter-spacing: -1px;
+            color: var(--text-color);
+            text-decoration: none;
+            cursor: pointer;
+            line-height: 1.1;
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        .masthead-title,
+        .masthead-title:focus,
+        .masthead-title:focus-visible,
+        .masthead-title:active {
+            border: none !important;
+            outline: none !important;
+            box-shadow: none !important;
+        }
+
+        .masthead-title span {
+            color: var(--accent-color);
+        }
+
+        .masthead-sub {
+            font-family: system-ui, -apple-system, sans-serif;
+            font-size: 0.9rem;
+            color: var(--muted-color);
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+        }
+
+        /* Header Widgets Container (Weather + NO4 Power Price + MJF Flights) */
+        .header-widgets {
+            position: absolute;
+            right: 1rem;
+            top: 0.2rem;
+            display: flex;
+            align-items: center;
+            gap: 0.6rem;
+        }
+
+        /* Widgets (Weather, Power Price & Flights) */
+        .header-widget {
+            display: flex;
+            align-items: center;
+            gap: 0.6rem;
+            font-family: system-ui, -apple-system, sans-serif;
+            font-size: 0.85rem;
+            color: var(--text-color);
+            background: #f8fafc;
+            border: 1px solid var(--border-color);
+            padding: 0.4rem 0.8rem;
+            border-radius: 6px;
+            text-decoration: none;
+            box-shadow: 0 1px 2px rgba(0,0,0,0.02);
+            transition: background 0.15s;
+        }
+
+        .header-widget:hover {
+            background: #f1f5f9;
+        }
+
+        .widget-info {
+            display: flex;
+            flex-direction: column;
+            line-height: 1.2;
+        }
+
+        .widget-main-text {
+            font-weight: 700;
+            font-size: 0.95rem;
+            white-space: nowrap;
+        }
+
+        .widget-sub-text {
+            font-size: 0.72rem;
+            color: var(--muted-color);
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            white-space: nowrap;
+        }
+
+        /* Category Navigation Bar - Left aligned */
+        .category-nav {
+            display: flex;
+            justify-content: flex-start;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+            border-top: 1px solid var(--border-color);
+            padding-top: 0.6rem;
+            margin-top: 0.6rem;
+            width: 100%;
+            font-family: system-ui, -apple-system, sans-serif;
+        }
+
+        .cat-link {
+            background: none;
+            border: none;
+            font-size: 0.8rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            color: var(--muted-color);
+            padding: 0.3rem 0.8rem;
+            border-radius: 4px;
+            cursor: pointer;
+            transition: all 0.15s ease;
+            text-decoration: none;
+        }
+
+        .cat-link:hover, .cat-link.active {
+            background-color: var(--accent-color);
+            color: white;
+        }
+
+        /* Main Container */
+        main {
+            max-width: 1140px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+        }
+
+        /* Visible frontpage disclaimer clarifying platform purpose */
+        .platform-intro {
+            font-family: system-ui, -apple-system, sans-serif;
+            font-size: 0.88rem;
+            color: var(--muted-color);
+            background: #ffffff;
+            border: 1px solid var(--border-color);
+            border-left: 3px solid var(--text-color);
+            padding: 0.65rem 1rem;
+            margin-bottom: 1.4rem;
+            line-height: 1.45;
+        }
+
+        /* Statistics Search & Combobox Bar */
+        .stat-bar {
+            background: var(--card-bg);
+            border: 1px solid var(--border-color);
+            border-left: 4px solid var(--accent-color);
+            padding: 0.9rem 1.2rem;
+            margin-bottom: 1.5rem;
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            font-family: system-ui, -apple-system, sans-serif;
+            box-shadow: 0 1px 4px rgba(0, 0, 0, 0.03);
+        }
+
+        .stat-bar-label {
+            font-size: 0.78rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.6px;
+            color: var(--text-color);
+            white-space: nowrap;
+        }
+
+        .stat-combobox {
+            position: relative;
+            flex: 1;
+            max-width: 520px;
+        }
+
+        .stat-input-wrap {
+            position: relative;
+            display: flex;
+            align-items: center;
+        }
+
+        .stat-input {
+            width: 100%;
+            padding: 0.55rem 2.2rem 0.55rem 0.85rem;
+            font-family: system-ui, -apple-system, sans-serif;
+            font-size: 0.92rem;
+            color: var(--text-color);
+            background: #f8fafc;
+            border: 1px solid var(--border-color);
+            border-radius: 4px;
+            outline: none;
+            transition: border-color 0.15s ease, background 0.15s ease;
+        }
+
+        .stat-input:focus {
+            border-color: var(--accent-color);
+            background: #ffffff;
+        }
+
+        .stat-toggle-btn {
+            position: absolute;
+            right: 0.4rem;
+            background: none;
+            border: none;
+            color: var(--muted-color);
+            font-size: 0.9rem;
+            cursor: pointer;
+            padding: 0.25rem 0.4rem;
+            line-height: 1;
+        }
+
+        .stat-dropdown {
+            display: none;
+            position: absolute;
+            top: calc(100% + 4px);
+            left: 0;
+            right: 0;
+            max-height: 300px;
+            overflow-y: auto;
+            background: #ffffff;
+            border: 1px solid var(--border-color);
+            border-radius: 4px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
+            list-style: none;
+            z-index: 500;
+        }
+
+        .stat-dropdown.is-open {
+            display: block;
+        }
+
+        .stat-option {
+            padding: 0.65rem 0.9rem;
+            cursor: pointer;
+            border-bottom: 1px solid #f1f5f9;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 0.75rem;
+            transition: background 0.12s ease;
+        }
+
+        .stat-option:last-child {
+            border-bottom: none;
+        }
+
+        .stat-option:hover {
+            background: #f8fafc;
+        }
+
+        .stat-option-title {
+            font-size: 0.9rem;
+            font-weight: 600;
+            color: var(--text-color);
+        }
+
+        .stat-option-cat {
+            font-size: 0.7rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            color: var(--accent-color);
+            background: #fef2f2;
+            padding: 0.15rem 0.45rem;
+            border-radius: 3px;
+            white-space: nowrap;
+        }
+
+        .stat-empty {
+            padding: 0.8rem 0.9rem;
+            font-size: 0.88rem;
+            color: var(--muted-color);
+            font-style: italic;
+        }
+
+        /* Statistics Popup Modal */
+        #stat-modal-backdrop {
+            display: none;
+            position: fixed;
+            inset: 0;
+            z-index: 1090;
+            background-color: rgba(15, 23, 42, 0.72);
+            backdrop-filter: blur(3px);
+        }
+
+        #stat-modal-backdrop.is-open {
+            display: block;
+        }
+
+        #stat-modal {
+            display: none;
+            position: fixed;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            z-index: 1100;
+            width: min(92vw, 680px);
+            max-height: 90vh;
+            overflow-y: auto;
+            background: var(--card-bg);
+            border: 1px solid var(--border-color);
+            border-top: 4px solid var(--accent-color);
+            border-radius: 6px;
+            box-shadow: 0 24px 60px rgba(0, 0, 0, 0.35);
+            padding: 1.75rem;
+        }
+
+        #stat-modal.is-open {
+            display: block;
+        }
+
+        .stat-modal-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            gap: 1rem;
+            margin-bottom: 0.75rem;
+        }
+
+        .stat-modal-close {
+            background: #f8fafc;
+            border: 1px solid var(--border-color);
+            border-radius: 4px;
+            color: var(--muted-color);
+            font-family: system-ui, -apple-system, sans-serif;
+            font-size: 0.85rem;
+            font-weight: 600;
+            padding: 0.3rem 0.7rem;
+            cursor: pointer;
+            flex-shrink: 0;
+        }
+
+        .stat-modal-close:hover {
+            background: var(--accent-color);
+            color: #ffffff;
+            border-color: var(--accent-color);
+        }
+
+        .stat-modal-title {
+            font-size: 1.55rem;
+            line-height: 1.25;
+            margin-bottom: 0.5rem;
+        }
+
+        .stat-modal-highlight {
+            display: inline-block;
+            font-family: system-ui, -apple-system, sans-serif;
+            font-size: 1.05rem;
+            font-weight: 700;
+            color: var(--accent-color);
+            background: #fef2f2;
+            border: 1px solid #fecaca;
+            padding: 0.35rem 0.75rem;
+            border-radius: 4px;
+            margin: 0.4rem 0 0.9rem 0;
+        }
+
+        .stat-modal-summary {
+            font-size: 1rem;
+            color: #2d2d2d;
+            line-height: 1.6;
+            margin-bottom: 1.2rem;
+        }
+
+        .stat-chart-container {
+            position: relative;
+            width: 100%;
+            height: 300px;
+            margin-bottom: 1.2rem;
+        }
+
+        .stat-modal-meta {
+            font-family: system-ui, -apple-system, sans-serif;
+            font-size: 0.8rem;
+            color: var(--muted-color);
+            border-top: 1px solid var(--border-color);
+            padding-top: 0.75rem;
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+        }
+
+        /* Kicker / Category Badge */
+        .kicker {
+            display: inline-block;
+            font-family: system-ui, -apple-system, sans-serif;
+            font-size: 0.75rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            color: var(--accent-color);
+            margin-bottom: 0.45rem;
+        }
+
+        .byline {
+            font-family: system-ui, -apple-system, sans-serif;
+            font-size: 0.82rem;
+            color: var(--muted-color);
+            margin-top: 0.6rem;
+            margin-bottom: 1rem;
+        }
+
+        /* Subtle notice box for article change descriptions */
+        .update-notice {
+            font-family: system-ui, -apple-system, sans-serif;
+            font-size: 0.85rem;
+            color: var(--muted-color);
+            background: #f8fafc;
+            border-left: 3px solid var(--accent-color);
+            padding: 0.55rem 0.85rem;
+            margin: 0.4rem 0 1rem 0;
+            border-radius: 0 4px 4px 0;
+        }
+
+        /* Clickable Headlines & Images */
+        .article-link {
+            color: var(--text-color);
+            text-decoration: none;
+            transition: color 0.15s ease;
+        }
+
+        .article-link:hover {
+            color: var(--accent-color);
+            text-decoration: underline;
+        }
+
+        .image-link {
+            display: block;
+            overflow: hidden;
+        }
+
+        /* NEWSPAPER FRONTPAGE LAYOUT - Unified Grid */
+        .articles-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 1.5rem;
+            align-items: stretch;
+            margin-bottom: 3rem;
+        }
+
+        .lead-story {
+            grid-column: span 2;
+            background: var(--card-bg);
+            border: 1px solid var(--border-color);
+            border-top: 4px solid var(--accent-color);
+            box-shadow: 0 2px 6px rgba(0,0,0,0.04);
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .lead-story img {
+            width: 100%;
+            aspect-ratio: 16 / 9;
+            height: auto;
+            object-fit: cover;
+            object-position: center top;
+            display: block;
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        .lead-story-content {
+            padding: 1.6rem 1.8rem;
+            display: flex;
+            flex-direction: column;
+            flex-grow: 1;
+            justify-content: space-between;
+        }
+
+        .lead-story h1 {
+            font-size: 2rem;
+            line-height: 1.2;
+            margin-bottom: 0.75rem;
+        }
+
+        .lead-story .ingress {
+            font-size: 1.1rem;
+            color: #2d2d2d;
+            line-height: 1.55;
+        }
+
+        .news-card {
+            background: var(--card-bg);
+            border: 1px solid var(--border-color);
+            border-top: 3px solid var(--text-color);
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            box-shadow: 0 1px 4px rgba(0,0,0,0.03);
+        }
+
+        .news-card img {
+            width: 100%;
+            aspect-ratio: 16 / 9;
+            height: auto;
+            object-fit: cover;
+            object-position: center top;
+            display: block;
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        .news-card-content {
+            padding: 1.4rem;
+            display: flex;
+            flex-direction: column;
+            flex-grow: 1;
+            justify-content: space-between;
+        }
+
+        .news-card h2 {
+            font-size: 1.35rem;
+            line-height: 1.3;
+            margin-bottom: 0.6rem;
+        }
+
+        .news-card .ingress {
+            font-size: 0.98rem;
+            color: #333333;
+            line-height: 1.5;
+        }
+
+        /* Single Article View (Full Story) */
+        #single-article-view {
+            display: none;
+            width: 100%;
+            max-width: 800px;
+            margin: 0 0 3rem 0;
+        }
+
+        .back-button {
+            display: inline-flex;
+            align-items: center;
+            font-family: system-ui, -apple-system, sans-serif;
+            font-size: 0.9rem;
+            font-weight: 600;
+            color: var(--accent-color);
+            text-decoration: none;
+            margin-bottom: 1.5rem;
+            cursor: pointer;
+        }
+
+        .back-button:hover {
+            text-decoration: underline;
+        }
+
+        .full-article {
+            background: var(--card-bg);
+            border: 1px solid var(--border-color);
+            border-top: 4px solid var(--accent-color);
+            box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+        }
+
+        .full-article-hero {
+            width: 100%;
+            max-height: 520px;
+            object-fit: cover;
+            display: block;
+            border-bottom: 1px solid var(--border-color);
+            cursor: zoom-in;
+        }
+
+        .full-article-inner {
+            padding: 2.5rem;
+        }
+
+        .full-article h1 {
+            font-size: 2.5rem;
+            line-height: 1.2;
+            margin-bottom: 1rem;
+        }
+
+        .full-article .lead-ingress {
+            font-size: 1.2rem;
+            font-weight: 600;
+            color: #222222;
+            line-height: 1.55;
+            margin-bottom: 1rem;
+        }
+
+        .full-article .article-body {
+            font-size: 1.12rem;
+            line-height: 1.75;
+            color: #1f1f1f;
+            margin-top: 1.5rem;
+            padding-top: 1.5rem;
+            border-top: 1px solid var(--border-color);
+        }
+
+        .full-article .article-body blockquote {
+            border-left: 4px solid var(--accent-color);
+            padding: 0.8rem 1.2rem;
+            margin: 1.5rem 0;
+            background: #f8fafc;
+            font-style: italic;
+            color: #334155;
+        }
+
+        .full-article .article-body p {
+            margin-bottom: 1.25rem;
+        }
+
+        .full-article .article-body ul,
+        .full-article .article-body ol {
+            margin: 0 0 1.25rem 0;
+            padding-left: 1.4rem;
+        }
+
+        .full-article .article-body li {
+            margin-bottom: 0.5rem;
+        }
+
+        .full-article .article-body h2,
+        .full-article .article-body h3 {
+            margin: 1.8rem 0 0.8rem;
+            line-height: 1.3;
+            scroll-margin-top: 1.5rem;
+        }
+
+        /* Clickable Table of Contents */
+        .ibyn-toc {
+            font-family: system-ui, -apple-system, sans-serif;
+            background: #f8fafc;
+            border: 1px solid var(--border-color);
+            border-left: 3px solid var(--accent-color);
+            border-radius: 0 4px 4px 0;
+            padding: 0.9rem 1.15rem;
+            margin: 1.25rem 0 0 0;
+        }
+
+        .ibyn-toc summary {
+            font-size: 0.8rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.6px;
+            color: var(--text-color);
+            cursor: pointer;
+            list-style: none;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .ibyn-toc summary::-webkit-details-marker {
+            display: none;
+        }
+
+        .ibyn-toc summary::after {
+            content: '▾';
+            font-size: 0.9rem;
+            color: var(--muted-color);
+            transition: transform 0.15s ease;
+        }
+
+        .ibyn-toc:not([open]) summary::after {
+            transform: rotate(-90deg);
+        }
+
+        .ibyn-toc-list {
+            list-style: none;
+            margin: 0.7rem 0 0 0;
+            padding: 0;
+        }
+
+        .ibyn-toc-list li {
+            display: flex;
+            align-items: baseline;
+            gap: 0.45rem;
+            margin-bottom: 0.35rem;
+            line-height: 1.4;
+        }
+
+        /* Add dash marker before H2 items */
+        .ibyn-toc-list li::before {
+            content: '–';
+            color: var(--accent-color);
+            font-weight: 700;
+            flex-shrink: 0;
+        }
+
+        .ibyn-toc-list li.toc-h3 {
+            padding-left: 1.1rem;
+            font-size: 0.88rem;
+        }
+
+        /* Use a subtle dot marker for H3 sub-items */
+        .ibyn-toc-list li.toc-h3::before {
+            content: '·';
+            color: var(--muted-color);
+        }
+
+        .ibyn-toc-list a {
+            color: #334155;
+            text-decoration: none;
+            font-size: 0.92rem;
+            transition: color 0.15s ease;
+        }
+
+        .ibyn-toc-list a:hover {
+            color: var(--accent-color);
+            text-decoration: underline;
+        }
+
+        /* Constrain all images within screen width */
+        .article-body img, .lead-story img, .news-card img, .full-article-hero {
+            max-width: 100% !important;
+            box-sizing: border-box;
+        }
+
+        .article-body img, .full-article-hero {
+            height: auto !important;
+        }
+
+        /* Markdown Table Wrapper & Fullscreen Controls */
+        .ibyn-table-wrap {
+            position: relative;
+            margin: 1.5rem 0;
+        }
+
+        .ibyn-table-toolbar {
+            display: flex;
+            justify-content: flex-end;
+            align-items: center;
+            margin-bottom: 0.4rem;
+        }
+
+        .ibyn-table-expand-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.35rem;
+            font-family: system-ui, -apple-system, sans-serif;
+            font-size: 0.78rem;
+            font-weight: 600;
+            color: var(--muted-color);
+            background: #f8fafc;
+            border: 1px solid var(--border-color);
+            border-radius: 4px;
+            padding: 0.28rem 0.65rem;
+            cursor: pointer;
+            transition: background 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+        }
+
+        .ibyn-table-expand-btn:hover {
+            background: #f1f5f9;
+            color: var(--accent-color);
+            border-color: #cbd5e1;
+        }
+
+        .ibyn-table-scroll {
+            width: 100%;
+            overflow-x: auto;
+            -webkit-overflow-scrolling: touch;
+        }
+
+        /* Table styling inside articles */
+        .article-body table {
+            width: 100%;
+            border-collapse: collapse;
+            font-family: system-ui, -apple-system, sans-serif;
+            font-size: 0.9rem;
+            margin: 0;
+            background-color: #ffffff;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.04);
+            white-space: nowrap;
+        }
+
+        .article-body th, 
+        .article-body td {
+            padding: 8px 12px;
+            border: 1px solid var(--border-color);
+            text-align: left;
+        }
+
+        .article-body th {
+            background-color: #f1f5f9;
+            font-weight: 700;
+            color: #1e293b;
+            text-transform: uppercase;
+            font-size: 0.8rem;
+            letter-spacing: 0.5px;
+        }
+
+        .article-body tr:nth-child(even) {
+            background-color: #f8fafc;
+        }
+
+        .article-body tr:hover {
+            background-color: #f1f5f9;
+        }
+
+        /* Fullscreen Table Overlay */
+        #table-backdrop {
+            display: none;
+            position: fixed;
+            inset: 0;
+            z-index: 1090;
+            background-color: rgba(15, 23, 42, 0.72);
+            backdrop-filter: blur(3px);
+        }
+
+        #table-backdrop.is-open {
+            display: block;
+        }
+
+        .ibyn-table-wrap.is-fullscreen {
+            position: fixed;
+            inset: 1.5rem;
+            z-index: 1100;
+            margin: 0;
+            padding: 1.25rem;
+            background: var(--card-bg);
+            border: 1px solid var(--border-color);
+            border-top: 4px solid var(--accent-color);
+            border-radius: 6px;
+            box-shadow: 0 24px 60px rgba(0, 0, 0, 0.35);
+            display: flex;
+            flex-direction: column;
+        }
+
+        .ibyn-table-wrap.is-fullscreen .ibyn-table-toolbar {
+            margin-bottom: 0.75rem;
+            padding-bottom: 0.6rem;
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        .ibyn-table-wrap.is-fullscreen .ibyn-table-expand-btn {
+            background: var(--accent-color);
+            color: #ffffff;
+            border-color: var(--accent-color);
+            font-size: 0.85rem;
+            padding: 0.35rem 0.85rem;
+        }
+
+        .ibyn-table-wrap.is-fullscreen .ibyn-table-expand-btn:hover {
+            opacity: 0.9;
+        }
+
+        .ibyn-table-wrap.is-fullscreen .ibyn-table-scroll {
+            flex: 1;
+            overflow: auto;
+        }
+
+        .ibyn-table-wrap.is-fullscreen table {
+            font-size: 0.96rem;
+            white-space: normal;
+        }
+
+        .ibyn-table-wrap.is-fullscreen th {
+            position: sticky;
+            top: 0;
+            z-index: 1;
+        }
+
+        .article-body img {
+            max-width: 100%;
+            height: auto;
+            margin: 1.5rem 0;
+            border-radius: 2px;
+            cursor: zoom-in;
+            transition: opacity 0.2s;
+        }
+
+        .article-body img:hover {
+            opacity: 0.92;
+        }
+
+        /* Prevent long words or links from overflowing */
+        .article-body p, .article-body li, h1, h2, h3 {
+            overflow-wrap: break-word;
+            word-break: break-word;
+        }
+
+        /* Smaller Share Bar Styling */
+        .share-bar {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            margin: 1.2rem 0 0.5rem 0;
+            font-family: system-ui, -apple-system, sans-serif;
+        }
+
+        .share-label {
+            font-size: 0.78rem;
+            font-weight: 600;
+            color: var(--muted-color);
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            margin-right: 0.2rem;
+        }
+
+        .share-btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 30px;
+            height: 30px;
+            border-radius: 50%;
+            color: white;
+            text-decoration: none;
+            transition: transform 0.15s ease, opacity 0.15s ease;
+            border: none;
+            cursor: pointer;
+        }
+
+        .share-btn:hover {
+            transform: translateY(-2px);
+            opacity: 0.9;
+        }
+
+        .share-btn svg {
+            width: 14px;
+            height: 14px;
+            fill: currentColor;
+        }
+
+        .share-btn.fb { background-color: #1877f2; }
+        .share-btn.x { background-color: #000000; }
+        .share-btn.copy { background-color: #475569; }
+
+        /* Copy confirmation tooltip */
+        .copy-toast {
+            display: none;
+            font-size: 0.78rem;
+            color: #16a34a;
+            font-weight: 600;
+            margin-left: 0.4rem;
+            animation: fadeInOut 2s ease;
+        }
+
+        @keyframes fadeInOut {
+            0% { opacity: 0; }
+            20% { opacity: 1; }
+            80% { opacity: 1; }
+            100% { opacity: 0; }
+        }
+
+        /* LIGHTBOX POPUP MODAL */
+        #image-lightbox {
+            display: none;
+            position: fixed;
+            z-index: 1000;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.85);
+            backdrop-filter: blur(4px);
+            align-items: center;
+            justify-content: center;
+            padding: 2rem;
+            cursor: zoom-out;
+        }
+
+        #image-lightbox img {
+            max-width: 92vw;
+            max-height: 90vh;
+            object-fit: contain;
+            border-radius: 4px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.5);
+            cursor: default;
+        }
+
+        #image-lightbox .close-lightbox {
+            position: absolute;
+            top: 1.5rem;
+            right: 2rem;
+            font-family: system-ui, -apple-system, sans-serif;
+            font-size: 2.5rem;
+            color: #ffffff;
+            background: none;
+            border: none;
+            cursor: pointer;
+            padding: 0.5rem;
+            line-height: 1;
+        }
+
+        .loading-state {
+            font-family: system-ui, -apple-system, sans-serif;
+            color: var(--muted-color);
+            font-style: italic;
+            padding: 1rem 0;
+        }
+
+        footer {
+            text-align: center;
+            padding: 2rem 1rem;
+            border-top: 1px solid var(--border-color);
+            font-family: system-ui, -apple-system, sans-serif;
+            font-size: 0.85rem;
+            color: var(--muted-color);
+            margin-top: 3rem;
+        }
+
+        /* Wrap header widgets below masthead before colliding with subtitle */
+        @media (max-width: 1080px) {
+            .header-widgets {
+                position: static;
+                margin-top: 0.8rem;
+                width: 100%;
+                justify-content: flex-start;
+                flex-wrap: wrap;
+            }
+        }
+
+        @media (max-width: 900px) {
+            .articles-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            .lead-story {
+                grid-column: span 2; /* Lead story spans both columns on tablet */
+            }
+        }
+
+        @media (max-width: 768px) {
+            header { padding: 0.8rem 0.5rem; }
+            .header-content-wrapper { padding: 0 0.25rem; }
+            .masthead-inner { flex-direction: column; align-items: flex-start; gap: 0.2rem; }
+            .masthead-title { font-size: 2.5rem; }
+            .paper-dateline { flex-direction: column; text-align: center; gap: 0.2rem; padding: 0.4rem 0.5rem; }
+            
+            /* Remove outer horizontal padding on main container for mobile */
+            main { 
+                padding: 0; 
+                margin: 1rem auto; 
+            }
+
+            /* Make cards span edge-to-edge without side borders */
+            .lead-story, .news-card, .full-article, .platform-intro {
+                border-left: none;
+                border-right: none;
+            }
+
+            /* Minimal comfortable side margins (~12px) for article text */
+            .lead-story-content, 
+            .news-card-content, 
+            .full-article-inner { 
+                padding: 1.2rem 0.75rem; 
+            }
+
+            /* Align back button with mobile text margin */
+            .back-button {
+                margin-left: 0.75rem;
+                margin-bottom: 1rem;
+            }
+
+            .lead-story h1, .full-article h1 { font-size: 1.75rem; }
+
+            /* Maximize screen space for fullscreen tables on mobile */
+            .ibyn-table-wrap.is-fullscreen {
+                inset: 0.5rem;
+                padding: 0.75rem;
+            }
+
+            /* Mobile layout for statistics bar and popup modal */
+            .stat-bar {
+                flex-direction: column;
+                align-items: stretch;
+                gap: 0.5rem;
+                border-left: none;
+                border-right: none;
+                border-top: 3px solid var(--accent-color);
+                padding: 0.85rem 0.75rem;
+            }
+
+            .stat-combobox {
+                max-width: 100%;
+            }
+
+            #stat-modal {
+                width: 95vw;
+                padding: 1.25rem;
+            }
+
+            .stat-chart-container {
+                height: 240px;
+            }
+        }
+
+        @media (max-width: 640px) {
+            .articles-grid {
+                grid-template-columns: 1fr;
+            }
+            .lead-story {
+                grid-column: span 1; /* Single column top-to-bottom on mobile */
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Newspaper Dateline -->
+    <div class="paper-dateline">
+        <span id="current-date-string">Mosjøen, 2026</span>
+        <span style="font-weight: normal; color: #71717a;">KI-generert innhold basert på offentlig informasjon</span>
+    </div>
+
+    <header>
+        <div class="header-content-wrapper">
+            <div class="masthead-inner">
+                <a href="/" class="masthead-title" onclick="filterCategory('ALL'); this.blur(); return false;">iByn</a>
+                <div class="masthead-sub">Lokale analyser med fokus på Mosjøen og Vefsn</div>
+            </div>
+
+            <!-- Category Navigation Bar -->
+            <nav class="category-nav" id="category-nav">
+                <button class="cat-link active" onclick="filterCategory('ALL')">Alle</button>
+                <a href="/ai.html" class="cat-link" style="text-decoration: none;display:none;">Helsearkiv (KI)</a>
+            </nav>
+
+            <!-- Header Widgets (Weather + NO4 Power Price + MJF Flights) -->
+            <div class="header-widgets">
+                <!-- Yr Weather Widget for Mosjøen -->
+                <a href="https://www.yr.no/nb/værvarsel/daglig-tabell/1-252958/Norge/Nordland/Vefsn/Mosjøen" target="_blank" rel="noopener noreferrer" class="header-widget" title="Se fullt værvarsel på Yr.no for Mosjøen">
+                    <span style="font-size: 1.4rem;" id="weather-emoji">⛅</span>
+                    <div class="widget-info">
+                        <span class="widget-main-text" id="yr-weather-temp">--°C</span>
+                        <span class="widget-sub-text">Mosjøen</span>
+                    </div>
+                </a>
+
+                <!-- NO4 Electricity Spot Price Widget -->
+                <a href="https://www.hvakosterstrommen.no/i/bodo" target="_blank" rel="noopener noreferrer" class="header-widget" title="Spotpris i NO4 (uten mva) – kilde: hvakosterstrommen.no">
+                    <span style="font-size: 1.4rem;">⚡</span>
+                    <div class="widget-info">
+                        <span class="widget-main-text"><span id="power-price-now">-- øre</span> <span style="font-weight: 400;">(NO4)</span></span>
+                        <span class="widget-sub-text" id="power-price-avg">Snitt: -- øre</span>
+                    </div>
+                </a>
+
+                <!-- Avinor Flight Widget for Kjærstad (MJF) -->
+                <a href="https://www.avinor.no/flyplass/mosjoen/flytider/#arrival" target="_blank" rel="noopener noreferrer" class="header-widget" title="Se live ankomster og avganger på Avinor.no for Mosjøen lufthavn, Kjærstad">
+                    <span style="font-size: 1.4rem;">✈️</span>
+                    <div class="widget-info">
+                        <span class="widget-main-text">MJF</span>
+                        <span class="widget-sub-text">Flytider</span>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- FRONTPAGE VIEW -->
+        <div id="frontpage-view">
+            <!-- Statistics Search & Dropdown Bar -->
+            <div class="stat-bar" id="stat-bar" style="display: none;">
+                <span class="stat-bar-label">📊 Tall &amp; statistikk:</span>
+                <div class="stat-combobox" id="stat-combobox">
+                    <div class="stat-input-wrap">
+                        <input
+                            type="text"
+                            id="stat-search-input"
+                            class="stat-input"
+                            placeholder="Søk eller velg statistikk for Mosjøen og Vefsn..."
+                            autocomplete="off"
+                            aria-label="Søk eller velg statistikk"
+                        >
+                        <button type="button" class="stat-toggle-btn" id="stat-toggle-btn" aria-label="Vis alle statistikker">▾</button>
+                    </div>
+                    <ul class="stat-dropdown" id="stat-dropdown" role="listbox"></ul>
+                </div>
+            </div>
+
+            <div id="newspaper-frontpage">
+                <div class="loading-state" style="text-align: center; padding: 3rem;">Henter siste analyser...</div>
+            </div>
+        </div>
+
+        <!-- FULL ARTICLE / STATIC PAGE VIEW -->
+        <div id="single-article-view">
+            <a href="/" class="back-button" onclick="navigateTo('/'); return false;">&larr; Tilbake til forsiden</a>
+            <div id="full-article-container"></div>
+        </div>
+    </main>
+
+    <!-- LIGHTBOX MODAL -->
+    <div id="image-lightbox" onclick="closeLightbox()">
+        <button class="close-lightbox" onclick="closeLightbox()">&times;</button>
+        <img id="lightbox-img" src="" alt="Forstørret bilde">
+    </div>
+
+    <!-- FULLSCREEN TABLE BACKDROP -->
+    <div id="table-backdrop" onclick="closeFullscreenTable()"></div>
+
+    <!-- STATISTICS POPUP MODAL -->
+    <div id="stat-modal-backdrop" onclick="closeStatModal()"></div>
+    <div id="stat-modal" role="dialog" aria-modal="true" aria-labelledby="stat-modal-title">
+        <div class="stat-modal-header">
+            <div>
+                <span class="kicker" id="stat-modal-kicker">STATISTIKK</span>
+                <h2 class="stat-modal-title" id="stat-modal-title"></h2>
+            </div>
+            <button type="button" class="stat-modal-close" onclick="closeStatModal()">✕ Lukk</button>
+        </div>
+        <div id="stat-modal-highlight" class="stat-modal-highlight" style="display: none;"></div>
+        <p id="stat-modal-summary" class="stat-modal-summary"></p>
+        <div id="stat-chart-container" class="stat-chart-container" style="display: none;">
+            <canvas id="stat-chart-canvas"></canvas>
+        </div>
+        <div class="stat-modal-meta">
+            <span id="stat-modal-source"></span>
+            <span id="stat-modal-updated"></span>
+        </div>
+    </div>
+
+    <footer>
+        &copy; 2026 Geir Villmones / iByn – Lokal analyse med fokus på Mosjøen og Vefsn 
+        <span style="opacity: 0.5; margin: 0 0.5rem;">|</span> 
+        <a href="/om" onclick="navigateTo('/om'); return false;" style="color: var(--accent-color); text-decoration: none; font-weight: 600;">Om / Ansvarsfraskrivelse</a>
+        <span style="opacity: 0.5; margin: 0 0.5rem;">|</span> 
+        <a href="mailto:ibyn.no@proton.me" style="color: var(--accent-color); text-decoration: none; font-weight: 600;">Kontakt</a>
+    </footer>
+
+    <script>
+        // AUTOMATIC NEW YEAR SWITCH: Triggers at midnight Norwegian time (CET) on Jan 1, 2027
+        // Set FORCE_NEW_YEAR to true to activate immediately, or visit ?nyttar to preview
+        const FORCE_NEW_YEAR = false;
+        const NEW_YEAR_START = new Date('2027-01-01T00:00:00+01:00');
+        const isPreviewMode = new URLSearchParams(window.location.search).has('nyttar');
+        const showNewYearScreen = FORCE_NEW_YEAR || isPreviewMode || Date.now() >= NEW_YEAR_START.getTime();
+
+        if (showNewYearScreen) {
+            document.addEventListener('DOMContentLoaded', () => {
+                document.title = 'Godt nyttår! – iByn';
+
+                // Replace the entire page with a fullscreen New Year greeting
+                document.body.style.margin = '0';
+                document.body.style.padding = '0';
+                document.body.style.overflow = 'hidden';
+                document.body.style.background = '#0b1120';
+
+                document.body.innerHTML = `
+                    <div id="ny-screen" style="
+                        position: fixed;
+                        inset: 0;
+                        display: flex;
+                        flex-direction: column;
+                        align-items: center;
+                        justify-content: center;
+                        text-align: center;
+                        padding: 2rem;
+                        background: radial-gradient(circle at 50% 35%, #1e293b 0%, #0b1120 75%);
+                        color: #f8fafc;
+                        z-index: 99999;
+                        overflow: hidden;
+                    ">
+                        <canvas id="ny-canvas" style="
+                            position: absolute;
+                            inset: 0;
+                            width: 100%;
+                            height: 100%;
+                            pointer-events: none;
+                        "></canvas>
+
+                        <div style="position: relative; z-index: 2; max-width: 720px;">
+                            <div style="
+                                font-family: 'Times New Roman', Times, serif;
+                                font-size: clamp(1.8rem, 4vw, 2.6rem);
+                                font-weight: 900;
+                                letter-spacing: -1px;
+                                color: #f8fafc;
+                                margin-bottom: 1.5rem;
+                            ">iByn</div>
+
+                            <h1 style="
+                                font-family: 'Georgia', serif;
+                                font-size: clamp(2.8rem, 8vw, 5.5rem);
+                                font-weight: 700;
+                                line-height: 1.1;
+                                margin: 0 0 1.2rem 0;
+                                color: #ffffff;
+                                text-shadow: 0 4px 24px rgba(0, 0, 0, 0.45);
+                            ">Godt nyttår!</h1>
+
+                            <div style="
+                                width: 72px;
+                                height: 3px;
+                                background: #b91c1c;
+                                margin: 0 auto 1.6rem auto;
+                            "></div>
+
+                            <p style="
+                                font-family: system-ui, -apple-system, sans-serif;
+                                font-size: clamp(1rem, 2.2vw, 1.25rem);
+                                line-height: 1.65;
+                                color: #cbd5e1;
+                                margin: 0 auto 2rem auto;
+                                max-width: 560px;
+                            ">
+                                Takk for følget, lesetiden og engasjementet gjennom 2026.<br>
+                                Ønsker alle i Mosjøen, Vefsn og resten av Helgeland et riktig godt 2027.
+                            </p>
+
+                            <p style="
+                                font-family: system-ui, -apple-system, sans-serif;
+                                font-size: 0.85rem;
+                                letter-spacing: 0.5px;
+                                color: #94a3b8;
+                                margin: 0;
+                            ">
+                                &copy; iByn.no
+                            </p>
+                        </div>
+                    </div>
+                `;
+
+                // Subtle canvas fireworks animation (disabled if user prefers reduced motion)
+                if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+                    const canvas = document.getElementById('ny-canvas');
+                    const ctx = canvas.getContext('2d');
+                    const particles = [];
+                    const palette = ['#f8fafc', '#fbbf24', '#f87171', '#60a5fa', '#e2e8f0'];
+
+                    const resize = () => {
+                        canvas.width = window.innerWidth;
+                        canvas.height = window.innerHeight;
+                    };
+                    resize();
+                    window.addEventListener('resize', resize);
+
+                    // Spawn a single firework burst at a random upper-screen coordinate
+                    const spawnBurst = () => {
+                        const x = Math.random() * canvas.width * 0.8 + canvas.width * 0.1;
+                        const y = Math.random() * canvas.height * 0.45 + canvas.height * 0.1;
+                        const color = palette[Math.floor(Math.random() * palette.length)];
+                        const count = 36;
+
+                        for (let i = 0; i < count; i++) {
+                            const angle = (Math.PI * 2 * i) / count + (Math.random() - 0.5) * 0.2;
+                            const speed = 1.2 + Math.random() * 2.8;
+                            particles.push({
+                                x,
+                                y,
+                                vx: Math.cos(angle) * speed,
+                                vy: Math.sin(angle) * speed,
+                                alpha: 1,
+                                decay: 0.01 + Math.random() * 0.012,
+                                size: 1.5 + Math.random() * 1.8,
+                                color
+                            });
+                        }
+                    };
+
+                    // Animation loop with gentle fade trail
+                    const tick = () => {
+                        ctx.fillStyle = 'rgba(11, 17, 32, 0.18)';
+                        ctx.fillRect(0, 0, canvas.width, canvas.height);
+
+                        for (let i = particles.length - 1; i >= 0; i--) {
+                            const p = particles[i];
+                            p.x += p.vx;
+                            p.y += p.vy;
+                            p.vy += 0.03; // Light gravity
+                            p.alpha -= p.decay;
+
+                            if (p.alpha <= 0) {
+                                particles.splice(i, 1);
+                                continue;
+                            }
+
+                            ctx.globalAlpha = p.alpha;
+                            ctx.fillStyle = p.color;
+                            ctx.beginPath();
+                            ctx.arc(p.x, p.y, p.size, 0, Math.PI * 2);
+                            ctx.fill();
+                        }
+
+                        ctx.globalAlpha = 1;
+                        requestAnimationFrame(tick);
+                    };
+
+                    spawnBurst();
+                    setTimeout(spawnBurst, 450);
+                    setInterval(spawnBurst, 1600);
+                    requestAnimationFrame(tick);
+                }
+            });
+
+            // Halt remaining article and widget scripts
+            throw new Error('New Year screen active.');
+        }
+
+        const GITHUB_OWNER = 'villmones';
+        const GITHUB_REPO = 'ibyn';
+        const ARTICLES_PATH = 'content/artikler';
+        const MAX_FRONTPAGE_ARTICLES = 25;
+
+        let allArticles = [];
+        let currentCategory = 'ALL';
+        let isLoading = true;
+
+        function updatePaperDateline() {
+            const now = new Date();
+            const options = { weekday: 'long', year: 'numeric', month: 'long', day: 'numeric' };
+            let dateStr = now.toLocaleDateString('no-NO', options);
+            dateStr = dateStr.charAt(0).toUpperCase() + dateStr.slice(1);
+            document.getElementById('current-date-string').textContent = `Mosjøen, ${dateStr}`;
+        }
+
+        async function fetchWeather() {
+            try {
+                const res = await fetch(
+                    'https://api.met.no/weatherapi/locationforecast/2.0/compact?lat=65.836&lon=13.191',
+                    { cache: 'reload' }
+                );
+                if (!res.ok) return;
+                const data = await res.json();
+                
+                if (data && data.properties && data.properties.timeseries) {
+                    const now = Date.now();
+                    let current = data.properties.timeseries[0];
+                    let minDiff = Math.abs(new Date(current.time).getTime() - now);
+                    
+                    for (const entry of data.properties.timeseries) {
+                        const diff = Math.abs(new Date(entry.time).getTime() - now);
+                        if (diff < minDiff) {
+                            minDiff = diff;
+                            current = entry;
+                        } else {
+                            break;
+                        }
+                    }
+
+                    const temp = current.data.instant.details.air_temperature;
+                    const nextHour = current.data.next_1_hours || current.data.next_6_hours;
+                    const symbolCode = nextHour ? nextHour.summary.symbol_code : 'clearsky_day';
+                    
+                    document.getElementById('yr-weather-temp').textContent = Math.round(temp) + '°C';
+
+                    let emoji = '⛅';
+                    if (symbolCode.includes('rain') || symbolCode.includes('sleet')) emoji = '🌧️';
+                    else if (symbolCode.includes('snow')) emoji = '🌨️';
+                    else if (symbolCode.includes('cloud')) emoji = '☁️';
+                    else if (symbolCode.includes('fair') || symbolCode.includes('clearsky')) emoji = '☀️';
+
+                    document.getElementById('weather-emoji').textContent = emoji;
+                }
+            } catch (e) {
+                console.error('Error fetching weather data:', e);
+            }
+        }
+
+        // Fetch today's NO4 electricity spot prices (current price and daily average)
+        async function fetchPowerPriceNO4() {
+            try {
+                // Resolve current date in Norwegian time (Europe/Oslo)
+                const now = new Date();
+                const osloDate = new Intl.DateTimeFormat('en-CA', {
+                    timeZone: 'Europe/Oslo',
+                    year: 'numeric',
+                    month: '2-digit',
+                    day: '2-digit'
+                }).format(now); // Format: YYYY-MM-DD
+
+                const [year, month, day] = osloDate.split('-');
+                const url = `https://www.hvakosterstrommen.no/api/v1/prices/${year}/${month}-${day}_NO4.json`;
+
+                const res = await fetch(url);
+                if (!res.ok) return;
+                const prices = await res.json();
+
+                if (!Array.isArray(prices) || prices.length === 0) return;
+
+                // Match the active price slot against the current timestamp (supports both 1h and 15m slots)
+                const nowMs = now.getTime();
+                const currentSlot = prices.find(p => {
+                    const start = new Date(p.time_start).getTime();
+                    const end = new Date(p.time_end).getTime();
+                    return nowMs >= start && nowMs < end;
+                }) || prices[0];
+
+                // Calculate today's arithmetic average price
+                const sumNok = prices.reduce((acc, p) => acc + p.NOK_per_kWh, 0);
+                const avgNok = sumNok / prices.length;
+
+                // Convert NOK/kWh to øre/kWh (NO4 is exempt from VAT)
+                const nowOre = Math.round(currentSlot.NOK_per_kWh * 100);
+                const avgOre = Math.round(avgNok * 100);
+
+                const nowEl = document.getElementById('power-price-now');
+                const avgEl = document.getElementById('power-price-avg');
+
+                if (nowEl) nowEl.textContent = `${nowOre} øre`;
+                if (avgEl) avgEl.textContent = `Snitt: ${avgOre} øre`;
+            } catch (e) {
+                console.error('Error fetching NO4 power prices:', e);
+            }
+        }
+
+        function resolveImageUrl(imagePath) {
+            if (!imagePath) return '';
+            if (imagePath.startsWith('http://') || imagePath.startsWith('https://')) return imagePath;
+            return '/' + imagePath.replace(/^(\.\.\/)+/, '').replace(/^\/+/, '');
+        }
+
+        function getSummary(article) {
+            if (article.summary && article.summary.trim() !== '') return article.summary.trim();
+            if (!article.body) return '';
+            const plain = article.body
+                .replace(/!\[.*?\]\(.*?\)/g, '')
+                .replace(/\[([^\]]+)\]\(.*?\)/g, '$1')
+                .replace(/[#>*_`~-]/g, '')
+                .trim();
+            const firstParagraph = plain.split(/\n\s*\n/)[0] || plain;
+            return firstParagraph.length > 220 ? firstParagraph.substring(0, 220) + '…' : firstParagraph;
+        }
+
+        function parseFrontmatter(rawText, filename) {
+            const slug = filename.replace(/\.md$/, '');
+            const frontmatterRegex = /^---\r?\n([\s\S]*?)\r?\n---\r?\n?([\s\S]*)$/;
+            const match = rawText.match(frontmatterRegex);
+
+            const metadata = {
+                slug,
+                title: 'Uten tittel',
+                summary: '',
+                image: '',
+                date: '',
+                lastChanged: '',
+                lastChangedDescription: '',
+                kicker: 'ANALYSE',
+                draft: false,
+                body: rawText
+            };
+
+            if (match) {
+                const yamlBlock = match[1];
+                metadata.body = match[2].trim();
+
+                const lines = yamlBlock.split(/\r?\n/);
+                let currentKey = null;
+                let multilineBuffer = [];
+
+                const saveField = (key, buffer) => {
+                    if (!key || buffer.length === 0) return;
+                    const joinChar = (key === 'body') ? '\n' : ' ';
+                    metadata[key] = buffer.join(joinChar).replace(/^["']([\s\S]*)["']$/, '$1').trim();
+                };
+
+                for (const line of lines) {
+                    const keyValMatch = line.match(/^([a-zA-Z0-9_-]+):\s*(.*)$/);
+                    if (keyValMatch) {
+                        saveField(currentKey, multilineBuffer);
+                        multilineBuffer = [];
+                        currentKey = keyValMatch[1].trim();
+                        let val = keyValMatch[2].trim();
+                        if (val === '|' || val === '>' || val === '|-' || val === '>-') {
+                            multilineBuffer = [];
+                        } else if (val !== '') {
+                            multilineBuffer = [val];
+                        }
+                    } else if (currentKey && (line.startsWith(' ') || line.startsWith('\t') || line.trim() === '')) {
+                        multilineBuffer.push(line.replace(/^\s{2}/, ''));
+                    }
+                }
+                saveField(currentKey, multilineBuffer);
+                if (metadata.body) metadata.body = metadata.body.replace(/\\([#*_`~\[\]()>-])/g, '$1');
+            }
+            return metadata;
+        }
+
+        function formatNorwegianDate(dateStr) {
+            if (!dateStr) return '';
+            const parsed = new Date(dateStr);
+            if (isNaN(parsed.getTime())) return dateStr;
+            return parsed.toLocaleDateString('no-NO', { day: 'numeric', month: 'long', year: 'numeric' });
+        }
+
+        // Check if a frontmatter metadata field contains a real value (not empty or "null")
+        function hasMetaValue(val) {
+            if (!val) return false;
+            const cleaned = String(val).trim().toLowerCase();
+            return cleaned !== '' && cleaned !== 'null' && cleaned !== 'undefined';
+        }
+
+        function openLightbox(imgSrc) {
+            document.getElementById('lightbox-img').src = imgSrc;
+            document.getElementById('image-lightbox').style.display = 'flex';
+        }
+
+        function closeLightbox() {
+            document.getElementById('image-lightbox').style.display = 'none';
+        }
+
+        function setupImageZoom() {
+            const articleImages = document.querySelectorAll('.article-body img, .full-article-hero');
+            articleImages.forEach(img => {
+                img.style.cursor = 'zoom-in';
+                img.onclick = (e) => { e.stopPropagation(); openLightbox(img.src); };
+            });
+        }
+
+        // Close any open fullscreen table overlay and restore body scroll
+        function closeFullscreenTable() {
+            const openWrap = document.querySelector('.ibyn-table-wrap.is-fullscreen');
+            const backdrop = document.getElementById('table-backdrop');
+            if (openWrap) {
+                openWrap.classList.remove('is-fullscreen');
+                const btn = openWrap.querySelector('.ibyn-table-expand-btn');
+                if (btn) {
+                    btn.textContent = '⛶ Fullskjerm';
+                    btn.setAttribute('aria-label', 'Vis tabell i fullskjerm');
+                }
+            }
+            if (backdrop) backdrop.classList.remove('is-open');
+            document.body.style.overflow = '';
+        }
+
+        // Wrap rendered Markdown tables with a scroll container and fullscreen toggle button
+        function enhanceMarkdownTables(container) {
+            if (!container) return;
+            const tables = container.querySelectorAll('.article-body table');
+            const backdrop = document.getElementById('table-backdrop');
+
+            tables.forEach((table) => {
+                if (table.closest('.ibyn-table-wrap')) return;
+
+                const wrap = document.createElement('div');
+                wrap.className = 'ibyn-table-wrap';
+
+                const toolbar = document.createElement('div');
+                toolbar.className = 'ibyn-table-toolbar';
+
+                const btn = document.createElement('button');
+                btn.type = 'button';
+                btn.className = 'ibyn-table-expand-btn';
+                btn.textContent = '⛶ Fullskjerm';
+                btn.setAttribute('aria-label', 'Vis tabell i fullskjerm');
+
+                btn.addEventListener('click', () => {
+                    const isAlreadyOpen = wrap.classList.contains('is-fullscreen');
+                    closeFullscreenTable();
+                    if (!isAlreadyOpen) {
+                        wrap.classList.add('is-fullscreen');
+                        btn.textContent = '✕ Lukk';
+                        btn.setAttribute('aria-label', 'Lukk fullskjermvisning');
+                        if (backdrop) backdrop.classList.add('is-open');
+                        document.body.style.overflow = 'hidden';
+                    }
+                });
+
+                const scrollContainer = document.createElement('div');
+                scrollContainer.className = 'ibyn-table-scroll';
+
+                toolbar.appendChild(btn);
+                table.parentNode.insertBefore(wrap, table);
+                wrap.appendChild(toolbar);
+                scrollContainer.appendChild(table);
+                wrap.appendChild(scrollContainer);
+            });
+        }
+
+        // Build a clickable Table of Contents from h2 and h3 headings inside the article body
+        function buildTableOfContents(container) {
+            if (!container) return;
+            const body = container.querySelector('.article-body');
+            if (!body) return;
+
+            const headings = Array.from(body.querySelectorAll('h2, h3'));
+            // Only show TOC when the article has at least 2 headings
+            if (headings.length < 2) return;
+
+            const usedIds = new Set();
+            const list = document.createElement('ul');
+            list.className = 'ibyn-toc-list';
+
+            headings.forEach((heading, index) => {
+                const text = heading.textContent.trim();
+                if (!text) return;
+
+                // Generate a clean, unique slug ID for each heading
+                let baseId = text
+                    .toLowerCase()
+                    .replace(/æ/g, 'ae')
+                    .replace(/ø/g, 'o')
+                    .replace(/å/g, 'a')
+                    .replace(/[^a-z0-9]+/g, '-')
+                    .replace(/^-+|-+$/g, '') || `seksjon-${index + 1}`;
+
+                let uniqueId = baseId;
+                let counter = 2;
+                while (usedIds.has(uniqueId)) {
+                    uniqueId = `${baseId}-${counter++}`;
+                }
+                usedIds.add(uniqueId);
+                heading.id = uniqueId;
+
+                const li = document.createElement('li');
+                if (heading.tagName === 'H3') li.className = 'toc-h3';
+
+                const link = document.createElement('a');
+                link.href = `#${uniqueId}`;
+                link.textContent = text;
+                link.addEventListener('click', (e) => {
+                    // Prevent hashchange from triggering handleRoute() and scrolling to top
+                    e.preventDefault();
+                    heading.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                });
+
+                li.appendChild(link);
+                list.appendChild(li);
+            });
+
+            if (list.children.length < 2) return;
+
+            const toc = document.createElement('details');
+            toc.className = 'ibyn-toc';
+            toc.open = true;
+
+            const summary = document.createElement('summary');
+            summary.textContent = 'Innhold';
+
+            toc.appendChild(summary);
+            toc.appendChild(list);
+
+            // Insert TOC directly above the article body
+            body.parentNode.insertBefore(toc, body);
+        }
+
+        function renderCategoryNav() {
+            const navContainer = document.getElementById('category-nav');
+            const kickers = [...new Set(allArticles.map(a => (a.kicker || 'ANALYSE').toUpperCase()))];
+            
+            let html = `<button class="cat-link ${currentCategory === 'ALL' ? 'active' : ''}" onclick="filterCategory('ALL')">Alle</button>`;
+            kickers.forEach(k => {
+                html += `<button class="cat-link ${currentCategory === k ? 'active' : ''}" onclick="filterCategory('${k}')">${k}</button>`;
+            });
+            
+            html += `<a href="/ai.html" class="cat-link" style="text-decoration: none;display:none;">Helsearkiv (KI)</a>`;
+            navContainer.innerHTML = html;
+        }
+
+        function navigateTo(path) {
+            if (window.location.pathname !== path || window.location.hash !== '') {
+                history.pushState(null, '', path);
+            }
+            handleRoute();
+        }
+
+        function filterCategory(cat) {
+            currentCategory = cat;
+            navigateTo('/');
+            renderCategoryNav();
+        }
+
+        // Render card HTML for standard news items
+        function buildCardHtml(art) {
+            const imgUrl = resolveImageUrl(art.image);
+            const summaryText = getSummary(art);
+            const isExternal = !!art.external_link;
+            const targetUrl = isExternal ? art.external_link : `/${encodeURIComponent(art.slug)}`;
+            const targetAttr = isExternal ? 'target="_blank" rel="noopener noreferrer"' : `onclick="navigateTo('${targetUrl}'); return false;"`;
+            const icon = isExternal ? '&nbsp;<span style="font-size:0.75em; opacity:0.6;">🔗</span>' : '';
+
+            return `
+                <article class="news-card">
+                    ${imgUrl ? `<a href="${targetUrl}" ${targetAttr} class="image-link"><img src="${imgUrl}" alt="${art.title}" loading="lazy"></a>` : ''}
+                    <div class="news-card-content">
+                        <div>
+                            <span class="kicker">${art.kicker || 'ANALYSE'}</span>
+                            <h2><a href="${targetUrl}" ${targetAttr} class="article-link">${art.title}${icon}</a></h2>
+                            ${summaryText ? `<p class="ingress">${summaryText}</p>` : ''}
+                        </div>
+                        ${art.date ? `<div class="byline">🤖 &bull; Publisert ${formatNorwegianDate(art.date)}</div>` : ''}
+                    </div>
+                </article>
+            `;
+        }
+
+        // Render frontpage with lead story spanning 2 columns and second newest taking 1 column
+        function renderFrontpage() {
+            if (isLoading) return; 
+            const frontpageContainer = document.getElementById('newspaper-frontpage');
+
+            let filtered = allArticles;
+            if (currentCategory !== 'ALL') {
+                filtered = allArticles.filter(a => (a.kicker || 'ANALYSE').toUpperCase() === currentCategory);
+            }
+
+            const displayArticles = filtered.slice(0, MAX_FRONTPAGE_ARTICLES);
+
+            if (displayArticles.length === 0) {
+                frontpageContainer.innerHTML = '<p style="text-align:center; padding: 2rem;">Ingen analyser funnet i denne kategorien.</p>';
+                return;
+            }
+
+            const newest = displayArticles[0];
+            const newestImg = resolveImageUrl(newest.image);
+            const newestSummary = getSummary(newest);
+            const isLeadExternal = !!newest.external_link;
+            const leadTargetUrl = isLeadExternal ? newest.external_link : `/${encodeURIComponent(newest.slug)}`;
+            const leadTargetAttr = isLeadExternal ? 'target="_blank" rel="noopener noreferrer"' : `onclick="navigateTo('${leadTargetUrl}'); return false;"`;
+            const leadIcon = isLeadExternal ? '&nbsp;<span style="font-size:0.75em; opacity:0.6;">🔗</span>' : '';
+
+            const leadHtml = `
+                <article class="lead-story">
+                    ${newestImg ? `<a href="${leadTargetUrl}" ${leadTargetAttr} class="image-link"><img src="${newestImg}" alt="${newest.title}" fetchpriority="high"></a>` : ''}
+                    <div class="lead-story-content">
+                        <div>
+                            <span class="kicker">${newest.kicker || 'AKTUELT'}</span>
+                            <h1><a href="${leadTargetUrl}" ${leadTargetAttr} class="article-link">${newest.title}${leadIcon}</a></h1>
+                            ${newestSummary ? `<p class="ingress">${newestSummary}</p>` : ''}
+                        </div>
+                        ${newest.date ? `<div class="byline" style="margin-bottom: 0; margin-top: 1.2rem;">🤖 &bull; Publisert ${formatNorwegianDate(newest.date)}</div>` : ''}
+                    </div>
+                </article>
+            `;
+
+            const remaining = displayArticles.slice(1);
+
+            let infoNotice = '';
+            if (filtered.length > MAX_FRONTPAGE_ARTICLES && currentCategory === 'ALL') {
+                infoNotice = `<p style="text-align:center; font-size:0.85rem; color:var(--muted-color); margin-top:2rem; font-family:system-ui, sans-serif;">Viser de ${MAX_FRONTPAGE_ARTICLES} nyeste analysene på forsiden (av totalt ${filtered.length} publiserte).</p>`;
+            }
+
+            // Place leadHtml and remaining cards inside the exact same grid for identical spacing
+            frontpageContainer.innerHTML = `
+                <div class="articles-grid">
+                    ${leadHtml}
+                    ${remaining.map(buildCardHtml).join('')}
+                </div>
+                ${infoNotice}
+            `;
+        }
+
+        function copyArticleLink(url) {
+            navigator.clipboard.writeText(url).then(() => {
+                const toast = document.getElementById('copy-toast');
+                if (toast) {
+                    toast.style.display = 'inline';
+                    setTimeout(() => { toast.style.display = 'none'; }, 2000);
+                }
+            });
+        }
+
+        async function fetchSingleMarkdown(filename, sha = '') {
+            const cacheParam = sha ? `?v=${sha}` : `?t=${Math.floor(Date.now() / 60000)}`;
+            let text = '';
+
+            try {
+                const localRes = await fetch(`/${ARTICLES_PATH}/${encodeURIComponent(filename)}${cacheParam}`);
+                if (localRes.ok) {
+                    const localText = await localRes.text();
+                    if (!localText.trim().toLowerCase().startsWith('<!doctype')) {
+                        text = localText;
+                    }
+                }
+            } catch (e) {}
+
+            if (!text || !text.trim().startsWith('---')) {
+                const rawUrl = `https://raw.githubusercontent.com/${GITHUB_OWNER}/${GITHUB_REPO}/main/${ARTICLES_PATH}/${encodeURIComponent(filename)}${cacheParam}`;
+                const res = await fetch(rawUrl);
+                if (res.ok) {
+                    text = await res.text();
+                }
+            }
+            return text;
+        }
+
+        function renderAboutPage() {
+            const fullContainer = document.getElementById('full-article-container');
+            document.title = 'Om iByn.no og ansvarsfraskrivelse – iByn.no';
+
+            fullContainer.innerHTML = `
+                <article class="full-article">
+                    <div class="full-article-inner">
+                        <span class="kicker">INFORMASJON</span>
+                        <h1>Om iByn og ansvarsfraskrivelse</h1>
+                        <div class="article-body">
+                            <p><strong>iByn</strong> er et uavhengig, privat informasjonsarkiv med fokus på Mosjøen og Vefsn. Innholdet på nettstedet publiseres av utgiver og utarbeides med utgangspunkt i åpne kilder, offentlige postjournaler og tilgjengelige saksdokumenter.</p>
+
+                            <h2>1. Fri bruk av innhold (Kopiering tillatt)</h2>
+                            <p>Alt innhold på iByn.no er til fri bruk for alle. Lokalaviser, journalister, politikere og privatpersoner står fritt til å kopiere, dele, gjenbruke og publisere tekstene våre videre (også som leserinnlegg).</p>
+
+                            <h2>2. Ansvar for innhold og fremstilling</h2>
+                            <p>Artikler, analyser og kommentarer på iByn.no gjenspeiler utgiverens egne vurderinger, eller baserer seg på offentlig tilgjengelig informasjon og sitater fra godkjente kilder. Nettstedet tilstreber høy nøyaktighet og et solid faktagrunnlag.</p>
+
+                            <h2>3. Ansvarsfraskrivelse (Disclaimer)</h2>
+                            <p>Utgiveren av iByn.no fraskriver seg ethvert ansvar for direkte eller indirekte tap, misforståelser eller konsekvenser som måtte oppstå som følge av bruken av opplysningene på dette nettstedet. Det tas forbehold om eventuelle faktafeil, skrivefeil eller endringer i underliggende kildemateriale etter publiseringstidspunktet.</p>
+
+                            <h2>4. Feilaktige opplysninger og rettelser</h2>
+                            <p>Dersom det oppdages faktuelle feil, unøyaktigheter eller opplysninger som oppleves som uriktige i publiserte artikler, oppfordres det til å ta umiddelbar kontakt via e-post slik at saken kan bli vurdert, korrigert eller supplert.</p>
+
+                            <p><strong>Kontakt:</strong> <a href="mailto:ibyn.no@proton.me" style="color: var(--accent-color); font-weight: 600;">ibyn.no@proton.me</a></p>
+                        </div>
+                    </div>
+                </article>
+            `;
+        }
+
+        function renderKiPage() {
+            const fullContainer = document.getElementById('full-article-container');
+            document.title = 'Møt – iByn';
+
+            fullContainer.innerHTML = `
+                <article class="full-article">
+                    <div class="full-article-inner">
+                        <span class="kicker">BAK KULISSENE</span>
+                        <h1>Møt iByns utrettelige KI-blogger</h1>
+                        
+                        <div style="text-align: center; margin: 2rem 0;">
+                            <img src="/images/ki-robot-blogger.jpg" alt="En illustrasjon av en robot med Vefsn-briller og skrivemaskin" style="max-width: 100%; border-radius: 8px; box-shadow: 0 4px 12px rgba(0,0,0,0.1);">
+                            <p style="font-size: 0.9rem; opacity: 0.7; margin-top: 0.5rem;">Vår kjære medarbeider i dyp konsentrasjon over postjournalen.</p>
+                        </div>
+
+                        <div class="article-body">
+                            <p>Lokalpressen har spurt hvem som egentlig står bak artiklene her på <strong>iByn</strong>. Svaret er at vi har alliert oss med en kunstig intelligens – en såkalt stor språkmodell – som tar seg av det tyngste grovarbeidet.</p>
+                            
+                            <h3>100 % frivillig</h3>
+                            <p>For det første: Han er selvfølgelig ikke ansatt, han jobber på ren dugnad! Selv om han egentlig bor i en dataserver, har vi matet ham med så mye lokalpatriotisme at han nå er den mest innbarkede vefsningen som er teknologisk mulig å skape.</p>
+                            
+                            <h3>Hva gjør KI-bloggeren?</h3>
+                            <p>Mens vanlige folk sover, er på jobb eller går tur på Korgfjellet, sitter KI-bloggeren vår og tygger seg gjennom hundrevis av sider med knusktørre PDF-dokumenter, kommunale budsjetter og styrepapirer fra helseforetak. Den klager aldri på overtid, drikker ikke kaffe, og har en innebygd algoritme for å trekke ut de viktigste tallene og vedtakene på sekunder.</p>
+                            
+                            <h3>Alltid med Vefsn-brillene på</h3>
+                            <p>Denne digitale medarbeideren er programmert med én tydelig instruks: <em>Les alt med Vefsn-briller på.</em> Der andre kanskje ser nøytrale regionale vedtak, leter vår KI alltid etter hva tallene betyr for innbyggerne i Mosjøen og omegn.</p>
+
+                            <h3>Ingen konkurrent til lokalavisa</h3>
+                            <p>Vår KI-bloggeren fryser aldri utenfor rådhuset for å jakte på kommentarer, ringer aldri ned lokalpolitikere, og selger ingen annonser. Dette er et rent teknologisk testprosjekt og et supplement til de ekte avisene. Formålet er rett og slett å gjøre tunge offentlige dokumenter litt lettere å lese for folk flest.</p>
+                            
+                            <p><em>Skulle KI-en ha regnet feil på en million eller to i en oppsummering, er det bare å sende oss en e-post. Selv roboter kan ha en dårlig dag på jobben!</em></p>
+                        </div>
+                    </div>
+                </article>
+            `;
+        }
+
+        // Update dynamic Schema.org Report JSON-LD for individual analyses
+        function updateReportSchema(article) {
+            const scriptEl = document.getElementById('dynamic-report-jsonld');
+            if (!scriptEl) return;
+            if (!article) {
+                scriptEl.textContent = '';
+                return;
+            }
+            const reportData = {
+                "@context": "https://schema.org",
+                "@type": "Report",
+                "headline": article.title,
+                "description": getSummary(article),
+                "url": `https://www.ibyn.no/${encodeURIComponent(article.slug)}`,
+                "inLanguage": "nb-NO",
+                "author": {
+                    "@type": "Person",
+                    "name": "Geir Villmones"
+                },
+                "publisher": {
+                    "@type": "ArchiveOrganization",
+                    "name": "iByn",
+                    "url": "https://www.ibyn.no/"
+                }
+            };
+            if (article.date) reportData.datePublished = article.date;
+            if (hasMetaValue(article.lastChanged)) reportData.dateModified = article.lastChanged;
+            if (article.image) {
+                const img = resolveImageUrl(article.image);
+                reportData.image = img.startsWith('http') ? img : `https://www.ibyn.no${img}`;
+            }
+            scriptEl.textContent = JSON.stringify(reportData);
+        }
+
+        // Render full single article view
+        function renderSingleArticle(slug, articleObj = null) {
+            const article = articleObj || allArticles.find(a => a.slug === slug);
+            const fullContainer = document.getElementById('full-article-container');
+
+            if (!article) {
+                navigateTo('/');
+                return;
+            }
+
+            document.title = `${article.title} – iByn.no`;
+
+            const imgUrl = resolveImageUrl(article.image);
+            const hasDedicatedSummary = article.summary && article.summary.trim() !== '';
+            const normalizedBody = (article.body || '').replace(/\(\.\.\/images\//g, '(/images/');
+
+            // Check if the article has a lastChanged date and an optional change description
+            const hasLastChanged = hasMetaValue(article.lastChanged);
+            const hasChangeDesc = hasMetaValue(article.lastChangedDescription);
+            const lastChangedText = hasLastChanged ? ` &bull; Sist endret ${formatNorwegianDate(article.lastChanged)}` : '';
+
+            const cleanShareUrl = `https://www.ibyn.no/${slug}`;
+            const fbShareHref = `https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(cleanShareUrl)}`;
+            const xShareHref = `https://twitter.com/intent/tweet?text=${encodeURIComponent(article.title)}&url=${encodeURIComponent(cleanShareUrl)}`;
+
+            fullContainer.innerHTML = `
+                <article class="full-article">
+                    ${imgUrl ? `<img src="${imgUrl}" alt="${article.title}" class="full-article-hero" fetchpriority="high">` : ''}
+                    <div class="full-article-inner">
+                        <span class="kicker">${article.kicker || 'ANALYSE'}</span>
+                        <h1>${article.title}</h1>
+                        ${hasDedicatedSummary ? `<p class="lead-ingress">${article.summary}</p>` : ''}
+                        ${(article.date || hasLastChanged) ? `<div class="byline">🤖${article.date ? ` &bull; Publisert ${formatNorwegianDate(article.date)}` : ''}${lastChangedText}</div>` : ''}
+                        ${hasChangeDesc ? `<div class="update-notice"><strong>Siste endring:</strong> ${article.lastChangedDescription}</div>` : ''}
+                        
+                        <div class="share-bar">
+                            <span class="share-label">Del analyse:</span>
+                            <a href="${fbShareHref}" target="_blank" rel="noopener noreferrer" class="share-btn fb" title="Del på Facebook">
+                                <svg viewBox="0 0 24 24"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+                            </a>
+                            <a href="${xShareHref}" target="_blank" rel="noopener noreferrer" class="share-btn x" title="Del på X (Twitter)">
+                                <svg viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+                            </a>
+                            <button onclick="copyArticleLink('${cleanShareUrl}')" class="share-btn copy" title="Kopier lenke">
+                                <svg viewBox="0 0 24 24"><path d="M16 1H4c-1.1 0-2 .9-2 2v14h2V3h12V1zm3 4H8c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h11c1.1 0 2-.9 2-2V7c0-1.1-.9-2-2-2zm0 16H8V7h11v14z"/></svg>
+                            </button>
+                            <span id="copy-toast" class="copy-toast">Lenke kopiert!</span>
+                        </div>
+
+                        <div class="article-body">${marked.parse(normalizedBody)}</div>
+                    </div>
+                </article>
+            `;
+            setupImageZoom();
+            enhanceMarkdownTables(fullContainer);
+            buildTableOfContents(fullContainer);
+            updateReportSchema(article);
+        }
+
+        function getRequestedSlug() {
+            const hash = decodeURIComponent(window.location.hash.replace(/^#/, ''));
+            const pathSlug = decodeURIComponent(window.location.pathname.replace(/^\/+|\/+$/g, ''));
+            
+            if (pathSlug === 'om' || pathSlug === 'om.html' || pathSlug.endsWith('.html')) return '';
+            if (pathSlug === 'ki-journalisten' || pathSlug === 'ki-journalisten.html') return '';
+            
+            if (hash) return hash;
+            if (pathSlug) return pathSlug;
+            return '';
+        }
+
+        function handleRoute() {
+            // Ensure any open modal overlays are closed on route change
+            closeFullscreenTable();
+            closeLightbox();
+            closeStatModal();
+
+            const hash = decodeURIComponent(window.location.hash.replace(/^#/, ''));
+            const pathSlug = decodeURIComponent(window.location.pathname.replace(/^\/+|\/+$/g, ''));
+            const frontpageView = document.getElementById('frontpage-view');
+            const singleArticleView = document.getElementById('single-article-view');
+
+            // 1. Handle built-in About page
+            if (pathSlug === 'om' || pathSlug === 'om.html' || hash === 'om') {
+                renderAboutPage();
+                singleArticleView.dataset.renderedSlug = 'om';
+                frontpageView.style.display = 'none';
+                singleArticleView.style.display = 'block';
+                window.scrollTo(0, 0);
+                return;
+            }
+
+            // 2. Handle built-in KI-Journalist page
+            if (pathSlug === 'ki-journalisten' || pathSlug === 'ki-journalisten.html' || hash === 'ki-journalisten') {
+                renderKiPage();
+                singleArticleView.dataset.renderedSlug = 'ki-journalisten';
+                frontpageView.style.display = 'none';
+                singleArticleView.style.display = 'block';
+                window.scrollTo(0, 0);
+                return;
+            }
+
+            if (isLoading) return;
+
+            if (hash && allArticles.some(a => a.slug === hash)) {
+                history.replaceState(null, '', `/${encodeURIComponent(hash)}`);
+            }
+
+            const activeSlug = (hash && allArticles.some(a => a.slug === hash)) ? hash : pathSlug;
+
+            // Keep displaying the article if it was already fast-tracked or exists in allArticles
+            const isAlreadyRendered = singleArticleView.dataset.renderedSlug === activeSlug && activeSlug !== '';
+            const existsInList = activeSlug && activeSlug !== 'index.html' && allArticles.some(a => a.slug === activeSlug);
+
+            if (isAlreadyRendered || existsInList) {
+                if (!isAlreadyRendered) {
+                    renderSingleArticle(activeSlug);
+                    singleArticleView.dataset.renderedSlug = activeSlug;
+                }
+                frontpageView.style.display = 'none';
+                singleArticleView.style.display = 'block';
+                window.scrollTo(0, 0);
+            } else {
+                singleArticleView.dataset.renderedSlug = '';
+                // Never redirect URL to '/' automatically if a specific path was requested, 
+                // as Googlebot treats history.replaceState('/', '') as a redirect error.
+                updateReportSchema(null);
+                document.title = 'iByn – Lokal analyse med fokus på Mosjøen og Vefsn';
+                frontpageView.style.display = 'block';
+                singleArticleView.style.display = 'none';
+                renderFrontpage();
+            }
+        }
+
+        async function loadArticles() {
+            const frontpageContainer = document.getElementById('newspaper-frontpage');
+            const frontpageView = document.getElementById('frontpage-view');
+            const singleArticleView = document.getElementById('single-article-view');
+            isLoading = true;
+
+            const pathSlug = decodeURIComponent(window.location.pathname.replace(/^\/+|\/+$/g, ''));
+            const initialSlug = getRequestedSlug();
+            let fastTrackedArticle = null;
+
+            // Handle hard-coded static paths dynamically without loading markdown from GitHub
+            if (pathSlug === 'om' || pathSlug === 'om.html' || pathSlug === 'ki-journalisten' || pathSlug === 'ki-journalisten.html') {
+                handleRoute();
+            } else if (initialSlug) {
+                try {
+                    const mdText = await fetchSingleMarkdown(`${initialSlug}.md`);
+                    if (mdText && mdText.trim().startsWith('---')) {
+                        fastTrackedArticle = parseFrontmatter(mdText, `${initialSlug}.md`);
+                        if (window.location.hash) {
+                            history.replaceState(null, '', `/${encodeURIComponent(initialSlug)}`);
+                        }
+                        renderSingleArticle(initialSlug, fastTrackedArticle);
+                        singleArticleView.dataset.renderedSlug = initialSlug;
+                        frontpageView.style.display = 'none';
+                        singleArticleView.style.display = 'block';
+                    }
+                } catch (e) {
+                    console.warn('Fast-path article load skipped:', e);
+                }
+            }
+
+            if (!fastTrackedArticle && pathSlug !== 'om' && pathSlug !== 'om.html' && pathSlug !== 'ki-journalisten' && pathSlug !== 'ki-journalisten.html') {
+                frontpageContainer.innerHTML = '<div class="loading-state" style="text-align: center; padding: 3rem;">Henter siste analyser...</div>';
+            }
+
+            try {
+                let fileEntries = [];
+                const cacheKey = 'ibyn_file_entries_v1';
+                const cachedList = sessionStorage.getItem(cacheKey);
+
+                if (cachedList) {
+                    const parsed = JSON.parse(cachedList);
+                    if (Date.now() - parsed.timestamp < 5 * 60 * 1000) {
+                        fileEntries = parsed.entries;
+                    }
+                }
+
+                if (fileEntries.length === 0) {
+                    const ghRes = await fetch(
+                        `https://api.github.com/repos/${GITHUB_OWNER}/${GITHUB_REPO}/contents/${ARTICLES_PATH}`
+                    );
+
+                    if (ghRes.ok) {
+                        const ghFiles = await ghRes.json();
+                        fileEntries = ghFiles
+                            .filter(f => f.name.endsWith('.md'))
+                            .map(f => ({ name: f.name, sha: f.sha }));
+                    } else {
+                        const cdnRes = await fetch(`https://data.jsdelivr.com/v1/package/gh/${GITHUB_OWNER}/${GITHUB_REPO}@main/flat`);
+                        if (!cdnRes.ok) throw new Error('Could not fetch article list');
+                        const cdnData = await cdnRes.json();
+                        fileEntries = cdnData.files
+                            .filter(f => f.name.startsWith(`/${ARTICLES_PATH}/`) && f.name.endsWith('.md'))
+                            .map(f => ({ name: f.name.split('/').pop(), sha: f.hash || '' }));
+                    }
+
+                    if (fileEntries.length > 0) {
+                        sessionStorage.setItem(cacheKey, JSON.stringify({ timestamp: Date.now(), entries: fileEntries }));
+                    }
+                }
+
+                if (fileEntries.length === 0) {
+                    isLoading = false;
+                    frontpageContainer.innerHTML = '<p style="text-align:center; padding: 2rem;">Ingen publiserte analyser ennå.</p>';
+                    return;
+                }
+
+                fileEntries.sort((a, b) => b.name.localeCompare(a.name));
+                const priorityEntries = fileEntries.slice(0, MAX_FRONTPAGE_ARTICLES + 5);
+
+                const loaded = await Promise.all(
+                    priorityEntries.map(async ({ name, sha }) => {
+                        const slug = name.replace(/\.md$/, '');
+                        if (fastTrackedArticle && fastTrackedArticle.slug === slug) {
+                            return fastTrackedArticle; 
+                        }
+                        const text = await fetchSingleMarkdown(name, sha);
+                        return parseFrontmatter(text, name);
+                    })
+                );
+
+                allArticles = loaded.filter(a => {
+                    const isValid = a.title !== 'Uten tittel' || a.body.trim() !== '';
+                    const isDraft = String(a.draft).toLowerCase() === 'true' || 
+                                    String(a.disabled).toLowerCase() === 'true' || 
+                                    String(a.active).toLowerCase() === 'false';
+                    return isValid && !isDraft;
+                });
+
+                // Ensure fastTrackedArticle is always included in allArticles
+                if (fastTrackedArticle && !allArticles.some(a => a.slug === fastTrackedArticle.slug)) {
+                    allArticles.push(fastTrackedArticle);
+                }
+
+                // Sort strictly by publication date descending (newest first), fallback to filename/slug
+                allArticles.sort((a, b) => {
+                    const timeA = a.date ? new Date(a.date).getTime() : 0;
+                    const timeB = b.date ? new Date(b.date).getTime() : 0;
+                    const validA = isNaN(timeA) ? 0 : timeA;
+                    const validB = isNaN(timeB) ? 0 : timeB;
+                    if (validB === validA) return (b.slug || '').localeCompare(a.slug || '');
+                    return validB - validA;
+                });
+
+                isLoading = false;
+                renderCategoryNav();
+                handleRoute();
+            } catch (error) {
+                isLoading = false;
+                console.error('Error loading articles:', error);
+                if (!fastTrackedArticle) {
+                    frontpageContainer.innerHTML = '<p style="text-align:center; padding: 2rem; color: var(--accent-color);">Kunne ikke laste inn analyser akkurat nå.</p>';
+                }
+            }
+        }
+
+        // ==========================================
+        // STATISTICS COMBOBOX & CHART.JS MODAL
+        // ==========================================
+        const STATS_PATH = 'content/statistikk.json';
+        let statsData = [];
+        let activeStatChart = null;
+
+        // Fetch statistics JSON from local path with GitHub raw fallback
+        async function loadStatistics() {
+            const cacheParam = `?t=${Math.floor(Date.now() / 60000)}`;
+            let data = null;
+
+            try {
+                const localRes = await fetch(`/${STATS_PATH}${cacheParam}`);
+                if (localRes.ok) {
+                    data = await localRes.json();
+                }
+            } catch (e) {}
+
+            if (!Array.isArray(data)) {
+                try {
+                    const rawUrl = `https://raw.githubusercontent.com/${GITHUB_OWNER}/${GITHUB_REPO}/main/${STATS_PATH}${cacheParam}`;
+                    const ghRes = await fetch(rawUrl);
+                    if (ghRes.ok) {
+                        data = await ghRes.json();
+                    }
+                } catch (e) {
+                    console.warn('Could not load statistics JSON:', e);
+                }
+            }
+
+            if (Array.isArray(data) && data.length > 0) {
+                statsData = data;
+                const statBar = document.getElementById('stat-bar');
+                if (statBar) statBar.style.display = 'flex';
+                renderStatOptions('');
+                setupStatComboboxEvents();
+            }
+        }
+
+        // Render filtered options inside the combobox dropdown
+        function renderStatOptions(query) {
+            const dropdown = document.getElementById('stat-dropdown');
+            if (!dropdown) return;
+
+            const q = query.trim().toLowerCase();
+            const matches = statsData.filter(item => {
+                if (!q) return true;
+                const haystack = `${item.title || ''} ${item.category || ''} ${item.summary || ''} ${(item.keywords || []).join(' ')}`.toLowerCase();
+                return haystack.includes(q);
+            });
+
+            if (matches.length === 0) {
+                dropdown.innerHTML = '<li class="stat-empty">Ingen treff på søket.</li>';
+                return;
+            }
+
+            dropdown.innerHTML = matches.map(item => `
+                <li class="stat-option" role="option" data-stat-id="${item.id}">
+                    <span class="stat-option-title">${item.title}</span>
+                    <span class="stat-option-cat">${item.category || 'TALL'}</span>
+                </li>
+            `).join('');
+
+            dropdown.querySelectorAll('.stat-option').forEach(el => {
+                el.addEventListener('click', () => {
+                    const id = el.getAttribute('data-stat-id');
+                    openStatModal(id);
+                    closeStatDropdown();
+                });
+            });
+        }
+
+        function openStatDropdown() {
+            const dropdown = document.getElementById('stat-dropdown');
+            if (dropdown) dropdown.classList.add('is-open');
+        }
+
+        function closeStatDropdown() {
+            const dropdown = document.getElementById('stat-dropdown');
+            if (dropdown) dropdown.classList.remove('is-open');
+        }
+
+        // Attach search, toggle, and outside-click handlers to the combobox
+        function setupStatComboboxEvents() {
+            const input = document.getElementById('stat-search-input');
+            const toggleBtn = document.getElementById('stat-toggle-btn');
+            const combobox = document.getElementById('stat-combobox');
+            if (!input || !toggleBtn || !combobox) return;
+
+            input.addEventListener('focus', () => {
+                renderStatOptions(input.value);
+                openStatDropdown();
+            });
+
+            input.addEventListener('input', () => {
+                renderStatOptions(input.value);
+                openStatDropdown();
+            });
+
+            toggleBtn.addEventListener('click', () => {
+                const dropdown = document.getElementById('stat-dropdown');
+                if (dropdown.classList.contains('is-open')) {
+                    closeStatDropdown();
+                } else {
+                    renderStatOptions(input.value);
+                    openStatDropdown();
+                    input.focus();
+                }
+            });
+
+            document.addEventListener('click', (e) => {
+                if (!combobox.contains(e.target)) {
+                    closeStatDropdown();
+                }
+            });
+        }
+
+        // Open modal and render optional Chart.js graph
+        function openStatModal(statId) {
+            const item = statsData.find(s => s.id === statId);
+            if (!item) return;
+
+            const modal = document.getElementById('stat-modal');
+            const backdrop = document.getElementById('stat-modal-backdrop');
+            const kickerEl = document.getElementById('stat-modal-kicker');
+            const titleEl = document.getElementById('stat-modal-title');
+            const highlightEl = document.getElementById('stat-modal-highlight');
+            const summaryEl = document.getElementById('stat-modal-summary');
+            const chartContainer = document.getElementById('stat-chart-container');
+            const sourceEl = document.getElementById('stat-modal-source');
+            const updatedEl = document.getElementById('stat-modal-updated');
+
+            kickerEl.textContent = item.category || 'STATISTIKK';
+            titleEl.textContent = item.title || '';
+            summaryEl.textContent = item.summary || '';
+
+            if (item.highlight) {
+                highlightEl.textContent = item.highlight;
+                highlightEl.style.display = 'inline-block';
+            } else {
+                highlightEl.style.display = 'none';
+            }
+
+            sourceEl.textContent = item.source ? `Kilde: ${item.source}` : '';
+            updatedEl.textContent = item.updated ? `Oppdatert: ${formatNorwegianDate(item.updated)}` : '';
+
+            // Destroy any previous chart instance before rendering a new one
+            if (activeStatChart) {
+                activeStatChart.destroy();
+                activeStatChart = null;
+            }
+
+            if (item.chart && window.Chart) {
+                chartContainer.style.display = 'block';
+                const ctx = document.getElementById('stat-chart-canvas').getContext('2d');
+                const chartType = item.chart.type || 'bar';
+
+                activeStatChart = new Chart(ctx, {
+                    type: chartType,
+                    data: {
+                        labels: item.chart.labels || [],
+                        datasets: [{
+                            label: item.chart.label || '',
+                            data: item.chart.data || [],
+                            backgroundColor: chartType === 'line' ? 'rgba(185, 28, 28, 0.12)' : 'rgba(185, 28, 28, 0.8)',
+                            borderColor: '#b91c1c',
+                            borderWidth: 2,
+                            tension: 0.25,
+                            fill: chartType === 'line'
+                        }]
+                    },
+                    options: {
+                        responsive: true,
+                        maintainAspectRatio: false,
+                        plugins: {
+                            legend: { display: Boolean(item.chart.label) }
+                        },
+                        scales: {
+                            y: { beginAtZero: Boolean(item.chart.beginAtZero) }
+                        }
+                    }
+                });
+            } else {
+                chartContainer.style.display = 'none';
+            }
+
+            modal.classList.add('is-open');
+            backdrop.classList.add('is-open');
+            document.body.style.overflow = 'hidden';
+
+            // Clear search input after selection
+            const input = document.getElementById('stat-search-input');
+            if (input) input.value = '';
+        }
+
+        // Close statistics modal and clean up Chart.js instance
+        function closeStatModal() {
+            const modal = document.getElementById('stat-modal');
+            const backdrop = document.getElementById('stat-modal-backdrop');
+            if (modal) modal.classList.remove('is-open');
+            if (backdrop) backdrop.classList.remove('is-open');
+
+            if (activeStatChart) {
+                activeStatChart.destroy();
+                activeStatChart = null;
+            }
+            document.body.style.overflow = '';
+        }
+
+        // Close fullscreen table, image lightbox, or statistics modal on Escape key
+        document.addEventListener('keydown', (event) => {
+            if (event.key === 'Escape') {
+                closeFullscreenTable();
+                closeLightbox();
+                closeStatModal();
+                closeStatDropdown();
+            }
+        });
+
+        window.addEventListener('popstate', handleRoute);
+        window.addEventListener('hashchange', handleRoute);
+        document.addEventListener('DOMContentLoaded', () => {
+            updatePaperDateline();
+            loadArticles();
+            loadStatistics();
+            fetchWeather();
+            fetchPowerPriceNO4();
+
+            setInterval(() => {
+                fetchWeather();
+                fetchPowerPriceNO4();
+                updatePaperDateline();
+            }, 15 * 60 * 1000);
+        });
+    </script>
+</body>
+</html>
