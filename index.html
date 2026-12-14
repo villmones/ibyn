@@ -2353,6 +2353,10 @@
             if (!showStatsFeature) return;
 
             const cacheParam = `?t=${Math.floor(Date.now() / 60000)}`;
+            let data = null;
+
+            try {
+                const localRes = await fetch(`/${STATS_PATH}${cacheParam}`);
                 if (localRes.ok) {
                     data = await localRes.json();
                 }
