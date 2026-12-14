@@ -1,4 +1,109 @@
-[
+[{
+    "id": "helt-arbeidsledige-vefsn-alstahaug-rana-landet",
+    "title": "Arbeidsledighet i 2026: Vefsn ligger lavest av byene med 1,2 %",
+    "category": "ARBEIDSLIV",
+    "keywords": [
+      "arbeidsledighet",
+      "helt ledige",
+      "nav",
+      "vefsn",
+      "mosjøen",
+      "alstahaug",
+      "rana",
+      "norge"
+    ],
+    "highlight": "November 2026: Vefsn 1,2 % (84), Rana 1,4 % (187), Alstahaug 1,6 % (61) og Norge 2,0 %",
+    "summary": "NAVs månedsstatistikk fra januar til november 2026 viser at alle de tre største kommunene på Helgeland ligger klart under landsgjennomsnittet i arbeidsledighet:\n\n- **Vefsn:** Ledigheten falt fra 1,6 % (109 personer) i januar til 1,2 % (84 personer) i november.\n- **Rana:** Holdt seg stabilt mellom 1,3 % og 1,5 % gjennom året, og endte på 1,4 % (187 personer) i november.\n- **Alstahaug:** Lå mellom 1,2 % og 1,6 % første halvår, steg til 2,0 % (74 personer) i oktober og endte på 1,6 % (61 personer) i november.\n- **Hele landet:** Lå på 2,0 % (59 078 personer) i november 2026.",
+    "image": "",
+    "articleUrl": "",
+    "articleLabel": "",
+    "source": "NAV – Helt ledige, fylke og kommune (HL060, januar–november 2026)",
+    "updated": "2026-12-14",
+    "chart": {
+      "type": "line",
+      "beginAtZero": false,
+      "labels": [
+        "Jan",
+        "Feb",
+        "Mar",
+        "Apr",
+        "Mai",
+        "Jun",
+        "Jul",
+        "Aug",
+        "Sep",
+        "Okt",
+        "Nov"
+      ],
+      "datasets": [
+        {
+          "label": "Vefsn (%)",
+          "data": [
+            1.6,
+            1.4,
+            1.6,
+            1.4,
+            1.2,
+            1.0,
+            1.0,
+            1.1,
+            1.1,
+            1.1,
+            1.2
+          ]
+        },
+        {
+          "label": "Alstahaug (%)",
+          "data": [
+            1.5,
+            1.2,
+            1.2,
+            1.4,
+            1.2,
+            1.6,
+            1.5,
+            1.9,
+            1.7,
+            2.0,
+            1.6
+          ]
+        },
+        {
+          "label": "Rana (%)",
+          "data": [
+            1.5,
+            1.5,
+            1.4,
+            1.4,
+            1.3,
+            1.3,
+            1.4,
+            1.5,
+            1.4,
+            1.3,
+            1.4
+          ]
+        },
+        {
+          "label": "Hele landet (%)",
+          "data": [
+            2.3,
+            2.2,
+            2.2,
+            2.1,
+            1.9,
+            1.9,
+            2.1,
+            2.1,
+            2.0,
+            2.0,
+            2.0
+          ]
+        }
+      ]
+    },
+    "note": "Tallene viser registrerte helt arbeidsledige i prosent av arbeidsstyrken per måned (ikke sesongjustert) fra januar til november 2026."
+  },
   {
     "id": "befolkning-vefsn-alstahaug-rana",
     "title": "Befolkningsutvikling: Vefsn og Alstahaug vokser, mens Rana faller",
