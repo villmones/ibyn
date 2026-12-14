@@ -122,7 +122,7 @@
     },
     "note": "Tallene viser registrerte helt arbeidsledige i prosent av arbeidsstyrken per måned (ikke sesongjustert) fra januar til november 2026."
   },
-  {
+ {
     "id": "befolkning-vefsn-alstahaug-rana",
     "title": "Befolkningsutvikling: Vefsn og Alstahaug vokser, mens Rana faller",
     "category": "DEMOGRAFI",
@@ -136,69 +136,61 @@
       "ssb",
       "helgeland"
     ],
-    "highlight": "Vefsn: +248 innbyggere (+1,9 %) fra 2022 til 2026",
-    "summary": "Utviklingen i folketallet per 1. januar fra 2019 til 2026 viser et tydelig skille mellom byene på Helgeland:\n\n- **Vefsn:** Økte fra 13 233 innbyggere i 2022 til 13 481 i 2026 (+248 personer, +1,9 %).\n- **Alstahaug:** Økte fra 7 333 innbyggere i 2022 til 7 489 i 2026 (+156 personer, +2,1 %).\n- **Rana:** Falt fra 26 092 innbyggere i 2022 til 25 844 i 2026 (−248 personer, −1,0 %).\n- **Brønnøy:** Økte fra 7 777 innbyggere i 2022 til 7 841 i 2026 (+64 personer, +0,8 %).",
+    "highlight": "Fra 1.1.2022 til 3. kv. 2026: Vefsn +249 (+1,9 %), Alstahaug +202 (+2,8 %), Rana −327 (−1,3 %)",
+    "summary": "Utviklingen i folketallet fra 1. januar 2022 til utgangen av 3. kvartal 2026 viser et tydelig skille mellom byene på Helgeland:\n\n- **Vefsn:** Økte fra 13 233 innbyggere 1. januar 2022 til 13 482 ved utgangen av 3. kvartal 2026 (+249 personer, +1,9 %).\n- **Alstahaug:** Økte fra 7 333 til 7 535 innbyggere i samme periode (+202 personer, +2,8 %).\n- **Rana:** Falt fra 26 092 til 25 765 innbyggere (−327 personer, −1,3 %).\n- **Brønnøy:** Økte fra 7 777 til 7 811 innbyggere (+34 personer, +0,4 %).",
     "image": "",
     "articleUrl": "",
     "articleLabel": "",
-    "source": "SSB – Tabell 11342 (Befolkning per 1. januar 2019–2026)",
+    "source": "SSB – Tabell 11342 og 01222 (Befolkning 1.1.2022–3. kvartal 2026)",
     "updated": "2026-12-14",
     "chart": {
       "type": "line",
       "beginAtZero": false,
       "labels": [
-        "2019",
-        "2020",
-        "2021",
-        "2022",
-        "2023",
-        "2024",
-        "2025",
-        "2026"
+        "1.1.2022",
+        "1.1.2023",
+        "1.1.2024",
+        "1.1.2025",
+        "1.1.2026",
+        "3. kv. 2026"
       ],
       "datasets": [
         {
           "label": "Vefsn",
           "data": [
-            13403,
-            13278,
-            13268,
             13233,
             13342,
             13469,
             13475,
-            13481
+            13481,
+            13482
           ]
         },
         {
           "label": "Rana",
           "data": [
-            26315,
-            26184,
-            26083,
             26092,
             25980,
             25994,
             25927,
-            25844
+            25844,
+            25765
           ]
         },
         {
           "label": "Alstahaug",
           "data": [
-            7415,
-            7447,
-            7394,
             7333,
             7300,
             7421,
             7465,
-            7489
+            7489,
+            7535
           ]
         }
       ]
     },
-    "note": ""
+    "note": "Tallene for 1.1.2022–1.1.2026 er folketall per 1. januar (tabell 11342 og inngangen av 1. kvartal i tabell 01222). Siste målepunkt (3. kv. 2026) er folketallet ved utgangen av 3. kvartal 2026 fra tabell 01222."
   },
   {
     "id": "flytting-sor-mot-nord-helgeland",
