@@ -74,7 +74,8 @@
           ]
         }
       ]
-    }
+    },
+    "note": ""
   },
   {
     "id": "flytting-sor-mot-nord-helgeland",
@@ -89,7 +90,7 @@
       "ssb"
     ],
     "highlight": "Netto innenlandsk flytting (2022–2026 kv. 3): +347 i sør mot −1 381 i nord",
-    "summary": "Tallene fra 1. kvartal 2022 til 3. kvartal 2026 viser hvorfor Sør-Helgeland (11 kommuner) vokser, mens Nord-Helgeland (6 kommuner) går tilbake:\n\n- **Innenlandsk flytting:** Sør-Helgeland fikk 347 flere innflyttere enn utflyttere fra andre steder i Norge. Nord-Helgeland mistet 1 381 personer på innenlandsk flytting.\n- **Innvandring:** Nord-Helgeland hadde høy netto innvandring (+1 570), men det veide ikke opp for utflyttingen og fødselsunderskuddet (−280).\n- **Samlet resultat:** Sør-Helgeland vokste med 692 innbyggere i perioden, mens Nord-Helgeland gikk ned med 103.\n\n*Merknad: Inndelingen følger opptaksområdet til Helgelandssykehuset HF (11 kommuner sør for Korgfjellet og 6 i nord) for å vise utviklingen i arbeids- og befolkningsgrunnlaget rundt sykehusene. Bindal (Helse Nord-Trøndelag) og Meløy (Nordlandssykehuset/Salten) er derfor utelatt.*",
+    "summary": "Tallene fra 1. kvartal 2022 til 3. kvartal 2026 viser hvorfor Sør-Helgeland (11 kommuner) vokser, mens Nord-Helgeland (6 kommuner) går tilbake:\n\n- **Innenlandsk flytting:** Sør-Helgeland fikk 347 flere innflyttere enn utflyttere fra andre steder i Norge. Nord-Helgeland mistet 1 381 personer på innenlandsk flytting.\n- **Innvandring:** Nord-Helgeland hadde høy netto innvandring (+1 570), men det veide ikke opp for utflyttingen og fødselsunderskuddet (−280).\n- **Samlet resultat:** Sør-Helgeland vokste med 692 innbyggere i perioden, mens Nord-Helgeland gikk ned med 103.",
     "image": "",
     "articleUrl": "",
     "articleLabel": "",
@@ -124,7 +125,8 @@
           ]
         }
       ]
-    }
+    },
+    "note": "Inndelingen følger opptaksområdet til Helgelandssykehuset HF (11 kommuner sør for Korgfjellet og 6 i nord) for å vise utviklingen i arbeids- og befolkningsgrunnlaget rundt sykehusene. Bindal (Helse Nord-Trøndelag) og Meløy (Nordlandssykehuset/Salten) er derfor utelatt."
   },
   {
     "id": "eldrebolge-vefsn-sor-helgeland-2050",
@@ -141,7 +143,7 @@
       "ssb"
     ],
     "highlight": "Vefsn i 2050: +76,9 % flere over 80 år, −15,7 % i alderen 20–66 år",
-    "summary": "SSBs hovedalternativ for befolkningen fra 2026 til 2050 viser en kraftig endring i alderssammensetningen:\n\n- **Vefsn:** Antall innbyggere over 80 år øker fra 900 i 2026 til 1 273 i 2040 og 1 592 i 2050 (+76,9 %). Samtidig faller gruppen i alderen 20–66 år fra 7 910 til 6 668 (−15,7 %).\n- **Sør-Helgeland (11 kom.):** Antall over 80 år øker fra 2 706 i 2026 til 4 978 i 2050 (+84,0 %), mens alderen 20–66 år faller med 13,1 %.\n- **Betydning:** Færre yrkesaktive skal ta vare på nesten dobbelt så mange eldre over 80 år.\n\n*Merknad: Inndelingen følger opptaksområdet til Helgelandssykehuset HF (11 kommuner sør for Korgfjellet og 6 i nord) for å vise utviklingen i arbeids- og befolkningsgrunnlaget rundt sykehusene. Bindal (Helse Nord-Trøndelag) og Meløy (Nordlandssykehuset/Salten) er derfor utelatt.*",
+    "summary": "SSBs hovedalternativ for befolkningen fra 2026 til 2050 viser en kraftig endring i alderssammensetningen:\n\n- **Vefsn:** Antall innbyggere over 80 år øker fra 900 i 2026 til 1 273 i 2040 og 1 592 i 2050 (+76,9 %). Samtidig faller gruppen i alderen 20–66 år fra 7 910 til 6 668 (−15,7 %).\n- **Sør-Helgeland (11 kom.):** Antall over 80 år øker fra 2 706 i 2026 til 4 978 i 2050 (+84,0 %), mens alderen 20–66 år faller med 13,1 %.\n- **Betydning:** Færre yrkesaktive skal ta vare på nesten dobbelt så mange eldre over 80 år.",
     "image": "",
     "articleUrl": "",
     "articleLabel": "",
@@ -173,7 +175,8 @@
           ]
         }
       ]
-    }
+    },
+    "note": "Inndelingen følger opptaksområdet til Helgelandssykehuset HF (11 kommuner sør for Korgfjellet og 6 i nord) for å vise utviklingen i arbeids- og befolkningsgrunnlaget rundt sykehusene. Bindal (Helse Nord-Trøndelag) og Meløy (Nordlandssykehuset/Salten) er derfor utelatt."
   },
   {
     "id": "ambulansetid-indre-helgeland",
@@ -212,7 +215,8 @@
           ]
         }
       ]
-    }
+    },
+    "note": ""
   },
   {
     "id": "pasientstrommer-vefsn-etter-fof",
@@ -248,7 +252,8 @@
           ]
         }
       ]
-    }
+    },
+    "note": ""
   },
   {
     "id": "helsearbeidere-stat-og-kommune-2024-2025",
@@ -296,7 +301,8 @@
           ]
         }
       ]
-    }
+    },
+    "note": "Tallene gjelder sysselsatte med helse- og sosialfaglig utdanning (alle aldre) i kommuneforvaltningen og statsforvaltningen. Privat sektor og fylkeskommune er prikket av SSB i 2025-tallene og er derfor ikke med."
   },
   {
     "id": "statlige-jobber-og-sykehus-per-innbygger",
@@ -312,7 +318,7 @@
       "nord-helgeland"
     ],
     "highlight": "Vefsn ligger lavest av byene med 4,1 %, mot 7,7 % i Alstahaug og 7,2 % i Rana",
-    "summary": "Når man slår sammen ordinære statsetater (tabell 12628) og helse- og sosialarbeidere på sykehusene (tabell 07944), blir fordelingen på Helgeland tydelig:\n\n- **Alstahaug:** 577 jobber (7,7 % av 7 465 innbyggere). Nesten alle ligger i sykehussektoren (488).\n- **Rana:** 1 861 jobber (7,2 % av 25 927 innbyggere), med hele 1 144 i ordinære statsetater.\n- **Vefsn:** 549 jobber (4,1 % av 13 475 innbyggere) – 241 i statsetater og 308 i helsesektoren.\n- **Nord mot Sør:** Nord-Helgeland har 5,4 % (1 947 jobber), mens Sør-Helgeland ligger på 4,5 % (1 850 jobber).\n\n*Merknad: Inndelingen følger opptaksområdet til Helgelandssykehuset HF (11 kommuner sør for Korgfjellet og 6 i nord) for å vise utviklingen i arbeids- og befolkningsgrunnlaget rundt sykehusene. Bindal (Helse Nord-Trøndelag) og Meløy (Nordlandssykehuset/Salten) er derfor utelatt.*",
+    "summary": "Når man slår sammen ordinære statsetater (tabell 12628) og helse- og sosialarbeidere på sykehusene (tabell 07944), blir fordelingen på Helgeland tydelig:\n\n- **Alstahaug:** 577 jobber (7,7 % av 7 465 innbyggere). Nesten alle ligger i sykehussektoren (488).\n- **Rana:** 1 861 jobber (7,2 % av 25 927 innbyggere), med hele 1 144 i ordinære statsetater.\n- **Vefsn:** 549 jobber (4,1 % av 13 475 innbyggere) – 241 i statsetater og 308 i helsesektoren.\n- **Nord mot Sør:** Nord-Helgeland har 5,4 % (1 947 jobber), mens Sør-Helgeland ligger på 4,5 % (1 850 jobber).",
     "image": "",
     "articleUrl": "",
     "articleLabel": "",
@@ -351,7 +357,8 @@
           ]
         }
       ]
-    }
+    },
+    "note": "Inndelingen følger opptaksområdet til Helgelandssykehuset HF (11 kommuner sør for Korgfjellet og 6 i nord) for å vise utviklingen i arbeids- og befolkningsgrunnlaget rundt sykehusene. Bindal (Helse Nord-Trøndelag) og Meløy (Nordlandssykehuset/Salten) er derfor utelatt. Støttepersonell på sykehus uten helse- og sosialfaglig utdanning inngår ikke, og prosenten er arbeidsplasser delt på bosatte innbyggere."
   },
   {
     "id": "sysselsatte-arbeidsplasser-2020-2025",
@@ -368,7 +375,7 @@
       "ssb"
     ],
     "highlight": "Sør-Helgeland økte med +95 jobber i 2025, mens Nord-Helgeland mistet 201",
-    "summary": "Antall sysselsatte etter arbeidssted (4. kvartal 2020–2025) viser ulike svingninger i regionen:\n\n- **Vefsn:** Hadde 6 783 arbeidsplasser i 2025 (ned 151 siden 2020, men stabilt med −7 fra 2024). Metallindustri økte med +154 jobber fra 2020 til 2025.\n- **Alstahaug og Brønnøy:** Alstahaug økte med +90 jobber i 2025 (til 3 974), og Brønnøy økte med +83 (til 4 165).\n- **Rana:** Har flest arbeidsplasser (13 545 i 2025) og sterkest vekst siden 2020 (+471), men mistet 193 jobber fra 2024 til 2025.\n\n*Merknad: Inndelingen følger opptaksområdet til Helgelandssykehuset HF (11 kommuner sør for Korgfjellet og 6 i nord) for å vise utviklingen i arbeids- og befolkningsgrunnlaget rundt sykehusene. Bindal (Helse Nord-Trøndelag) og Meløy (Nordlandssykehuset/Salten) er derfor utelatt.*",
+    "summary": "Antall sysselsatte etter arbeidssted (4. kvartal 2020–2025) viser ulike svingninger i regionen:\n\n- **Vefsn:** Hadde 6 783 arbeidsplasser i 2025 (ned 151 siden 2020, men stabilt med −7 fra 2024). Metallindustri økte med +154 jobber fra 2020 til 2025.\n- **Alstahaug og Brønnøy:** Alstahaug økte med +90 jobber i 2025 (til 3 974), og Brønnøy økte med +83 (til 4 165).\n- **Rana:** Har flest arbeidsplasser (13 545 i 2025) og sterkest vekst siden 2020 (+471), men mistet 193 jobber fra 2024 til 2025.",
     "image": "",
     "articleUrl": "",
     "articleLabel": "",
@@ -409,7 +416,8 @@
           ]
         }
       ]
-    }
+    },
+    "note": "Inndelingen følger opptaksområdet til Helgelandssykehuset HF (11 kommuner sør for Korgfjellet og 6 i nord) for å vise utviklingen i arbeids- og befolkningsgrunnlaget rundt sykehusene. Bindal (Helse Nord-Trøndelag) og Meløy (Nordlandssykehuset/Salten) er derfor utelatt."
   },
   {
     "id": "kvadratmeterpris-enebolig-helgeland",
@@ -484,7 +492,8 @@
           ]
         }
       ]
-    }
+    },
+    "note": ""
   },
   {
     "id": "flyreisetid-helgeland-trondheim-vs-tromso",
@@ -535,6 +544,7 @@
           ]
         }
       ]
-    }
+    },
+    "note": ""
   }
 ]
