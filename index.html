@@ -2496,35 +2496,91 @@
                 activeStatChart = null;
             }
 
-            if (item.chart && window.Chart) {
+if (item.chart && window.Chart) {
                 chartContainer.style.display = 'block';
                 const ctx = document.getElementById('stat-chart-canvas').getContext('2d');
                 const chartType = item.chart.type || 'bar';
+                const isCircular = chartType === 'pie' || chartType === 'doughnut';
+
+                // Cohesive editorial color palette for multiple series and pie slices
+                const palette = [
+                    '#b91c1c', // iByn accent red
+                    '#1e293b', // Slate dark
+                    '#2563eb', // Blue
+                    '#d97706', // Amber
+                    '#059669', // Emerald
+                    '#7c3aed', // Violet
+                    '#64748b'  // Muted gray
+                ];
+
+                // Support both multi-series (datasets array) and legacy single-series (data + label)
+                const rawDatasets = Array.isArray(item.chart.datasets) && item.chart.datasets.length > 0
+                    ? item.chart.datasets
+                    : [{ label: item.chart.label || '', data: item.chart.data || [] }];
+
+                const isMultiSeries = rawDatasets.length > 1;
+
+                const formattedDatasets = rawDatasets.map((ds, index) => {
+                    const baseColor = ds.color || palette[index % palette.length];
+
+                    if (isCircular) {
+                        // Assign distinct colors per slice for pie and doughnut charts
+                        const sliceColors = (ds.data || []).map((_, i) =>
+                            Array.isArray(ds.colors) && ds.colors[i] ? ds.colors[i] : palette[i % palette.length]
+                        );
+                        return {
+                            label: ds.label || '',
+                            data: ds.data || [],
+                            backgroundColor: sliceColors,
+                            borderColor: '#ffffff',
+                            borderWidth: 2
+                        };
+                    }
+
+                    // Configure line and bar datasets
+                    const isLine = chartType === 'line';
+                    return {
+                        label: ds.label || '',
+                        data: ds.data || [],
+                        backgroundColor: isLine
+                            ? (isMultiSeries ? 'transparent' : 'rgba(185, 28, 28, 0.12)')
+                            : baseColor,
+                        borderColor: baseColor,
+                        borderWidth: isLine ? 2.5 : 1,
+                        tension: 0.25,
+                        fill: isLine && !isMultiSeries
+                    };
+                });
+
+                const chartOptions = {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    plugins: {
+                        legend: {
+                            display: isCircular || isMultiSeries || Boolean(rawDatasets[0].label),
+                            position: isCircular ? 'bottom' : 'top'
+                        }
+                    }
+                };
+
+                // Only apply Cartesian scales to non-circular charts
+                if (!isCircular) {
+                    chartOptions.scales = {
+                        x: { stacked: Boolean(item.chart.stacked) },
+                        y: {
+                            beginAtZero: Boolean(item.chart.beginAtZero),
+                            stacked: Boolean(item.chart.stacked)
+                        }
+                    };
+                }
 
                 activeStatChart = new Chart(ctx, {
                     type: chartType,
                     data: {
                         labels: item.chart.labels || [],
-                        datasets: [{
-                            label: item.chart.label || '',
-                            data: item.chart.data || [],
-                            backgroundColor: chartType === 'line' ? 'rgba(185, 28, 28, 0.12)' : 'rgba(185, 28, 28, 0.8)',
-                            borderColor: '#b91c1c',
-                            borderWidth: 2,
-                            tension: 0.25,
-                            fill: chartType === 'line'
-                        }]
+                        datasets: formattedDatasets
                     },
-                    options: {
-                        responsive: true,
-                        maintainAspectRatio: false,
-                        plugins: {
-                            legend: { display: Boolean(item.chart.label) }
-                        },
-                        scales: {
-                            y: { beginAtZero: Boolean(item.chart.beginAtZero) }
-                        }
-                    }
+                    options: chartOptions
                 });
             } else {
                 chartContainer.style.display = 'none';
