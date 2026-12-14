@@ -1,6 +1,6 @@
-[{
-    "id": "helt-arbeidsledige-vefsn-alstahaug-rana-landet",
-    "title": "Arbeidsledighet i 2026: Vefsn ligger lavest av byene med 1,2 %",
+[ {
+    "id": "helt-arbeidsledige-vefsn-alstahaug-bronnoy-rana-landet",
+    "title": "Arbeidsledighet i 2026: Vefsn og Brønnøy ligger lavest med 1,2 %",
     "category": "ARBEIDSLIV",
     "keywords": [
       "arbeidsledighet",
@@ -9,11 +9,13 @@
       "vefsn",
       "mosjøen",
       "alstahaug",
+      "brønnøy",
+      "brønnøysund",
       "rana",
       "norge"
     ],
-    "highlight": "November 2026: Vefsn 1,2 % (84), Rana 1,4 % (187), Alstahaug 1,6 % (61) og Norge 2,0 %",
-    "summary": "NAVs månedsstatistikk fra januar til november 2026 viser at alle de tre største kommunene på Helgeland ligger klart under landsgjennomsnittet i arbeidsledighet:\n\n- **Vefsn:** Ledigheten falt fra 1,6 % (109 personer) i januar til 1,2 % (84 personer) i november.\n- **Rana:** Holdt seg stabilt mellom 1,3 % og 1,5 % gjennom året, og endte på 1,4 % (187 personer) i november.\n- **Alstahaug:** Lå mellom 1,2 % og 1,6 % første halvår, steg til 2,0 % (74 personer) i oktober og endte på 1,6 % (61 personer) i november.\n- **Hele landet:** Lå på 2,0 % (59 078 personer) i november 2026.",
+    "highlight": "November 2026: Vefsn 1,2 % (84), Brønnøy 1,2 % (47), Rana 1,4 % (187), Alstahaug 1,6 % (61) og Norge 2,0 %",
+    "summary": "NAVs månedsstatistikk fra januar til november 2026 viser at alle de fire bykommunene på Helgeland ligger klart under landsgjennomsnittet i arbeidsledighet:\n\n- **Vefsn og Brønnøy:** Begge endte på 1,2 % i november 2026 (84 helt ledige i Vefsn og 47 i Brønnøy). Vefsn falt fra 1,6 % i januar, mens Brønnøy falt fra 1,5 %.\n- **Rana:** Holdt seg stabilt mellom 1,3 % og 1,5 % gjennom året, og endte på 1,4 % (187 personer) i november.\n- **Alstahaug:** Lå mellom 1,2 % og 1,6 % første halvår, steg til 2,0 % (74 personer) i oktober og endte på 1,6 % (61 personer) i november.\n- **Hele landet:** Lå på 2,0 % (59 078 personer) i november 2026.",
     "image": "",
     "articleUrl": "",
     "articleLabel": "",
@@ -48,6 +50,22 @@
             1.0,
             1.1,
             1.1,
+            1.1,
+            1.2
+          ]
+        },
+        {
+          "label": "Brønnøy (%)",
+          "data": [
+            1.5,
+            1.3,
+            1.2,
+            1.3,
+            1.1,
+            1.2,
+            1.6,
+            1.3,
+            1.2,
             1.1,
             1.2
           ]
