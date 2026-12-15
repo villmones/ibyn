@@ -5,7 +5,7 @@ title: >-
   replikk for replikk
 summary: >-
   Styrelederen er ny, og budsjettåret heter 2027. Likevel trenger du ikke vente
-  på strømmingen i morgen for å vite hva som skjer. Gjennomgangen av samtlige
+  på strømmingen i morgen for å vite hva som skjer. Gjennomgangen av
   møteutskrifter siste årene viser at juleforestillingen i Helgelandssykehuset
   går etter et ferdigskrevet manus.
 image: /images/juleforestilling_styremote.png
