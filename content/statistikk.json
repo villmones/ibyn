@@ -293,9 +293,9 @@
     },
     "note": "Inndelingen følger opptaksområdet til Helgelandssykehuset HF (11 kommuner sør for Korgfjellet og 6 i nord) for å vise utviklingen i arbeids- og befolkningsgrunnlaget rundt sykehusene. Bindal (Helse Nord-Trøndelag) og Meløy (Nordlandssykehuset/Salten) er derfor utelatt."
   }, 
-    {
+   {
     "id": "ambulanse-kilometer-og-oppdragstid-2024-2025",
-    "title": "Ambulansene i Vefsn kjørte 182 % lenger – snitturen økte til 2 t 47 min",
+    "title": "Snittid per ambulansetur: Vefsn økte fra 96 til 167 minutter",
     "category": "HELSE",
     "keywords": [
       "ambulanse",
@@ -307,7 +307,7 @@
       "mosjøen",
       "beredskap"
     ],
-    "highlight": "Vefsn ambulansestasjon: Fra 19 239 til 54 339 km i 4. kvartal (+182 %) og 2 t 47 min i snitt per tur",
+    "highlight": "Vefsn ambulansestasjon: Snitturen økte fra 1 t 36 min til 2 t 47 min (+74 %), og kjørte km steg med 182 %",
     "summary": "Tall for oktober–desember 2024 mot samme periode i 2025 viser hvordan stengingen av akuttsykehuset i Mosjøen slo ut for de tre største ambulansestasjonene:\n\n- **Vefsn:** Antall kjørte kilometer økte fra **19 239 til 54 339 km** (**+182 %**). Samtidig økte tidsbruken fra 1 048 til 1 906 timer på 684 oppdrag – et snitt på **2 timer og 47 minutter per tur**, opp fra **1 time og 36 minutter** året før.\n- **Sandnessjøen:** Kjørte kilometer gikk ned fra **36 086 til 28 119 km** (**−22 %**), mens snittiden per oppdrag økte noe fra **1 time og 16 minutter** til **1 time og 26 minutter** (1 292 timer på 906 oppdrag).\n- **Rana:** Kjørte kilometer gikk svakt ned fra **17 937 til 17 301 km** (**−4 %**), og snittiden per oppdrag falt fra **1 time og 22 minutter** til **1 time og 18 minutter** (1 413 timer på 1 089 oppdrag).",
     "image": "",
     "articleUrl": "",
@@ -324,19 +324,19 @@
       ],
       "datasets": [
         {
-          "label": "4. kvartal 2024 (km)",
+          "label": "4. kvartal 2024 (minutter per tur)",
           "data": [
-            19239,
-            36086,
-            17937
+            96,
+            76,
+            82
           ]
         },
         {
-          "label": "4. kvartal 2025 (km)",
+          "label": "4. kvartal 2025 (minutter per tur)",
           "data": [
-            54339,
-            28119,
-            17301
+            167,
+            86,
+            78
           ]
         }
       ]
