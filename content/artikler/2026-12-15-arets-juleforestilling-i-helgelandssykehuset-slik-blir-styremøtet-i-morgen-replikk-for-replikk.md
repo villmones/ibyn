@@ -60,8 +60,5 @@ Når spørsmålsrunden ebber ut, begynner den faste runden med gjensidig ryggkla
 
 De mest kritiske styremedlemmene får likevel skrive inn i protokollen at styret «ikke er fornøyd med historisk tiltakseffekt», og ber om månedlige rapporter. Så trykker alle på godkjenn. Budsjettet for 2027 blir vedtatt, og administrerende direktør får som alltid «styringsfullmakt» til å justere planen når virkeligheten melder seg utpå vinteren. Til slutt ser styrelederen rett inn i linsen og leverer den eneste setningen alle vet kommer til å holde stikk også neste år: «Riktig god jul».
 
-### Brettet til morgendagens sending: Styre-bingo (4×4)
 
-Skriv ut brettet eller følg med på skjermen. Førstemann til fire på rad – vannrett, loddrett eller på skrå – har fullt hus:
-
-| | | | | | :---: | :---: | :---: | :---: | | **Inngangsfarten** | **Tiltakseffekt** | **Helårseffekt** | **Budsjettlojalitet** | | **Strakstiltak** | **Årsverksforbruk** | **Kapasitetsstyring** | **Samtidighet** | | **Bærekraftsanalyse** | **Risikovurdering** | **Handlingsrom** | **Faglig forsvarlighet** | | **Til orientering** | **Til etterretning** | **Styringsfullmakt** | **Riktig god jul** |
+**_OBS Satire_**
