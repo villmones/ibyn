@@ -370,7 +370,7 @@
     },
     "note": ""
   },
-  {
+{
     "id": "helsearbeidere-stat-og-kommune-2024-2025",
     "title": "Helsearbeidere i 2025: Sykehuset i Vefsn mistet 51, kommunen tok inn 19",
     "category": "HELSE",
@@ -380,23 +380,26 @@
       "vefsn",
       "alstahaug",
       "rana",
+      "brønnøy",
+      "brønnøysund",
       "sykehus",
       "ssb"
     ],
     "highlight": "Vefsn mistet 32 helse- og sosialarbeidere i offentlig sektor (2024–2025)",
-    "summary": "Tall fra 4. kvartal 2024 til 4. kvartal 2025 viser hvordan nedleggelsen i Mosjøen slo ut i offentlig sektor:\n\n- **Vefsn:** Sykehuset (statsforvaltningen) gikk fra 359 til 308 sysselsatte (−51 personer, hvorav −36 sykepleiere). Vefsn kommune økte fra 597 til 616 (+19), men samlet tapte Vefsn 32 helsearbeidere.\n- **Alstahaug:** Sykehuset økte fra 455 til 488 (+33), mens kommunen gikk ned fra 291 til 285 (−6). Netto +27.\n- **Rana:** Sykehuset økte fra 704 til 717 (+13), mens kommunen gikk ned fra 1 038 til 1 017 (−21). Netto −8.",
+    "summary": "Tall fra 4. kvartal 2024 til 4. kvartal 2025 viser hvordan endringene slo ut i offentlig sektor:\n\n- **Vefsn:** Sykehuset (statsforvaltningen) gikk fra 359 til 308 sysselsatte (−51 personer, hvorav −36 sykepleiere). Vefsn kommune økte fra 597 til 616 (+19), men samlet tapte Vefsn 32 helsearbeidere.\n- **Alstahaug:** Sykehuset økte fra 455 til 488 (+33), mens kommunen gikk ned fra 291 til 285 (−6). Netto +27.\n- **Rana:** Sykehuset økte fra 704 til 717 (+13), mens kommunen gikk ned fra 1 038 til 1 017 (−21). Netto −8.\n- **Brønnøy:** Sykehuset/staten økte fra 89 til 93 (+4), og kommunen økte fra 353 til 361 (+8). Netto +12.",
     "image": "",
     "articleUrl": "",
     "articleLabel": "",
     "source": "SSB – Tabell 07944 (Sysselsatte med helse- og sosialfaglig utdanning, 4. kvartal 2024–2025)",
-    "updated": "2026-12-14",
+    "updated": "2026-12-15",
     "chart": {
       "type": "bar",
       "beginAtZero": true,
       "labels": [
         "Vefsn",
         "Alstahaug",
-        "Rana"
+        "Rana",
+        "Brønnøy"
       ],
       "datasets": [
         {
@@ -404,7 +407,8 @@
           "data": [
             -51,
             33,
-            13
+            13,
+            4
           ]
         },
         {
@@ -412,7 +416,8 @@
           "data": [
             19,
             -6,
-            -21
+            -21,
+            8
           ]
         }
       ]
