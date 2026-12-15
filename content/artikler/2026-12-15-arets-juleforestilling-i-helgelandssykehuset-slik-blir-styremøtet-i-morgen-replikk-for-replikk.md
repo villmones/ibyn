@@ -1,5 +1,5 @@
 ---
-draft: true
+draft: false
 title: >-
   Årets juleforestilling i Helgelandssykehuset: Slik blir styremøtet i morgen –
   replikk for replikk
