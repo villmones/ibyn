@@ -1,5 +1,5 @@
 ---
-draft: false
+draft: true
 title: "Årets juleforestilling i Helgelandssykehuset: Slik blir styremøtet i morgen."
 summary: >-
   Styrelederen er ny, og budsjettåret heter 2027. Likevel trenger du ikke vente
