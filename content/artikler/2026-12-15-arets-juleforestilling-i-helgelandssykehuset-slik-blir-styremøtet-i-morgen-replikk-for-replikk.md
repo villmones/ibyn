@@ -1,8 +1,6 @@
 ---
 draft: false
-title: >-
-  Årets juleforestilling i Helgelandssykehuset: Slik blir styremøtet i morgen –
-  replikk for replikk
+title: "Årets juleforestilling i Helgelandssykehuset: Slik blir styremøtet i morgen."
 summary: >-
   Styrelederen er ny, og budsjettåret heter 2027. Likevel trenger du ikke vente
   på strømmingen i morgen for å vite hva som skjer. Gjennomgangen av
