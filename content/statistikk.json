@@ -28,7 +28,7 @@
         "2024",
         "2025",
         "2026"
-      ],
+      ,
       "datasets": [
         {
           "label": "Innbyggere per 1. januar (Vefsn)",
@@ -38,9 +38,9 @@
             13469,
             13475,
             13481
-          ]
+          
         }
-      ]
+      
     },
     "note": "Folketall per 1. januar hvert år. Totalt areal inkludert ferskvann er 1 929 km², mens landarealet er 1 838 km²."
   },
@@ -56,7 +56,7 @@
       "demografi",
       "vefsn",
       "mosjøen"
-    ],
+    ,
     "highlight": "Nettoinnflytting på +27 personer i 2025 (+40 innvandrere, −13 øvrig befolkning)",
     "summary": "Innenlandske flyttinger mellom Vefsn og andre norske kommuner viser tydelige forskjeller mellom befolkningsgrupper:\n\n- **Samlet nettoinnflytting i pluss:** I 2025 hadde Vefsn en samlet innenlandsk nettoinnflytting på +27 personer, etter −14 i 2024.\n- **Innvandrere trekker opp:** Gruppen innvandrere og norskfødte med innvandrerforeldre hadde en nettoinnflytting på +110 i 2023, +38 i 2024 og +40 i 2025.\n- **Øvrig befolkning flytter ut:** For den øvrige befolkningen har nettoinnflyttingen vært negativ i fire av de fem siste årene (−53 i 2021, −42 i 2023, −52 i 2024 og −13 i 2025).",
     "image": "",
@@ -74,7 +74,7 @@
         "2023",
         "2024",
         "2025"
-      ],
+      ,
       "datasets": [
         {
           "label": "I alt",
@@ -84,7 +84,7 @@
             68,
             -14,
             27
-          ]
+          
         },
         {
           "label": "Innvandrere og norskfødte med innvandrerforeldre",
@@ -94,7 +94,7 @@
             110,
             38,
             40
-          ]
+          
         },
         {
           "label": "Øvrige befolkning",
@@ -104,9 +104,9 @@
             -42,
             -52,
             -13
-          ]
+          
         }
-      ]
+      
     },
     "note": "Omfatter kun innenlandsk flytting mellom norske kommuner. Inn- og utvandring til og fra utlandet inngår ikke."
   },
@@ -122,7 +122,7 @@
       "husholdninger",
       "vefsn",
       "mosjøen"
-    ],
+    ,
     "highlight": "3 398,6 GWh totalt forbruk i 2025 — hvorav 3 186,4 GWh i sekundærnæringer",
     "summary": "Vefsn er en tung kraftkommune der industri og øvrige sekundærnæringer dominerer det totale strømforbruket fullstendig:\n\n- **Kraftig industridominans:** Sekundærnæringene brukte 3 186,4 GWh i 2025, tilsvarende 93,8 % av kommunens totale kraftforbruk.\n- **Økende forbruk:** Totalt forbruk av elektrisk kraft økte med 3,5 % fra 3 284,2 GWh i 2021 til 3 398,6 GWh i 2025.\n- **Husholdningene utgjør en liten andel:** Husholdninger brukte 126,0 GWh i 2025 (123,1 GWh i boliger og 2,8 GWh i hytter og fritidshus), mens tertiærnæringer brukte 76,0 GWh og primærnæringer 10,3 GWh.",
     "image": "",
@@ -140,7 +140,7 @@
         "2023",
         "2024",
         "2025"
-      ],
+      ,
       "datasets": [
         {
           "label": "Sekundærnæringer (GWh)",
@@ -150,7 +150,7 @@
             3073.8,
             3135.7,
             3186.4
-          ]
+          
         },
         {
           "label": "Husholdninger (GWh)",
@@ -160,7 +160,7 @@
             129.6,
             124.8,
             126.0
-          ]
+          
         },
         {
           "label": "Tertiærnæringer (GWh)",
@@ -170,7 +170,7 @@
             68.6,
             75.4,
             76.0
-          ]
+          
         },
         {
           "label": "Primærnæringer (GWh)",
@@ -180,9 +180,9 @@
             15.9,
             10.1,
             10.3
-          ]
+          
         }
-      ]
+      
     },
     "note": "Sekundærnæringer omfatter industri, bergverk, kraftforsyning og bygg og anlegg. Tallene er målt i gigawattimer (GWh)."
   },
@@ -198,7 +198,7 @@
       "arbeidsplasser",
       "vefsn",
       "mosjøen"
-    ],
+    ,
     "highlight": "849 innpendlere og 845 utpendlere i 2025 (netto +4, ned fra +249 i 2021)",
     "summary": "Vefsn har tradisjonelt hatt et klart overskudd av arbeidsplasser, men forskjellen mellom inn- og utpendling er nesten visket ut:\n\n- **Færre innpendlere:** Antall sysselsatte (15–74 år) som pendler inn til Vefsn falt fra 987 i 2021 til 849 i 2025.\n- **Flere utpendlere:** Samtidig økte antall vefsninger som pendler ut av kommunen fra 738 i 2021 til 845 i 2025.\n- **Stabilt arbeidsmarked:** Totalt var det 6 778 sysselsatte med arbeidssted i Vefsn og 6 774 sysselsatte bosatt i kommunen i 4. kvartal 2025.",
     "image": "",
@@ -216,7 +216,7 @@
         "2023",
         "2024",
         "2025"
-      ],
+      ,
       "datasets": [
         {
           "label": "Innpendlere (15–74 år)",
@@ -226,7 +226,7 @@
             943,
             825,
             849
-          ]
+          
         },
         {
           "label": "Utpendlere (15–74 år)",
@@ -236,9 +236,9 @@
             789,
             822,
             845
-          ]
+          
         }
-      ]
+      
     },
     "note": "Gjelder sysselsatte i alderen 15–74 år per 4. kvartal, summert for begge kjønn."
   },
@@ -1248,7 +1248,6 @@
     },
     "note": "Gjelder kommunale veier og gater i Vefsn. Netto driftsutgifter per km inkluderer avskrivninger."
   }
-]
   ,
   {
   "id": "samhandling-tilsyn-klager-hsyk-2021-2026",
