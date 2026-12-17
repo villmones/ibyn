@@ -28,7 +28,7 @@
         "2024",
         "2025",
         "2026"
-      ,
+      ],
       "datasets": [
         {
           "label": "Innbyggere per 1. januar (Vefsn)",
@@ -38,9 +38,9 @@
             13469,
             13475,
             13481
-          
+          ]
         }
-      
+      ]
     },
     "note": "Folketall per 1. januar hvert år. Totalt areal inkludert ferskvann er 1 929 km², mens landarealet er 1 838 km²."
   },
@@ -56,7 +56,7 @@
       "demografi",
       "vefsn",
       "mosjøen"
-    ,
+    ],
     "highlight": "Nettoinnflytting på +27 personer i 2025 (+40 innvandrere, −13 øvrig befolkning)",
     "summary": "Innenlandske flyttinger mellom Vefsn og andre norske kommuner viser tydelige forskjeller mellom befolkningsgrupper:\n\n- **Samlet nettoinnflytting i pluss:** I 2025 hadde Vefsn en samlet innenlandsk nettoinnflytting på +27 personer, etter −14 i 2024.\n- **Innvandrere trekker opp:** Gruppen innvandrere og norskfødte med innvandrerforeldre hadde en nettoinnflytting på +110 i 2023, +38 i 2024 og +40 i 2025.\n- **Øvrig befolkning flytter ut:** For den øvrige befolkningen har nettoinnflyttingen vært negativ i fire av de fem siste årene (−53 i 2021, −42 i 2023, −52 i 2024 og −13 i 2025).",
     "image": "",
@@ -74,7 +74,7 @@
         "2023",
         "2024",
         "2025"
-      ,
+      ],
       "datasets": [
         {
           "label": "I alt",
@@ -84,7 +84,7 @@
             68,
             -14,
             27
-          
+          ]
         },
         {
           "label": "Innvandrere og norskfødte med innvandrerforeldre",
@@ -94,7 +94,7 @@
             110,
             38,
             40
-          
+          ]
         },
         {
           "label": "Øvrige befolkning",
@@ -104,9 +104,9 @@
             -42,
             -52,
             -13
-          
+          ]
         }
-      
+      ]
     },
     "note": "Omfatter kun innenlandsk flytting mellom norske kommuner. Inn- og utvandring til og fra utlandet inngår ikke."
   },
@@ -122,7 +122,7 @@
       "husholdninger",
       "vefsn",
       "mosjøen"
-    ,
+    ],
     "highlight": "3 398,6 GWh totalt forbruk i 2025 — hvorav 3 186,4 GWh i sekundærnæringer",
     "summary": "Vefsn er en tung kraftkommune der industri og øvrige sekundærnæringer dominerer det totale strømforbruket fullstendig:\n\n- **Kraftig industridominans:** Sekundærnæringene brukte 3 186,4 GWh i 2025, tilsvarende 93,8 % av kommunens totale kraftforbruk.\n- **Økende forbruk:** Totalt forbruk av elektrisk kraft økte med 3,5 % fra 3 284,2 GWh i 2021 til 3 398,6 GWh i 2025.\n- **Husholdningene utgjør en liten andel:** Husholdninger brukte 126,0 GWh i 2025 (123,1 GWh i boliger og 2,8 GWh i hytter og fritidshus), mens tertiærnæringer brukte 76,0 GWh og primærnæringer 10,3 GWh.",
     "image": "",
@@ -140,7 +140,7 @@
         "2023",
         "2024",
         "2025"
-      ,
+      ],
       "datasets": [
         {
           "label": "Sekundærnæringer (GWh)",
@@ -150,7 +150,7 @@
             3073.8,
             3135.7,
             3186.4
-          
+          ]
         },
         {
           "label": "Husholdninger (GWh)",
@@ -160,7 +160,7 @@
             129.6,
             124.8,
             126.0
-          
+          ]
         },
         {
           "label": "Tertiærnæringer (GWh)",
@@ -170,7 +170,7 @@
             68.6,
             75.4,
             76.0
-          
+          ]
         },
         {
           "label": "Primærnæringer (GWh)",
@@ -180,9 +180,9 @@
             15.9,
             10.1,
             10.3
-          
+          ]
         }
-      
+      ]
     },
     "note": "Sekundærnæringer omfatter industri, bergverk, kraftforsyning og bygg og anlegg. Tallene er målt i gigawattimer (GWh)."
   },
@@ -198,7 +198,7 @@
       "arbeidsplasser",
       "vefsn",
       "mosjøen"
-    ,
+    ],
     "highlight": "849 innpendlere og 845 utpendlere i 2025 (netto +4, ned fra +249 i 2021)",
     "summary": "Vefsn har tradisjonelt hatt et klart overskudd av arbeidsplasser, men forskjellen mellom inn- og utpendling er nesten visket ut:\n\n- **Færre innpendlere:** Antall sysselsatte (15–74 år) som pendler inn til Vefsn falt fra 987 i 2021 til 849 i 2025.\n- **Flere utpendlere:** Samtidig økte antall vefsninger som pendler ut av kommunen fra 738 i 2021 til 845 i 2025.\n- **Stabilt arbeidsmarked:** Totalt var det 6 778 sysselsatte med arbeidssted i Vefsn og 6 774 sysselsatte bosatt i kommunen i 4. kvartal 2025.",
     "image": "",
@@ -216,7 +216,7 @@
         "2023",
         "2024",
         "2025"
-      ,
+      ],
       "datasets": [
         {
           "label": "Innpendlere (15–74 år)",
@@ -226,7 +226,7 @@
             943,
             825,
             849
-          
+          ]
         },
         {
           "label": "Utpendlere (15–74 år)",
@@ -236,9 +236,9 @@
             789,
             822,
             845
-          
+          ]
         }
-      
+      ]
     },
     "note": "Gjelder sysselsatte i alderen 15–74 år per 4. kvartal, summert for begge kjønn."
   },
@@ -1247,136 +1247,134 @@
       ]
     },
     "note": "Gjelder kommunale veier og gater i Vefsn. Netto driftsutgifter per km inkluderer avskrivninger."
-  } 
-  ,
+  },
   {
-  "id": "samhandling-tilsyn-klager-hsyk-2021-2026",
-  "title": "Samhandlingsavvik, pasientklager og tilsyn i Helgelandssykehuset (2021–2026)",
-  "category": "HELSE",
-  "keywords": [
-    "samhandlingsavvik",
-    "tilsynssaker",
-    "pasientklager",
-    "helsenorge",
-    "statsforvalteren",
-    "helsetilsynet",
-    "npe",
-    "helgelandssykehuset"
-  ],
-  "highlight": "Kommunale samhandlingsavvik økte med 64 % i 1. halvår 2026 (fra 95 til 156), mens pasientklager via Helsenorge steg fra 7 i 2021 til 296 i 2025",
-  "summary": "Styrepapirene for 2025 og første halvår 2026 viser økt press i overgangen mellom sykehuset og kommunene, samtidig som flere pasienter klager digitalt:\n\n- **Flere avvik fra kommunene i 2026:** Innkommende samhandlingsavvik fra kommunene på Helgeland økte fra 95 i 1. halvår 2025 til 156 i 1. halvår 2026 (+64 %). I samme periode falt utgående samhandlingsavvik fra sykehuset til kommunene fra 26 til 9 (-65 %).\n- **22 tilsynssaker i 1. halvår 2026:** Sykehuset sendte 8 alvorlige § 3-3a-varsler til Statens helsetilsyn, og Statsforvalteren opprettet 14 tilsynssaker etter henvendelse fra pasient eller pårørende. Av 10 avsluttede saker konkluderte Statsforvalteren med brudd på kravet til forsvarlig virksomhet i 2 saker, mens 12 saker fortsatt var under behandling.\n- **Kraftig vekst i digitale klager og NPE-saker:** Fra 2021 til 2025 økte pasientklager via Helsenorge fra 7 til 296, og saker hos Norsk pasientskadeerstatning (NPE) steg fra 3 til 39. Samlede tilsynssaker (Statsforvalteren og tilsynsmyndighet) lå på 27 i 2025, mot 44 i 2021 og 51 i 2023.",
-  "image": "",
-  "articleUrl": "",
-  "articleLabel": "",
-  "source": "Helgelandssykehuset HF: Ledelsens gjennomgang 2025 (styresak 18-2026, tabell 9) og Kvalitetsrapport 1. halvår 2026 / styremøte 28.10.2026",
-  "updated": "2026-12-17",
-  "chart": {
-    "type": "bar",
-    "beginAtZero": true,
-    "labels": [
-      "2021",
-      "2022",
-      "2023",
-      "2024",
-      "2025"
+    "id": "samhandling-tilsyn-klager-hsyk-2021-2026",
+    "title": "Samhandlingsavvik, pasientklager og tilsyn i Helgelandssykehuset (2021–2026)",
+    "category": "HELSE",
+    "keywords": [
+      "samhandlingsavvik",
+      "tilsynssaker",
+      "pasientklager",
+      "helsenorge",
+      "statsforvalteren",
+      "helsetilsynet",
+      "npe",
+      "helgelandssykehuset"
     ],
-    "datasets": [
-      {
-        "label": "Klager via Helsenorge",
-        "data": [
-          7,
-          2,
-          12,
-          61,
-          296
-        ]
-      },
-      {
-        "label": "NPE-saker (erstatning)",
-        "data": [
-          3,
-          1,
-          18,
-          26,
-          39
-        ]
-      },
-      {
-        "label": "Tilsyn (Statsforvalter + tilsynsmyndighet)",
-        "data": [
-          44,
-          38,
-          51,
-          21,
-          27
-        ]
-      }
-    ]
+    "highlight": "Kommunale samhandlingsavvik økte med 64 % i 1. halvår 2026 (fra 95 til 156), mens pasientklager via Helsenorge steg fra 7 i 2021 til 296 i 2025",
+    "summary": "Styrepapirene for 2025 og første halvår 2026 viser økt press i overgangen mellom sykehuset og kommunene, samtidig som flere pasienter klager digitalt:\n\n- **Flere avvik fra kommunene i 2026:** Innkommende samhandlingsavvik fra kommunene på Helgeland økte fra 95 i 1. halvår 2025 til 156 i 1. halvår 2026 (+64 %). I samme periode falt utgående samhandlingsavvik fra sykehuset til kommunene fra 26 til 9 (-65 %).\n- **22 tilsynssaker i 1. halvår 2026:** Sykehuset sendte 8 alvorlige § 3-3a-varsler til Statens helsetilsyn, og Statsforvalteren opprettet 14 tilsynssaker etter henvendelse fra pasient eller pårørende. Av 10 avsluttede saker konkluderte Statsforvalteren med brudd på kravet til forsvarlig virksomhet i 2 saker, mens 12 saker fortsatt var under behandling.\n- **Kraftig vekst i digitale klager og NPE-saker:** Fra 2021 til 2025 økte pasientklager via Helsenorge fra 7 til 296, og saker hos Norsk pasientskadeerstatning (NPE) steg fra 3 til 39. Samlede tilsynssaker (Statsforvalteren og tilsynsmyndighet) lå på 27 i 2025, mot 44 i 2021 og 51 i 2023.",
+    "image": "",
+    "articleUrl": "",
+    "articleLabel": "",
+    "source": "Helgelandssykehuset HF: Ledelsens gjennomgang 2025 (styresak 18-2026, tabell 9) og Kvalitetsrapport 1. halvår 2026 / styremøte 28.10.2026",
+    "updated": "2026-12-17",
+    "chart": {
+      "type": "bar",
+      "beginAtZero": true,
+      "labels": [
+        "2021",
+        "2022",
+        "2023",
+        "2024",
+        "2025"
+      ],
+      "datasets": [
+        {
+          "label": "Klager via Helsenorge",
+          "data": [
+            7,
+            2,
+            12,
+            61,
+            296
+          ]
+        },
+        {
+          "label": "NPE-saker (erstatning)",
+          "data": [
+            3,
+            1,
+            18,
+            26,
+            39
+          ]
+        },
+        {
+          "label": "Tilsyn (Statsforvalter + tilsynsmyndighet)",
+          "data": [
+            44,
+            38,
+            51,
+            21,
+            27
+          ]
+        }
+      ]
+    },
+    "note": "Grafen viser utviklingen per hele kalenderår fra tabell 9 i Ledelsens gjennomgang 2025 (klager registrert i Elements; tilsynssøylen summerer kategoriene Statsforvalter og Tilsynsmyndighet). I tillegg kommer klager direkte fra pasient/pårørende (19 i 2025) og via Pasient- og brukerombudet (2 i 2025). I 1. halvår 2026 var det fortsatt økning i Helsenorge-klager, samhandlingsavvik fra kommunene (156 mot 95) og § 3-3a-varsler (8)."
   },
-  "note": "Grafen viser utviklingen per hele kalenderår fra tabell 9 i Ledelsens gjennomgang 2025 (klager registrert i Elements; tilsynssøylen summerer kategoriene Statsforvalter og Tilsynsmyndighet). I tillegg kommer klager direkte fra pasient/pårørende (19 i 2025) og via Pasient- og brukerombudet (2 i 2025). I 1. halvår 2026 var det fortsatt økning i Helsenorge-klager, samhandlingsavvik fra kommunene (156 mot 95) og § 3-3a-varsler (8)."
-}
-,{
-  "id": "dagstur-oslo-fagerlia-kjaerstad-stokka",
-  "title": "Dagstur til Oslo fra Mosjøen: Kjærstad er både billigst og raskest dør-til-dør",
-  "category": "SAMFERDSEL",
-  "keywords": [
-    "flyplass",
-    "fagerlia",
-    "kjærstad",
-    "stokka",
-    "mosjøen",
-    "vefsn",
-    "samferdsel",
-    "oslo",
-    "vy"
-  ],
-  "highlight": "Jobbdagstur Mosjøen–Oslo S t/r (elbil, tidlig bestilling, inkl. Vy-tog t/r Gardermoen): Kjærstad 3 331 kr (7 t 45 min) · Fagerlia 3 668 kr (8 t 05 min) · Stokka 4 020 kr (9 t 55 min)",
-  "summary": "Sammenligning av jobbdagstur fra Mosjøen sentrum til Oslo S (inkl. standard Vy-tog t/r Gardermoen–Oslo S til 268 kr):\n\n- **Totalpris (tidlig / sen bestilling):**\n  - **Kjærstad (MJF):** **3 331 kr** (4–8 uker) / **5 931 kr** (1–5 dager)\n  - **Fagerlia (MQN):** **3 668 kr** (4–8 uker) / **6 368 kr** (1–5 dager)\n  - **Stokka (SSJ):** **4 020 kr** (4–8 uker) / **6 620 kr** (1–5 dager)\n- **Bakkekostnadene avgjør:** Bilkjøring (200 km t/r) og parkering ved Fagerlia koster **1 300 kr** (elbil), pluss **268 kr** i Vy-tog = **1 568 kr** før flybilletten er betalt. Via Kjærstad (12 km) er tilsvarende sum **531 kr** (263 kr bil/parkering + 268 kr tog). Flybilletten fra Fagerlia må være minst **1 037 kr** (elbil) til **1 099 kr** (fossilbil) billigere for å gå i null.\n- **Reisetid og arbeidstid i Oslo:** Dør-til-dør tar turen **7 t 45 min** (raskt bytte) eller **8 t 15 min** (trygt bytte) via Kjærstad, mot **8 t 05 min** via Fagerlia og **9 t 55 min** via Stokka. Via Kjærstad får man **9 t 05 min–9 t 35 min** i Oslo sentrum (retur kl. 19:05), mot **7 t 55 min** via Fagerlia (retur kl. 16:45).",
-  "image": "",
-  "articleUrl": "",
-  "articleLabel": "",
-  "source": "Ny flyplass Fagerlia vs Mosjøen og Stokka (Norwegians vinterprogram 2027/28, Widerøes vinterruter via Værnes, statens kjøregodtgjørelse 2026, BPS Nord, Avinor og Vy 2026)",
-  "updated": "2026-12-17",
-  "chart": {
-    "type": "bar",
-    "beginAtZero": true,
-    "stacked": true,
-    "labels": [
-      "Kjærstad (MJF)",
-      "Fagerlia (MQN)",
-      "Stokka (SSJ)"
+  {
+    "id": "dagstur-oslo-fagerlia-kjaerstad-stokka",
+    "title": "Dagstur til Oslo fra Mosjøen: Kjærstad er både billigst og raskest dør-til-dør",
+    "category": "SAMFERDSEL",
+    "keywords": [
+      "flyplass",
+      "fagerlia",
+      "kjærstad",
+      "stokka",
+      "mosjøen",
+      "vefsn",
+      "samferdsel",
+      "oslo",
+      "vy"
     ],
-    "datasets": [
-      {
-        "label": "Bil og parkering på Helgeland (elbil)",
-        "data": [
-          263,
-          1300,
-          952
-        ]
-      },
-      {
-        "label": "Standard tog t/r Gardermoen–Oslo S (Vy)",
-        "data": [
-          268,
-          268,
-          268
-        ]
-      },
-      {
-        "label": "Flybillett t/r (tidlig bestilling 4–8 uker)",
-        "data": [
-          2800,
-          2100,
-          2800
-        ]
-      }
-    ]
+    "highlight": "Jobbdagstur Mosjøen–Oslo S t/r (elbil, tidlig bestilling, inkl. Vy-tog t/r Gardermoen): Kjærstad 3 331 kr (7 t 45 min) · Fagerlia 3 668 kr (8 t 05 min) · Stokka 4 020 kr (9 t 55 min)",
+    "summary": "Sammenligning av jobbdagstur fra Mosjøen sentrum til Oslo S (inkl. standard Vy-tog t/r Gardermoen–Oslo S til 268 kr):\n\n- **Totalpris (tidlig / sen bestilling):**\n  - **Kjærstad (MJF):** **3 331 kr** (4–8 uker) / **5 931 kr** (1–5 dager)\n  - **Fagerlia (MQN):** **3 668 kr** (4–8 uker) / **6 368 kr** (1–5 dager)\n  - **Stokka (SSJ):** **4 020 kr** (4–8 uker) / **6 620 kr** (1–5 dager)\n- **Bakkekostnadene avgjør:** Bilkjøring (200 km t/r) og parkering ved Fagerlia koster **1 300 kr** (elbil), pluss **268 kr** i Vy-tog = **1 568 kr** før flybilletten er betalt. Via Kjærstad (12 km) er tilsvarende sum **531 kr** (263 kr bil/parkering + 268 kr tog). Flybilletten fra Fagerlia må være minst **1 037 kr** (elbil) til **1 099 kr** (fossilbil) billigere for å gå i null.\n- **Reisetid og arbeidstid i Oslo:** Dør-til-dør tar turen **7 t 45 min** (raskt bytte) eller **8 t 15 min** (trygt bytte) via Kjærstad, mot **8 t 05 min** via Fagerlia og **9 t 55 min** via Stokka. Via Kjærstad får man **9 t 05 min–9 t 35 min** i Oslo sentrum (retur kl. 19:05), mot **7 t 55 min** via Fagerlia (retur kl. 16:45).",
+    "image": "",
+    "articleUrl": "",
+    "articleLabel": "",
+    "source": "Ny flyplass Fagerlia vs Mosjøen og Stokka (Norwegians vinterprogram 2027/28, Widerøes vinterruter via Værnes, statens kjøregodtgjørelse 2026, BPS Nord, Avinor og Vy 2026)",
+    "updated": "2026-12-17",
+    "chart": {
+      "type": "bar",
+      "beginAtZero": true,
+      "stacked": true,
+      "labels": [
+        "Kjærstad (MJF)",
+        "Fagerlia (MQN)",
+        "Stokka (SSJ)"
+      ],
+      "datasets": [
+        {
+          "label": "Bil og parkering på Helgeland (elbil)",
+          "data": [
+            263,
+            1300,
+            952
+          ]
+        },
+        {
+          "label": "Standard tog t/r Gardermoen–Oslo S (Vy)",
+          "data": [
+            268,
+            268,
+            268
+          ]
+        },
+        {
+          "label": "Flybillett t/r (tidlig bestilling 4–8 uker)",
+          "data": [
+            2800,
+            2100,
+            2800
+          ]
+        }
+      ]
+    },
+    "note": "Gjelder jobbdagstur mandag–torsdag fra Mosjøen sentrum til Oslo S t/r med håndbagasje, elbil (statens sats 5,30 kr/km), 1 døgns parkering og standard tog t/r Gardermoen–Oslo S med Vy (268 kr; Flytoget er utelatt fordi det innlemmes i Vy). Ved fossilbil kommer bompenger på 62 kr (Fagerlia) og 146 kr (Stokka) i tillegg. Kjøretiden til Fagerlia er 2 t 40 min t/r mot 20 min til Kjærstad."
   },
-  "note": "Gjelder jobbdagstur mandag–torsdag fra Mosjøen sentrum til Oslo S t/r med håndbagasje, elbil (statens sats 5,30 kr/km), 1 døgns parkering og standard tog t/r Gardermoen–Oslo S med Vy (268 kr; Flytoget er utelatt fordi det innlemmes i Vy). Ved fossilbil kommer bompenger på 62 kr (Fagerlia) og 146 kr (Stokka) i tillegg. Kjøretiden til Fagerlia er 2 t 40 min t/r mot 20 min til Kjærstad."
-}
-,
-    {
+  {
     "id": "helt-arbeidsledige-vefsn-alstahaug-bronnoy-rana-landet",
     "title": "Arbeidsledighet i 2026: Vefsn og Brønnøy ligger lavest med 1,2 %",
     "category": "ARBEIDSLIV",
@@ -1500,7 +1498,7 @@
     },
     "note": "Tallene viser registrerte helt arbeidsledige i prosent av arbeidsstyrken per måned (ikke sesongjustert) fra januar til november 2026."
   },
- {
+  {
     "id": "befolkning-vefsn-alstahaug-rana",
     "title": "Befolkningsutvikling: Vefsn og Alstahaug vokser, mens Rana faller",
     "category": "DEMOGRAFI",
@@ -1670,8 +1668,8 @@
       ]
     },
     "note": "Inndelingen følger opptaksområdet til Helgelandssykehuset HF (11 kommuner sør for Korgfjellet og 6 i nord) for å vise utviklingen i arbeids- og befolkningsgrunnlaget rundt sykehusene. Bindal (Helse Nord-Trøndelag) og Meløy (Nordlandssykehuset/Salten) er derfor utelatt."
-  }, 
-   {
+  },
+  {
     "id": "ambulanse-kilometer-og-oppdragstid-2024-2025",
     "title": "Snittid per ambulansetur: Vefsn økte fra 96 til 167 minutter",
     "category": "HELSE",
@@ -1798,7 +1796,7 @@
     },
     "note": ""
   },
-{
+  {
     "id": "helsearbeidere-stat-og-kommune-2024-2025",
     "title": "Helsearbeidere i 2025: Sykehuset i Vefsn mistet 51, kommunen tok inn 19",
     "category": "HELSE",
@@ -2099,8 +2097,8 @@
       ]
     },
     "note": ""
-  },  
-    {
+  },
+  {
     "id": "flypassasjerer-helgeland-flyplasser-2025",
     "title": "Flypassasjerer på Helgeland: Brønnøysund størst totalt – sterk FOT-vekst i sør",
     "category": "SAMFERDSEL",
