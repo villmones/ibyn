@@ -82,7 +82,7 @@ Foretaket la til grunn at flytting av senger og vaktlinjer fra Mosjøen skulle g
 
 Også beredskapsargumentet har snudd. Mens eldre utredninger behandlet sykehusstruktur som et rent fredstidsspørsmål om driftseffektivitet, legger nyere analyser fra Forsvarets forskningsinstitutt (FFI), nasjonale sikkerhetsdokumenter og Helgelandssykehuset selv avgjørende vekt på sårbarhet og reservekapasitet.
 
-&gt; «… utviklingen mot «just-in-time»-logistikk og økt sentralisering har redusert beredskapsmarginene og forsterket mulige konsekvenser av globale forstyrrelser.» — *FFI-rapport 26/010: Nasjonal forsyningssikkerhet i krise og krig (5\. mars 2026)*
+> «… utviklingen mot «just-in-time»-logistikk og økt sentralisering har redusert beredskapsmarginene og forsterket mulige konsekvenser av globale forstyrrelser.» — *FFI-rapport 26/010: Nasjonal forsyningssikkerhet i krise og krig (5\. mars 2026)*
 
 FFI-rapport 26/010 peker på at når funksjoner og lagre samles på få steder, kan enkeltstående veibrudd, jernbanestans eller strømbrudd raskt slå ut forsyninger og tjenester over store områder. Rapporten trekker fram Nord-Norge som særlig utsatt fordi regionen mangler omkjøringsveier når hovedårene stenges – slik det skjedde da steinras ved Bjerka i 2024 stengte både E6 og Nordlandsbanen samtidig, og ved skredet på Levanger i 2025\. Også transportanalysene på Helgeland dokumenterer jevnlige stenginger i lange tunneler som Korgfjelltunnelen og Toventunnelen.
 
