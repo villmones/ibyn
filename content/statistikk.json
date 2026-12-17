@@ -1,4 +1,1256 @@
-[{
+[[
+  {
+    "id": "befolkningsutvikling-vefsn-2022-2026",
+    "title": "Befolkningen i Vefsn økte med 248 personer fra 2022 til 2026",
+    "category": "DEMOGRAFI",
+    "keywords": [
+      "befolkning",
+      "folketall",
+      "innbyggere",
+      "areal",
+      "vefsn",
+      "mosjøen"
+    ],
+    "highlight": "13 481 innbyggere per 1. januar 2026 (+248 personer / +1,9 % siden 2022)",
+    "summary": "Vefsn har hatt en jevn befolkningsvekst gjennom hele femårsperioden fra 2022 til 2026:\n\n- **Vekst hvert år:** Folketallet økte fra 13 233 innbyggere i 2022 til 13 481 i 2026.\n- **Størst hopp i 2023:** Den sterkeste årlige veksten kom fra 2023 til 2024, da befolkningen økte med 127 personer.\n- **Lav befolkningstetthet:** Kommunen har et landareal på 1 838 km², som tilsvarer 7 innbyggere per km² landareal.",
+    "image": "",
+    "articleUrl": "",
+    "articleLabel": "",
+    "source": "SSB tabell 11342: Areal og befolkning i kommuner, fylker og hele landet (2022–2026)",
+    "updated": "2026-12-17",
+    "chart": {
+      "type": "line",
+      "beginAtZero": false,
+      "stacked": false,
+      "labels": [
+        "2022",
+        "2023",
+        "2024",
+        "2025",
+        "2026"
+      ],
+      "datasets": [
+        {
+          "label": "Innbyggere per 1. januar (Vefsn)",
+          "data": [
+            13233,
+            13342,
+            13469,
+            13475,
+            13481
+          ]
+        }
+      ]
+    },
+    "note": "Folketall per 1. januar hvert år. Totalt areal inkludert ferskvann er 1 929 km², mens landarealet er 1 838 km²."
+  },
+  {
+    "id": "innenlandsk-nettoinnflytting-vefsn-2021-2025",
+    "title": "Innvandrere sikrer positiv innenlandsk nettoinnflytting til Vefsn",
+    "category": "DEMOGRAFI",
+    "keywords": [
+      "flytting",
+      "innflytting",
+      "utflytting",
+      "innvandrere",
+      "demografi",
+      "vefsn",
+      "mosjøen"
+    ],
+    "highlight": "Nettoinnflytting på +27 personer i 2025 (+40 innvandrere, −13 øvrig befolkning)",
+    "summary": "Innenlandske flyttinger mellom Vefsn og andre norske kommuner viser tydelige forskjeller mellom befolkningsgrupper:\n\n- **Samlet nettoinnflytting i pluss:** I 2025 hadde Vefsn en samlet innenlandsk nettoinnflytting på +27 personer, etter −14 i 2024.\n- **Innvandrere trekker opp:** Gruppen innvandrere og norskfødte med innvandrerforeldre hadde en nettoinnflytting på +110 i 2023, +38 i 2024 og +40 i 2025.\n- **Øvrig befolkning flytter ut:** For den øvrige befolkningen har nettoinnflyttingen vært negativ i fire av de fem siste årene (−53 i 2021, −42 i 2023, −52 i 2024 og −13 i 2025).",
+    "image": "",
+    "articleUrl": "",
+    "articleLabel": "",
+    "source": "SSB tabell 07210: Innenlandsk nettoinnflytting til kommuner, etter innvandrerkategori (2021–2025)",
+    "updated": "2026-12-17",
+    "chart": {
+      "type": "bar",
+      "beginAtZero": true,
+      "stacked": false,
+      "labels": [
+        "2021",
+        "2022",
+        "2023",
+        "2024",
+        "2025"
+      ],
+      "datasets": [
+        {
+          "label": "I alt",
+          "data": [
+            -81,
+            28,
+            68,
+            -14,
+            27
+          ]
+        },
+        {
+          "label": "Innvandrere og norskfødte med innvandrerforeldre",
+          "data": [
+            -28,
+            22,
+            110,
+            38,
+            40
+          ]
+        },
+        {
+          "label": "Øvrige befolkning",
+          "data": [
+            -53,
+            6,
+            -42,
+            -52,
+            -13
+          ]
+        }
+      ]
+    },
+    "note": "Omfatter kun innenlandsk flytting mellom norske kommuner. Inn- og utvandring til og fra utlandet inngår ikke."
+  },
+  {
+    "id": "elektrisk-kraftforbruk-vefsn-2021-2025",
+    "title": "Industrien står for 93,8 prosent av alt strømforbruk i Vefsn",
+    "category": "INDUSTRI",
+    "keywords": [
+      "kraft",
+      "strømforbruk",
+      "industri",
+      "sekundærnæringer",
+      "husholdninger",
+      "vefsn",
+      "mosjøen"
+    ],
+    "highlight": "3 398,6 GWh totalt forbruk i 2025 — hvorav 3 186,4 GWh i sekundærnæringer",
+    "summary": "Vefsn er en tung kraftkommune der industri og øvrige sekundærnæringer dominerer det totale strømforbruket fullstendig:\n\n- **Kraftig industridominans:** Sekundærnæringene brukte 3 186,4 GWh i 2025, tilsvarende 93,8 % av kommunens totale kraftforbruk.\n- **Økende forbruk:** Totalt forbruk av elektrisk kraft økte med 3,5 % fra 3 284,2 GWh i 2021 til 3 398,6 GWh i 2025.\n- **Husholdningene utgjør en liten andel:** Husholdninger brukte 126,0 GWh i 2025 (123,1 GWh i boliger og 2,8 GWh i hytter og fritidshus), mens tertiærnæringer brukte 76,0 GWh og primærnæringer 10,3 GWh.",
+    "image": "",
+    "articleUrl": "",
+    "articleLabel": "",
+    "source": "SSB tabell 14490: Forbruk av elektrisk kraft, etter forbrukergruppe (2021–2025)",
+    "updated": "2026-12-17",
+    "chart": {
+      "type": "bar",
+      "beginAtZero": true,
+      "stacked": true,
+      "labels": [
+        "2021",
+        "2022",
+        "2023",
+        "2024",
+        "2025"
+      ],
+      "datasets": [
+        {
+          "label": "Sekundærnæringer (GWh)",
+          "data": [
+            3073.4,
+            3070.2,
+            3073.8,
+            3135.7,
+            3186.4
+          ]
+        },
+        {
+          "label": "Husholdninger (GWh)",
+          "data": [
+            127.1,
+            123.1,
+            129.6,
+            124.8,
+            126.0
+          ]
+        },
+        {
+          "label": "Tertiærnæringer (GWh)",
+          "data": [
+            71.7,
+            68.1,
+            68.6,
+            75.4,
+            76.0
+          ]
+        },
+        {
+          "label": "Primærnæringer (GWh)",
+          "data": [
+            12.0,
+            11.0,
+            15.9,
+            10.1,
+            10.3
+          ]
+        }
+      ]
+    },
+    "note": "Sekundærnæringer omfatter industri, bergverk, kraftforsyning og bygg og anlegg. Tallene er målt i gigawattimer (GWh)."
+  },
+  {
+    "id": "inn-og-utpendling-vefsn-2021-2025",
+    "title": "Innpendlingsoverskuddet i Vefsn har krympet fra 249 til 4 personer",
+    "category": "ARBEIDSLIV",
+    "keywords": [
+      "pendling",
+      "innpendling",
+      "utpendling",
+      "sysselsatte",
+      "arbeidsplasser",
+      "vefsn",
+      "mosjøen"
+    ],
+    "highlight": "849 innpendlere og 845 utpendlere i 2025 (netto +4, ned fra +249 i 2021)",
+    "summary": "Vefsn har tradisjonelt hatt et klart overskudd av arbeidsplasser, men forskjellen mellom inn- og utpendling er nesten visket ut:\n\n- **Færre innpendlere:** Antall sysselsatte (15–74 år) som pendler inn til Vefsn falt fra 987 i 2021 til 849 i 2025.\n- **Flere utpendlere:** Samtidig økte antall vefsninger som pendler ut av kommunen fra 738 i 2021 til 845 i 2025.\n- **Stabilt arbeidsmarked:** Totalt var det 6 778 sysselsatte med arbeidssted i Vefsn og 6 774 sysselsatte bosatt i kommunen i 4. kvartal 2025.",
+    "image": "",
+    "articleUrl": "",
+    "articleLabel": "",
+    "source": "SSB tabell 11616: Inn- og utpendling for sysselsatte, etter kjønn og alder. 4. kvartal (2021–2025)",
+    "updated": "2026-12-17",
+    "chart": {
+      "type": "bar",
+      "beginAtZero": true,
+      "stacked": false,
+      "labels": [
+        "2021",
+        "2022",
+        "2023",
+        "2024",
+        "2025"
+      ],
+      "datasets": [
+        {
+          "label": "Innpendlere (15–74 år)",
+          "data": [
+            987,
+            969,
+            943,
+            825,
+            849
+          ]
+        },
+        {
+          "label": "Utpendlere (15–74 år)",
+          "data": [
+            738,
+            782,
+            789,
+            822,
+            845
+          ]
+        }
+      ]
+    },
+    "note": "Gjelder sysselsatte i alderen 15–74 år per 4. kvartal, summert for begge kjønn."
+  },
+  {
+    "id": "median-bruttoinntekt-vefsn-helgeland-2020-2024",
+    "title": "Medianinntekten i Vefsn passerte 530 000 kroner i 2024",
+    "category": "ØKONOMI",
+    "keywords": [
+      "inntekt",
+      "bruttoinntekt",
+      "skatt",
+      "helgeland",
+      "rana",
+      "alstahaug",
+      "brønnøy",
+      "vefsn"
+    ],
+    "highlight": "530 100 kr i median bruttoinntekt i Vefsn i 2024 (+25,3 % siden 2020)",
+    "summary": "Inntektsnivået for bosatte i Vefsn ligger tett oppunder Rana og tydelig over Alstahaug og Brønnøy:\n\n- **Sterk inntektsvekst:** Median bruttoinntekt for bosatte 17 år og eldre i Vefsn økte fra 423 100 kr i 2020 til 530 100 kr i 2024.\n- **Lønn og skatt:** Median personinntekt lønn var 364 700 kr i 2024, mens median fastsatt skatt var 107 300 kr.\n- **Regional sammenligning:** I 2024 lå Rana på 532 700 kr, Vefsn på 530 100 kr, Alstahaug på 519 900 kr og Brønnøy på 512 100 kr.",
+    "image": "",
+    "articleUrl": "",
+    "articleLabel": "",
+    "source": "SSB tabell 05671: Skattepliktig inntekt, fradrag og fastsatt skatt. Bosatte 17 år og eldre. Median (2020–2024)",
+    "updated": "2026-12-17",
+    "chart": {
+      "type": "line",
+      "beginAtZero": false,
+      "stacked": false,
+      "labels": [
+        "2020",
+        "2021",
+        "2022",
+        "2023",
+        "2024"
+      ],
+      "datasets": [
+        {
+          "label": "Vefsn (kr)",
+          "data": [
+            423100,
+            441400,
+            463900,
+            496500,
+            530100
+          ]
+        },
+        {
+          "label": "Rana (kr)",
+          "data": [
+            423900,
+            440700,
+            464700,
+            501100,
+            532700
+          ]
+        },
+        {
+          "label": "Alstahaug (kr)",
+          "data": [
+            414700,
+            430200,
+            450100,
+            480500,
+            519900
+          ]
+        },
+        {
+          "label": "Brønnøy (kr)",
+          "data": [
+            415100,
+            435500,
+            448300,
+            482900,
+            512100
+          ]
+        }
+      ]
+    },
+    "note": "Gjelder skattepliktig bruttoinntekt (median) for alle bosatte personer 17 år og eldre."
+  },
+  {
+    "id": "eiendomsskatt-vefsn-etter-kilde-2023-2025",
+    "title": "Vindkraftverk gir Vefsn nesten 16 millioner kroner i eiendomsskatt",
+    "category": "ØKONOMI",
+    "keywords": [
+      "eiendomsskatt",
+      "vindkraft",
+      "bolig",
+      "vannkraft",
+      "kommuneøkonomi",
+      "vefsn",
+      "mosjøen"
+    ],
+    "highlight": "54,9 mill. kr i samlet eiendomsskatt i 2025 — 29,0 % kommer fra vindkraftverk",
+    "summary": "Eiendomsskatten i Vefsn utgjorde 54,95 millioner kroner i 2025, med kraft og næring som den største inntektskilden:\n\n- **Boliger og fritidsboliger:** Innbrakte 22,81 mill. kr i 2025 (22,62 mill. kr fra boliger og 0,20 mill. kr fra fritidsboliger).\n- **Vindkraftverk økte kraftig:** Skatteinntektene fra vindkraftverk steg fra 13,03 mill. kr i 2023 til 15,94 mill. kr i både 2024 og 2025.\n- **Kraftnett, næring og vannkraft:** Kraftnett og næringseiendom m.m. bidro med 14,11 mill. kr i 2025 (ned fra 19,61 mill. kr i 2023), mens vannkraftanlegg ga 2,09 mill. kr.",
+    "image": "",
+    "articleUrl": "",
+    "articleLabel": "",
+    "source": "SSB tabell 14674: Eiendomsskatt (2023–2025)",
+    "updated": "2026-12-17",
+    "chart": {
+      "type": "bar",
+      "beginAtZero": true,
+      "stacked": true,
+      "labels": [
+        "2023",
+        "2024",
+        "2025"
+      ],
+      "datasets": [
+        {
+          "label": "Boliger og fritidsboliger (1 000 kr)",
+          "data": [
+            22743,
+            22907,
+            22814
+          ]
+        },
+        {
+          "label": "Vindkraftverk (1 000 kr)",
+          "data": [
+            13027,
+            15935,
+            15937
+          ]
+        },
+        {
+          "label": "Kraftnett og næringseiendom m.m. (1 000 kr)",
+          "data": [
+            19613,
+            16977,
+            14112
+          ]
+        },
+        {
+          "label": "Vannkraftanlegg (1 000 kr)",
+          "data": [
+            2782,
+            2259,
+            2086
+          ]
+        }
+      ]
+    },
+    "note": "Tallene i grafen er oppgitt i tusen kroner. Gjennomsnittlig årlig eiendomsskatt for boliger i Vefsn var 5 061 kr i 2023–2025."
+  },
+  {
+    "id": "kommuneokonomi-gjeld-og-investeringer-vefsn-2021-2025",
+    "title": "Kraftig investeringsløft sender Vefsns langsiktige gjeld til 142 prosent",
+    "category": "ØKONOMI",
+    "keywords": [
+      "kommuneøkonomi",
+      "gjeld",
+      "investeringer",
+      "egenkapital",
+      "kostra",
+      "vefsn",
+      "mosjøen"
+    ],
+    "highlight": "Brutto investeringer økte til 37,4 % av driftsinntektene i 2025 (langsiktig gjeld: 142,0 %)",
+    "summary": "Nøkkeltall for kommunekonsernet i Vefsn viser en tydelig økning i investeringer og gjeld de siste årene:\n\n- **Investeringsboom:** Brutto investeringsutgifter i prosent av brutto driftsinntekter steg fra 7,9 % i 2021 og 12,0 % i 2023 til 37,4 % i 2025.\n- **Høyere gjeldsgrad:** Langsiktig gjeld (ekskl. pensjonsforpliktelser) økte fra 113,7 % av brutto driftsinntekter i 2021 til 142,0 % i 2025.\n- **Tynnere buffer:** Fri egenkapital i drift falt samtidig fra 14,5 % i 2022 til 7,9 % av brutto driftsinntekter i 2025.",
+    "image": "",
+    "articleUrl": "",
+    "articleLabel": "",
+    "source": "SSB tabell 12134: Utvalgte nøkkeltall for kommuneregnskap, kommunekonsern (2021–2025)",
+    "updated": "2026-12-17",
+    "chart": {
+      "type": "line",
+      "beginAtZero": true,
+      "stacked": false,
+      "labels": [
+        "2021",
+        "2022",
+        "2023",
+        "2024",
+        "2025"
+      ],
+      "datasets": [
+        {
+          "label": "Langsiktig gjeld eks. pensjon (% av driftsinnt.)",
+          "data": [
+            113.7,
+            114.1,
+            115.0,
+            122.6,
+            142.0
+          ]
+        },
+        {
+          "label": "Brutto investeringsutgifter (% av driftsinnt.)",
+          "data": [
+            7.9,
+            9.2,
+            12.0,
+            23.1,
+            37.4
+          ]
+        },
+        {
+          "label": "Fri egenkapital drift (% av driftsinnt.)",
+          "data": [
+            13.8,
+            14.5,
+            12.2,
+            9.0,
+            7.9
+          ]
+        }
+      ]
+    },
+    "note": "Tallene gjelder Vefsn kommunekonsern (konsolidert regnskap) målt i prosent av brutto driftsinntekter."
+  },
+  {
+    "id": "kvadratmeterpris-bolig-vefsn-2025-2026",
+    "title": "Blokkleiligheter i Vefsn koster 2,5 ganger mer per kvadratmeter enn eneboliger",
+    "category": "BOLIG",
+    "keywords": [
+      "boligpriser",
+      "kvadratmeterpris",
+      "enebolig",
+      "leilighet",
+      "boligmarked",
+      "vefsn",
+      "mosjøen"
+    ],
+    "highlight": "44 965 kr/m² for blokkleiligheter mot 17 565 kr/m² for eneboliger i 3. kvartal 2026",
+    "summary": "Prisforskjellen mellom leiligheter og eneboliger i Vefsn har økt markant gjennom det siste året:\n\n- **Prisvekst på leiligheter:** Gjennomsnittlig kvadratmeterpris for blokkleiligheter steg fra 38 023 kr i 3. kvartal 2025 til 44 965 kr i 3. kvartal 2026.\n- **Stabile eneboligpriser:** Eneboliger lå på 17 565 kr/m² i 3. kvartal 2026 (27 omsetninger), etter en topp på 21 893 kr/m² i 2. kvartal 2026.\n- **Samlet snittpris:** For alle boligtyper samlet var gjennomsnittsprisen 24 921 kr/m² i 3. kvartal 2026, med 45 omsetninger.",
+    "image": "",
+    "articleUrl": "",
+    "articleLabel": "",
+    "source": "SSB tabell 14310: Gjennomsnittlig kvadratmeterpris og antall omsetninger, etter boligtype (2025K3–2026K3)",
+    "updated": "2026-12-17",
+    "chart": {
+      "type": "line",
+      "beginAtZero": false,
+      "stacked": false,
+      "labels": [
+        "2025K3",
+        "2025K4",
+        "2026K1",
+        "2026K2",
+        "2026K3"
+      ],
+      "datasets": [
+        {
+          "label": "Blokkleiligheter (kr/m²)",
+          "data": [
+            38023,
+            37378,
+            39224,
+            41372,
+            44965
+          ]
+        },
+        {
+          "label": "Alle boligtyper (kr/m²)",
+          "data": [
+            27494,
+            25873,
+            30053,
+            28890,
+            24921
+          ]
+        },
+        {
+          "label": "Eneboliger (kr/m²)",
+          "data": [
+            18200,
+            17652,
+            18770,
+            21893,
+            17565
+          ]
+        }
+      ]
+    },
+    "note": "Kvartalstall kan svinge betydelig i kommuner med få omsetninger, særlig for blokkleiligheter (11–20 omsetninger per kvartal i perioden)."
+  },
+  {
+    "id": "fastlegetjenesten-vefsn-2021-2025",
+    "title": "Over 37 000 fastlegekonsultasjoner i året — men to lister mangler fast lege",
+    "category": "HELSE",
+    "keywords": [
+      "fastlege",
+      "helse",
+      "konsultasjoner",
+      "pasienter",
+      "leger",
+      "vefsn",
+      "mosjøen"
+    ],
+    "highlight": "37 277 konsultasjoner i 2025 (2,77 per innbygger) og 11 996 pasienter på liste med lege",
+    "summary": "Fastlegetjenesten i Vefsn har høy aktivitet, men har hatt ubesatte lister hvert år siden 2022:\n\n- **Stabilt besøkstall:** Bosatte i Vefsn hadde 37 277 fastlegekonsultasjoner i både 2024 og 2025, tilsvarende 2,77 konsultasjoner per innbygger.\n- **Lister uten fast lege:** Av totalt 15 fastlegeavtaler i 2025 var 13 besatt med fast lege og 2 sto uten fast lege.\n- **Nedgang i dekte listeplasser:** Antall pasienter på fastlegeliste med lege falt fra 13 337 i 2021 til 11 996 i 2025.",
+    "image": "",
+    "articleUrl": "",
+    "articleLabel": "",
+    "source": "SSB tabell 12005: Fastlegelister og fastlegekonsultasjoner (2021–2025)",
+    "updated": "2026-12-17",
+    "chart": {
+      "type": "line",
+      "beginAtZero": false,
+      "stacked": false,
+      "labels": [
+        "2021",
+        "2022",
+        "2023",
+        "2024",
+        "2025"
+      ],
+      "datasets": [
+        {
+          "label": "Fastlegekonsultasjoner (bostedskommune)",
+          "data": [
+            36691,
+            36598,
+            36614,
+            37277,
+            37277
+          ]
+        },
+        {
+          "label": "Pasienter på fastlegeliste med lege",
+          "data": [
+            13337,
+            11842,
+            11788,
+            12165,
+            11996
+          ]
+        }
+      ]
+    },
+    "note": "Konsultasjonstallene viser antall konsultasjoner for pasienter bosatt i Vefsn, uavhengig av hvilken kommune legen praktiserer i."
+  },
+  {
+    "id": "kommunale-veier-vefsn-2021-2025",
+    "title": "Over halvparten av Vefsns kommunale veier mangler fast dekke",
+    "category": "SAMFERDSEL",
+    "keywords": [
+      "vei",
+      "kommunal vei",
+      "grusvei",
+      "gatebelysning",
+      "sykkelvei",
+      "samferdsel",
+      "vefsn"
+    ],
+    "highlight": "220 km kommunal vei i 2025 — 112 km (50,9 %) uten fast dekke og 23 km tilrettelagt for syklende",
+    "summary": "Vefsn kommune forvalter 220 kilometer kommunal vei, der andelen grusvei har gått noe ned de siste årene:\n\n- **Halvparten uten asfalt:** Lengden på det kommunale veinettet uten fast dekke ble redusert fra 131 km i 2021 til 112 km i 2025.\n- **Stabil gatebelysning:** 106 km av de kommunale veiene og gatene har gatebelysning, med driftsutgifter på 2,16 mill. kr i 2025.\n- **Sykkeltilbud:** 23 km er tilrettelagt for syklende i kommunal regi i 2025 (opp fra 22 km i 2021–2024).",
+    "image": "",
+    "articleUrl": "",
+    "articleLabel": "",
+    "source": "SSB tabell 11814: Kommunale veier, utvalgte kjennetegn (2021–2025)",
+    "updated": "2026-12-17",
+    "chart": {
+      "type": "bar",
+      "beginAtZero": true,
+      "stacked": false,
+      "labels": [
+        "2021",
+        "2022",
+        "2023",
+        "2024",
+        "2025"
+      ],
+      "datasets": [
+        {
+          "label": "Kommunal vei i alt (km)",
+          "data": [
+            228,
+            228,
+            223,
+            219,
+            220
+          ]
+        },
+        {
+          "label": "Uten fast dekke (km)",
+          "data": [
+            131,
+            131,
+            126,
+            111,
+            112
+          ]
+        },
+        {
+          "label": "Med gatebelysning (km)",
+          "data": [
+            106,
+            106,
+            106,
+            106,
+            106
+          ]
+        },
+        {
+          "label": "Tilrettelagt for syklende (km)",
+          "data": [
+            22,
+            22,
+            22,
+            22,
+            23
+          ]
+        }
+      ]
+    },
+    "note": "Omfatter kun kommunale veier og gater som Vefsn kommune har ansvar for, ikke riks-, fylkes- eller privatveier."
+  },
+  {
+    "id": "eierstatus-husholdninger-vefsn-2025",
+    "title": "Tre av fire husholdninger i Vefsn eier sin egen bolig",
+    "category": "BOLIG",
+    "keywords": [
+      "eierstatus",
+      "selveier",
+      "leier",
+      "borettslag",
+      "husholdninger",
+      "bolig",
+      "vefsn"
+    ],
+    "highlight": "75,9 % eier bolig i 2025 (60,8 % selveier og 15,1 % andels-/aksjeeier), mens 24,1 % leier",
+    "summary": "Eierforholdene blant de 6 553 husholdningene i Vefsn har holdt seg svært stabile fra 2021 til 2025:\n\n- **Selveier dominerer:** 3 985 husholdninger (60,8 %) eide egen selveierbolig i 2025.\n- **Borettslag og aksjeeier:** 989 husholdninger (15,1 %) bodde i andels- eller aksjeeierbolig, opp fra 916 (14,4 %) i 2021.\n- **Leiemarkedet:** 1 579 husholdninger (24,1 %) leide bolig i 2025, sammenlignet med 1 536 (24,1 %) i 2021.",
+    "image": "",
+    "articleUrl": "",
+    "articleLabel": "",
+    "source": "SSB tabell 14891: Eierstatus. Husholdninger (2021–2025)",
+    "updated": "2026-12-17",
+    "chart": {
+      "type": "doughnut",
+      "labels": [
+        "Selveier (%)",
+        "Leier (%)",
+        "Andels- eller aksjeeier (%)"
+      ],
+      "datasets": [
+        {
+          "label": "Andel husholdninger i 2025 (%)",
+          "data": [
+            60.8,
+            24.1,
+            15.1
+          ]
+        }
+      ]
+    },
+    "note": "Gjelder alle privathusholdninger i Vefsn i 2025 (6 553 husholdninger totalt)."
+  },
+  {
+    "id": "aarsverk-omsorgstjenestene-vefsn-2021-2025",
+    "title": "Kraftig vekst i omsorgsårsverk: 107 flere årsverk i Vefsn siden 2021",
+    "category": "HELSE",
+    "keywords": [
+      "omsorg",
+      "årsverk",
+      "sykepleiere",
+      "helsefagarbeidere",
+      "helse",
+      "vefsn",
+      "mosjøen"
+    ],
+    "highlight": "556 avtalte årsverk i 2025 (+23,8 % fra 449 årsverk i 2021)",
+    "summary": "Bemanningen i de kommunale omsorgstjenestene i Vefsn økte markant fra 2021 til 2025, særlig blant pleiemedarbeidere:\n\n- **Sterk vekst i 2025:** Totalt antall avtalte årsverk steg fra 449 i 2021 og 495 i 2024 til 556 i 2025.\n- **Hjemmehjelper og pleiemedarbeidere økte mest:** Denne gruppen vokste fra 133 årsverk i 2021 til 219 årsverk i 2025 (+64,7 %).\n- **Fagpersonell:** Helsefagarbeidere utgjorde 164 årsverk i 2025, mens sykepleiere og spesialsykepleiere sto for 79 årsverk (70 + 9).",
+    "image": "",
+    "articleUrl": "",
+    "articleLabel": "",
+    "source": "SSB tabell 14533: Årsverk i omsorgstjenestene, etter yrke (2021–2025)",
+    "updated": "2026-12-17",
+    "chart": {
+      "type": "bar",
+      "beginAtZero": true,
+      "stacked": true,
+      "labels": [
+        "2021",
+        "2022",
+        "2023",
+        "2024",
+        "2025"
+      ],
+      "datasets": [
+        {
+          "label": "Hjemmehjelper og pleiemedarbeidere",
+          "data": [
+            133,
+            177,
+            195,
+            189,
+            219
+          ]
+        },
+        {
+          "label": "Helsefagarbeidere mv.",
+          "data": [
+            161,
+            166,
+            163,
+            159,
+            164
+          ]
+        },
+        {
+          "label": "Sykepleiere og spesialsykepleiere",
+          "data": [
+            84,
+            89,
+            84,
+            63,
+            79
+          ]
+        },
+        {
+          "label": "Øvrige yrker og ledelse",
+          "data": [
+            71,
+            65,
+            61,
+            84,
+            94
+          ]
+        }
+      ]
+    },
+    "note": "Tallene viser avtalte årsverk i kommunale omsorgstjenester per år."
+  },
+  {
+    "id": "barn-med-barnevernstiltak-vefsn-2021-2025",
+    "title": "Færre barn med barnevernstiltak i Vefsn: Ned 29 prosent siden 2021",
+    "category": "HELSE",
+    "keywords": [
+      "barnevern",
+      "barn",
+      "omsorgstiltak",
+      "hjelpetiltak",
+      "vefsn",
+      "mosjøen"
+    ],
+    "highlight": "71 barn med tiltak ved utgangen av 2025 (ned fra 100 barn i 2021)",
+    "summary": "Antall barn med barnevernstiltak per 31. desember i Vefsn har gått betydelig ned i løpet av femårsperioden:\n\n- **Tydelig nedgang:** Totalt hadde 71 barn barnevernstiltak ved utgangen av 2025, mot 100 barn i 2021 (bunnpunktet var 59 barn i 2023).\n- **Hjelpetiltak utgjør flertallet:** 49 barn mottok hjelpe-, akutt- eller atferdstiltak i 2025, ned fra 72 i 2021.\n- **Jevn nedgang i omsorgstiltak:** Antall barn med omsorgstiltak har falt gradvis fra 28 i 2021 til 22 i både 2024 og 2025.",
+    "image": "",
+    "articleUrl": "",
+    "articleLabel": "",
+    "source": "SSB tabell 04443: Barn med barnevernstiltak per 31.12., etter omsorgs-/hjelpetiltak (2021–2025)",
+    "updated": "2026-12-17",
+    "chart": {
+      "type": "bar",
+      "beginAtZero": true,
+      "stacked": true,
+      "labels": [
+        "2021",
+        "2022",
+        "2023",
+        "2024",
+        "2025"
+      ],
+      "datasets": [
+        {
+          "label": "Hjelpetiltak, akutt- og atferdstiltak",
+          "data": [
+            72,
+            63,
+            35,
+            52,
+            49
+          ]
+        },
+        {
+          "label": "Omsorgstiltak",
+          "data": [
+            28,
+            26,
+            24,
+            22,
+            22
+          ]
+        }
+      ]
+    },
+    "note": "Gjelder antall barn med aktive barnevernstiltak per 31. desember hvert år."
+  },
+  {
+    "id": "vedvarende-lavinntekt-vefsn-2018-2024",
+    "title": "875 personer i Vefsn lever i husholdninger med vedvarende lavinntekt",
+    "category": "ØKONOMI",
+    "keywords": [
+      "lavinntekt",
+      "fattigdom",
+      "eu-skala",
+      "barn",
+      "eldre",
+      "økonomi",
+      "vefsn"
+    ],
+    "highlight": "7,0 % av befolkningen (875 personer) i 2022–2024 — høyest andel blant eldre 67+ (8,7 %)",
+    "summary": "Andelen personer med vedvarende lavinntekt i Vefsn har ligget stabilt rundt 7 prosent over tid, men med klare aldersforskjeller:\n\n- **Samlet nivå:** 875 personer (7,0 %) tilhørte husholdninger med vedvarende lavinntekt i treårsperioden 2022–2024.\n- **Eldre og unge voksne:** Andelen var høyest blant personer 67 år og eldre med 8,7 % (235 personer) og blant 18–34-åringer med 8,5 % (201 personer).\n- **Barn i lavinntekt:** 151 barn (0–17 år) levde i husholdninger med vedvarende lavinntekt i 2022–2024, tilsvarende 7,0 %.",
+    "image": "",
+    "articleUrl": "",
+    "articleLabel": "",
+    "source": "SSB tabell 12944: Personer i husholdninger med vedvarende lavinntekt (EU-skala 60 prosent), etter alder (2018–2024)",
+    "updated": "2026-12-17",
+    "chart": {
+      "type": "bar",
+      "beginAtZero": true,
+      "stacked": false,
+      "labels": [
+        "2018-2020",
+        "2019-2021",
+        "2020-2022",
+        "2021-2023",
+        "2022-2024"
+      ],
+      "datasets": [
+        {
+          "label": "Alle aldre (%)",
+          "data": [
+            7.0,
+            6.8,
+            6.9,
+            6.6,
+            7.0
+          ]
+        },
+        {
+          "label": "0–17 år (%)",
+          "data": [
+            7.1,
+            6.9,
+            6.9,
+            6.8,
+            7.0
+          ]
+        },
+        {
+          "label": "67 år og eldre (%)",
+          "data": [
+            8.3,
+            8.6,
+            8.9,
+            8.5,
+            8.7
+          ]
+        }
+      ]
+    },
+    "note": "Vedvarende lavinntekt måles over treårsperioder etter EU-skalaen (under 60 % av nasjonal medianinntekt etter skatt per forbruksenhet)."
+  },
+  {
+    "id": "uforetrygdede-etter-utdanning-vefsn-2021-2025",
+    "title": "Færre uføretrygdede i Vefsn, men nesten 3 av 10 med kun grunnskole er uføre",
+    "category": "ARBEIDSLIV",
+    "keywords": [
+      "uføretrygd",
+      "utdanning",
+      "trygd",
+      "arbeidsliv",
+      "vefsn",
+      "mosjøen"
+    ],
+    "highlight": "1 300 uføretrygdede i 2025 (15,6 %, ned fra 16,8 % i 2021) — 29,4 % med grunnskole mot 8,6 % med høyere utdanning",
+    "summary": "Antall uføretrygdede i Vefsn har gått ned hvert år siden 2021, men utdanningsnivået gir svært ulike utslag:\n\n- **Nedgang samlet:** Antall uføretrygdede falt fra 1 401 personer (16,8 % av befolkningen) i 2021 til 1 300 personer (15,6 %) i 2025.\n- **Grunnskole skiller seg ut:** Blant innbyggere med grunnskole som høyeste utdanning var 29,4 % (527 personer) uføretrygdet i 2025.\n- **Halvert eller lavere med utdanning:** Andelen var 14,4 % (533 personer) blant dem med videregående skole og 8,6 % (220 personer) blant dem med universitets- eller høgskoleutdanning.",
+    "image": "",
+    "articleUrl": "",
+    "articleLabel": "",
+    "source": "SSB tabell 11716: Uføretrygdede, etter utdanningsnivå (2021–2025)",
+    "updated": "2026-12-17",
+    "chart": {
+      "type": "bar",
+      "beginAtZero": true,
+      "stacked": false,
+      "labels": [
+        "2021",
+        "2022",
+        "2023",
+        "2024",
+        "2025"
+      ],
+      "datasets": [
+        {
+          "label": "Grunnskolenivå (%)",
+          "data": [
+            29.4,
+            29.4,
+            29.0,
+            29.4,
+            29.4
+          ]
+        },
+        {
+          "label": "Totalt alle nivåer (%)",
+          "data": [
+            16.8,
+            16.4,
+            16.1,
+            15.9,
+            15.6
+          ]
+        },
+        {
+          "label": "Videregående skolenivå (%)",
+          "data": [
+            15.8,
+            15.6,
+            15.4,
+            14.9,
+            14.4
+          ]
+        },
+        {
+          "label": "Universitets- og høgskolenivå (%)",
+          "data": [
+            8.6,
+            8.5,
+            8.4,
+            8.6,
+            8.6
+          ]
+        }
+      ]
+    },
+    "note": "Viser uføretrygdede i prosent av befolkningen i aktuell alders- og utdanningsgruppe."
+  },
+  {
+    "id": "mottakere-arbeidsavklaringspenger-vefsn-2021-2025",
+    "title": "Flere unge i Vefsn mottar arbeidsavklaringspenger",
+    "category": "ARBEIDSLIV",
+    "keywords": [
+      "aap",
+      "arbeidsavklaringspenger",
+      "unge",
+      "helse",
+      "arbeidsliv",
+      "vefsn"
+    ],
+    "highlight": "454 AAP-mottakere i 2025 (5,4 % av befolkningen 18–67 år) — opp fra 387 (4,6 %) i 2021",
+    "summary": "Antall mottakere av arbeidsavklaringspenger (AAP) i Vefsn har økt jevnt fra 2021 til 2025, drevet særlig av unge voksne:\n\n- **Jevn økning:** Totalt steg antallet AAP-mottakere (18–67 år) fra 387 i 2021 til 454 i 2025 (+17,3 %).\n- **Unge voksne øker mest:** I aldersgruppen 18–34 år økte antallet fra 121 (4,3 %) i 2021 til 158 (5,8 %) i 2025.\n- **Eldre og middelaldrende:** Blant 35–54-åringer var andelen 5,6 % (179 personer) i 2025, mens 55–67-åringene lå på 4,8 % (117 personer).",
+    "image": "",
+    "articleUrl": "",
+    "articleLabel": "",
+    "source": "SSB tabell 13061: Mottakere av arbeidsavklaringspenger, etter alder (2021–2025)",
+    "updated": "2026-12-17",
+    "chart": {
+      "type": "line",
+      "beginAtZero": true,
+      "stacked": false,
+      "labels": [
+        "2021",
+        "2022",
+        "2023",
+        "2024",
+        "2025"
+      ],
+      "datasets": [
+        {
+          "label": "18–34 år (%)",
+          "data": [
+            4.3,
+            4.4,
+            5.1,
+            5.8,
+            5.8
+          ]
+        },
+        {
+          "label": "35–54 år (%)",
+          "data": [
+            5.5,
+            5.7,
+            5.0,
+            5.1,
+            5.6
+          ]
+        },
+        {
+          "label": "18–67 år i alt (%)",
+          "data": [
+            4.6,
+            4.8,
+            5.0,
+            5.2,
+            5.4
+          ]
+        },
+        {
+          "label": "55–67 år (%)",
+          "data": [
+            3.9,
+            4.1,
+            4.8,
+            4.7,
+            4.8
+          ]
+        }
+      ]
+    },
+    "note": "Prosentandelene viser mottakere av arbeidsavklaringspenger i prosent av befolkningen i samme aldersgruppe."
+  },
+  {
+    "id": "sysselsetting-kjonn-vefsn-2021-2025",
+    "title": "Over 80 prosent av menn i arbeidsfør alder i Vefsn er i jobb",
+    "category": "ARBEIDSLIV",
+    "keywords": [
+      "sysselsetting",
+      "arbeidsliv",
+      "kjønn",
+      "menn",
+      "kvinner",
+      "vefsn",
+      "mosjøen"
+    ],
+    "highlight": "77,6 % sysselsatte (20–66 år) i 2025: 80,5 % av mennene og 74,5 % av kvinnene",
+    "summary": "Sysselsettingsgraden blant bosatte i Vefsn i alderen 20–66 år har holdt seg høy og stabil de siste årene:\n\n- **6 133 i arbeid:** Av 7 901 bosatte i aldersgruppen 20–66 år var 6 133 personer sysselsatt i 4. kvartal 2025 (77,6 %, opp fra 77,4 % i 2021).\n- **Menn jobber i noe høyere grad:** 3 286 av 4 082 menn (80,5 %) var sysselsatt i 2025.\n- **Kvinner tett bak:** 2 847 av 3 819 kvinner (74,5 %) var sysselsatt i 2025, et gap på 6,0 prosentpoeng.",
+    "image": "",
+    "articleUrl": "",
+    "articleLabel": "",
+    "source": "SSB tabell 11618: Befolkning og sysselsatte, etter kjønn og alder. 4. kvartal (2021–2025)",
+    "updated": "2026-12-17",
+    "chart": {
+      "type": "line",
+      "beginAtZero": false,
+      "stacked": false,
+      "labels": [
+        "2021",
+        "2022",
+        "2023",
+        "2024",
+        "2025"
+      ],
+      "datasets": [
+        {
+          "label": "Menn 20–66 år (%)",
+          "data": [
+            79.7,
+            81.1,
+            79.6,
+            79.7,
+            80.5
+          ]
+        },
+        {
+          "label": "Begge kjønn 20–66 år (%)",
+          "data": [
+            77.4,
+            78.9,
+            77.1,
+            77.4,
+            77.6
+          ]
+        },
+        {
+          "label": "Kvinner 20–66 år (%)",
+          "data": [
+            74.9,
+            76.5,
+            74.5,
+            75.1,
+            74.5
+          ]
+        }
+      ]
+    },
+    "note": "Prosentandelene er beregnet fra antall sysselsatte bosatt i kommunen delt på befolkningen i alderen 20–66 år per 4. kvartal."
+  },
+  {
+    "id": "bedrifter-storrelse-sektor-vefsn-2022-2026",
+    "title": "Næringslivet i Vefsn: Nesten 6 av 10 bedrifter har ingen ansatte",
+    "category": "INDUSTRI",
+    "keywords": [
+      "bedrifter",
+      "næringsliv",
+      "ansatte",
+      "sektor",
+      "foretak",
+      "vefsn",
+      "mosjøen"
+    ],
+    "highlight": "1 312 bedrifter i 2026 — 762 uten ansatte (58,1 %) og 4 bedrifter med 100+ ansatte",
+    "summary": "Bedriftsstrukturen i Vefsn domineres av enkeltpersonforetak og små virksomheter, men med noen få store hjørnesteinsbedrifter:\n\n- **Små enheter dominerer:** Av 1 312 bedrifter i 2026 hadde 762 ingen ansatte og 255 hadde 1–4 ansatte (til sammen 77,5 %).\n- **Mellomstore og store:** 274 bedrifter hadde mellom 5 og 49 ansatte, 17 hadde 50–99 ansatte, 2 hadde 100–249 ansatte og 2 hadde 250 eller flere ansatte.\n- **Sektorfordeling:** 758 bedrifter var ikke-finansielle foretak, 443 var husholdninger/ideelle organisasjoner, 106 var offentlig forvaltning og 5 var finansielle foretak.",
+    "image": "",
+    "articleUrl": "",
+    "articleLabel": "",
+    "source": "SSB tabell 10308: Bedrifter, etter foretakenes sektor og antall ansatte (2022–2026)",
+    "updated": "2026-12-17",
+    "chart": {
+      "type": "bar",
+      "beginAtZero": true,
+      "stacked": false,
+      "labels": [
+        "Ingen ansatte",
+        "1–4 ansatte",
+        "5–9 ansatte",
+        "10–19 ansatte",
+        "20–49 ansatte",
+        "50+ ansatte"
+      ],
+      "datasets": [
+        {
+          "label": "Antall bedrifter i Vefsn (2026)",
+          "data": [
+            762,
+            255,
+            105,
+            99,
+            70,
+            21
+          ]
+        }
+      ]
+    },
+    "note": "Tall per 1. januar 2026 for alle sektorer samlet. Kategorien «50+ ansatte» slår sammen gruppene 50–99 (17), 100–249 (2) og 250+ (2)."
+  },
+  {
+    "id": "valgdeltakelse-kommunestyrevalg-vefsn-2019-2023",
+    "title": "Valgdeltakelsen i Vefsn falt til 59,5 prosent i lokalvalget 2023",
+    "category": "DEMOGRAFI",
+    "keywords": [
+      "valg",
+      "valgdeltakelse",
+      "kommunestyrevalg",
+      "demokrati",
+      "innvandrere",
+      "vefsn"
+    ],
+    "highlight": "59,5 % stemte i 2023 (ned fra 64,2 % i 2019) — kun 22,4 % blant utenlandske statsborgere",
+    "summary": "Færre vefsninger brukte stemmeretten ved kommunestyre- og fylkestingsvalget i 2023 enn i 2019, og forskjellene mellom velgergrupper økte:\n\n- **Bred nedgang:** Samlet valgdeltakelse sank med 4,7 prosentpoeng, fra 64,2 % i 2019 til 59,5 % i 2023 (58,9 % for menn og 60,1 % for kvinner).\n- **Norske statsborgere uten innvandrerbakgrunn:** Deltakelsen falt fra 66,0 % i 2019 til 62,0 % i 2023.\n- **Lav deltakelse blant innvandrere:** Blant norske statsborgere som er innvandrere falt deltakelsen fra 45,1 % til 34,8 %, og blant utenlandske statsborgere fra 30,7 % til 22,4 %.",
+    "image": "",
+    "articleUrl": "",
+    "articleLabel": "",
+    "source": "SSB tabell 12813: Kommunestyre- og fylkestingsvalget. Valgdeltakelse, etter kjønn og innvandringskategori (2019–2023)",
+    "updated": "2026-12-17",
+    "chart": {
+      "type": "bar",
+      "beginAtZero": true,
+      "stacked": false,
+      "labels": [
+        "Alle stemmeberettigede",
+        "Uten innvandrerbakgrunn",
+        "Norske statsborgere, innvandrere",
+        "Utenlandske statsborgere"
+      ],
+      "datasets": [
+        {
+          "label": "2019 (%)",
+          "data": [
+            64.2,
+            66.0,
+            45.1,
+            30.7
+          ]
+        },
+        {
+          "label": "2023 (%)",
+          "data": [
+            59.5,
+            62.0,
+            34.8,
+            22.4
+          ]
+        }
+      ]
+    },
+    "note": "Tall for norskfødte med innvandrerforeldre er prikket i kilden grunnet få observasjoner og inngår kun i totaltallet."
+  },
+  {
+    "id": "kommunale-veier-okonomi-vefsn-2021-2025",
+    "title": "Vedlikeholdsandelen på kommunale veier i Vefsn har falt fra 44 til 28,5 prosent",
+    "category": "SAMFERDSEL",
+    "keywords": [
+      "samferdsel",
+      "vei",
+      "vedlikehold",
+      "driftsutgifter",
+      "kostra",
+      "vefsn",
+      "mosjøen"
+    ],
+    "highlight": "207 291 kr i netto driftsutgifter per km vei i 2025 — vedlikeholdsandelen ned fra 44,4 % i 2021 til 28,5 %",
+    "summary": "Driftskostnadene per kilometer kommunal vei i Vefsn økte svakt fra 2021 til 2025, samtidig som en stadig mindre del går til vedlikehold:\n\n- **Over 207 000 kr per km:** Netto driftsutgifter til kommunale veier og gater per km steg fra 200 241 kr i 2021 til 207 291 kr i 2025.\n- **Kraftig fall i vedlikeholdsandel:** Andelen av driftsutgiftene som går til vedlikehold falt fra 44,4 % i 2021 til 28,5 % i 2025.\n- **Eksklusive avskrivninger:** Netto driftsutgifter ekskl. avskrivninger per km var 151 964 kr i 2025, mot 161 969 kr i 2021.",
+    "image": "",
+    "articleUrl": "",
+    "articleLabel": "",
+    "source": "SSB tabell 12183: Økonomi innen samferdsel (2021–2025)",
+    "updated": "2026-12-17",
+    "chart": {
+      "type": "line",
+      "beginAtZero": true,
+      "stacked": false,
+      "labels": [
+        "2021",
+        "2022",
+        "2023",
+        "2024",
+        "2025"
+      ],
+      "datasets": [
+        {
+          "label": "Vedlikeholdets andel av netto driftsutgifter (%)",
+          "data": [
+            44.4,
+            38.6,
+            30.6,
+            32.8,
+            28.5
+          ]
+        }
+      ]
+    },
+    "note": "Gjelder kommunale veier og gater i Vefsn. Netto driftsutgifter per km inkluderer avskrivninger."
+  }
+]
+  ,
+  {
   "id": "samhandling-tilsyn-klager-hsyk-2021-2026",
   "title": "Samhandlingsavvik, pasientklager og tilsyn i Helgelandssykehuset (2021–2026)",
   "category": "HELSE",
