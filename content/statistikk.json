@@ -1,5 +1,70 @@
-[
-{
+[{
+  "id": "samhandling-tilsyn-klager-hsyk-2021-2026",
+  "title": "Samhandlingsavvik, pasientklager og tilsyn i Helgelandssykehuset (2021–2026)",
+  "category": "HELSE",
+  "keywords": [
+    "samhandlingsavvik",
+    "tilsynssaker",
+    "pasientklager",
+    "helsenorge",
+    "statsforvalteren",
+    "helsetilsynet",
+    "npe",
+    "helgelandssykehuset"
+  ],
+  "highlight": "Kommunale samhandlingsavvik økte med 64 % i 1. halvår 2026 (fra 95 til 156), mens pasientklager via Helsenorge steg fra 7 i 2021 til 296 i 2025",
+  "summary": "Styrepapirene for 2025 og første halvår 2026 viser økt press i overgangen mellom sykehuset og kommunene, samtidig som flere pasienter klager digitalt:\n\n- **Flere avvik fra kommunene i 2026:** Innkommende samhandlingsavvik fra kommunene på Helgeland økte fra 95 i 1. halvår 2025 til 156 i 1. halvår 2026 (+64 %). I samme periode falt utgående samhandlingsavvik fra sykehuset til kommunene fra 26 til 9 (-65 %).\n- **22 tilsynssaker i 1. halvår 2026:** Sykehuset sendte 8 alvorlige § 3-3a-varsler til Statens helsetilsyn, og Statsforvalteren opprettet 14 tilsynssaker etter henvendelse fra pasient eller pårørende. Av 10 avsluttede saker konkluderte Statsforvalteren med brudd på kravet til forsvarlig virksomhet i 2 saker, mens 12 saker fortsatt var under behandling.\n- **Kraftig vekst i digitale klager og NPE-saker:** Fra 2021 til 2025 økte pasientklager via Helsenorge fra 7 til 296, og saker hos Norsk pasientskadeerstatning (NPE) steg fra 3 til 39. Samlede tilsynssaker (Statsforvalteren og tilsynsmyndighet) lå på 27 i 2025, mot 44 i 2021 og 51 i 2023.",
+  "image": "",
+  "articleUrl": "",
+  "articleLabel": "",
+  "source": "Helgelandssykehuset HF: Ledelsens gjennomgang 2025 (styresak 18-2026, tabell 9) og Kvalitetsrapport 1. halvår 2026 / styremøte 28.10.2026",
+  "updated": "2026-12-17",
+  "chart": {
+    "type": "bar",
+    "beginAtZero": true,
+    "labels": [
+      "2021",
+      "2022",
+      "2023",
+      "2024",
+      "2025"
+    ],
+    "datasets": [
+      {
+        "label": "Klager via Helsenorge",
+        "data": [
+          7,
+          2,
+          12,
+          61,
+          296
+        ]
+      },
+      {
+        "label": "NPE-saker (erstatning)",
+        "data": [
+          3,
+          1,
+          18,
+          26,
+          39
+        ]
+      },
+      {
+        "label": "Tilsyn (Statsforvalter + tilsynsmyndighet)",
+        "data": [
+          44,
+          38,
+          51,
+          21,
+          27
+        ]
+      }
+    ]
+  },
+  "note": "Grafen viser utviklingen per hele kalenderår fra tabell 9 i Ledelsens gjennomgang 2025 (klager registrert i Elements; tilsynssøylen summerer kategoriene Statsforvalter og Tilsynsmyndighet). I tillegg kommer klager direkte fra pasient/pårørende (19 i 2025) og via Pasient- og brukerombudet (2 i 2025). I 1. halvår 2026 var det fortsatt økning i Helsenorge-klager, samhandlingsavvik fra kommunene (156 mot 95) og § 3-3a-varsler (8)."
+}
+,{
   "id": "dagstur-oslo-fagerlia-kjaerstad-stokka",
   "title": "Dagstur til Oslo fra Mosjøen: Kjærstad er både billigst og raskest dør-til-dør",
   "category": "SAMFERDSEL",
