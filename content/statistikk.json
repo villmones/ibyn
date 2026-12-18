@@ -1315,65 +1315,66 @@
     "note": "Grafen viser utviklingen per hele kalenderår fra tabell 9 i Ledelsens gjennomgang 2025 (klager registrert i Elements; tilsynssøylen summerer kategoriene Statsforvalter og Tilsynsmyndighet). I tillegg kommer klager direkte fra pasient/pårørende (19 i 2025) og via Pasient- og brukerombudet (2 i 2025). I 1. halvår 2026 var det fortsatt økning i Helsenorge-klager, samhandlingsavvik fra kommunene (156 mot 95) og § 3-3a-varsler (8)."
   },
   {
-    "id": "dagstur-oslo-fagerlia-kjaerstad-stokka",
-    "title": "Dagstur til Oslo fra Mosjøen: Kjærstad er både billigst og raskest dør-til-dør",
-    "category": "SAMFERDSEL",
-    "keywords": [
-      "flyplass",
-      "fagerlia",
-      "kjærstad",
-      "stokka",
-      "mosjøen",
-      "vefsn",
-      "samferdsel",
-      "oslo",
-      "vy"
+  "id": "dagstur-oslo-fagerlia-kjaerstad-stokka",
+  "title": "Fagerlia billigere på fly – men bakkekostnader og kjøretid utfordrer dagsturen fra Mosjøen",
+  "category": "SAMFERDSEL",
+  "keywords": [
+    "flyplass",
+    "fagerlia",
+    "kjærstad",
+    "stokka",
+    "mosjøen",
+    "vefsn",
+    "samferdsel",
+    "oslo",
+    "vy",
+    "norwegian"
+  ],
+  "highlight": "Flybillett 1. nov. 2027: Fagerlia fra 1 630 kr t/r (1 t 20 min) mot Kjærstad fra ~3 886 kr t/r — men parkering og buss ved Fagerlia er ikke avklart",
+  "summary": "Billettslippet for Norwegians direkterute mellom Fagerlia (Mo i Rana) og Oslo (oppstart 29. oktober 2027) endrer prisbildet for flybillettene, mens bakkekostnader og reisetid fortsatt er uavklart for reisende fra Vefsn:\n\n- **Stor prisforskjell på flybillett (stikkprøve 1. nov. 2027):** Direktefly fra Fagerlia koster fra 815 kr én vei (1 630 kr t/r; avgang 06:55 og 16:05, retur 14:15 og 17:55). Tilsvarende kombinasjoner fra Kjærstad ligger fra ca. 3 886 kr t/r (under 4 000 kr) med mellomlanding (2 t 45 min–4+ t).\n- **Estimerte bakkekostnader avgjør knekkpunktet:** I den tidligere elbil- og togmodellen (inkl. 268 kr Vy-tog t/r Gardermoen–Oslo S) lå estimerte bakkekostnader på 1 300 kr for bil/parkering ved Fagerlia (200 km t/r) mot 263 kr via Kjærstad (12 km). En flybesparelse på ~2 256 kr er større enn tidligere beregnet knekkpunkt (1 037–1 099 kr), men parkering og flybuss ved Fagerlia er foreløpig ikke fastsatt.\n- **Tid og praktisk gjennomførbarhet:** Fagerlia gir kortere flytid (1 t 20 min) og en sen retur (17:55), men krever ca. 2 t 40 min kjøring t/r fra Mosjøen sentrum mot 20 min til Kjærstad.",
+  "image": "",
+  "articleUrl": "",
+  "articleLabel": "",
+  "source": "Helgelendingen (18.12.2026); Norwegians billettsalg 2027; Widerøes ruter via Værnes; statens kjøregodtgjørelse 2026; BPS Nord; Avinor og Vy 2026",
+  "updated": "2026-12-18",
+  "chart": {
+    "type": "bar",
+    "beginAtZero": true,
+    "stacked": true,
+    "labels": [
+      "Fagerlia (MQN, estimat)",
+      "Kjærstad (MJF, modell)",
+      "Stokka (SSJ, modell)"
     ],
-    "highlight": "Jobbdagstur Mosjøen–Oslo S t/r (elbil, tidlig bestilling, inkl. Vy-tog t/r Gardermoen): Kjærstad 3 331 kr (7 t 45 min) · Fagerlia 3 668 kr (8 t 05 min) · Stokka 4 020 kr (9 t 55 min)",
-    "summary": "Sammenligning av jobbdagstur fra Mosjøen sentrum til Oslo S (inkl. standard Vy-tog t/r Gardermoen–Oslo S til 268 kr):\n\n- **Totalpris (tidlig / sen bestilling):**\n  - **Kjærstad (MJF):** **3 331 kr** (4–8 uker) / **5 931 kr** (1–5 dager)\n  - **Fagerlia (MQN):** **3 668 kr** (4–8 uker) / **6 368 kr** (1–5 dager)\n  - **Stokka (SSJ):** **4 020 kr** (4–8 uker) / **6 620 kr** (1–5 dager)\n- **Bakkekostnadene avgjør:** Bilkjøring (200 km t/r) og parkering ved Fagerlia koster **1 300 kr** (elbil), pluss **268 kr** i Vy-tog = **1 568 kr** før flybilletten er betalt. Via Kjærstad (12 km) er tilsvarende sum **531 kr** (263 kr bil/parkering + 268 kr tog). Flybilletten fra Fagerlia må være minst **1 037 kr** (elbil) til **1 099 kr** (fossilbil) billigere for å gå i null.\n- **Reisetid og arbeidstid i Oslo:** Dør-til-dør tar turen **7 t 45 min** (raskt bytte) eller **8 t 15 min** (trygt bytte) via Kjærstad, mot **8 t 05 min** via Fagerlia og **9 t 55 min** via Stokka. Via Kjærstad får man **9 t 05 min–9 t 35 min** i Oslo sentrum (retur kl. 19:05), mot **7 t 55 min** via Fagerlia (retur kl. 16:45).",
-    "image": "",
-    "articleUrl": "",
-    "articleLabel": "",
-    "source": "Ny flyplass Fagerlia vs Mosjøen og Stokka (Norwegians vinterprogram 2027/28, Widerøes vinterruter via Værnes, statens kjøregodtgjørelse 2026, BPS Nord, Avinor og Vy 2026)",
-    "updated": "2026-12-17",
-    "chart": {
-      "type": "bar",
-      "beginAtZero": true,
-      "stacked": true,
-      "labels": [
-        "Kjærstad (MJF)",
-        "Fagerlia (MQN)",
-        "Stokka (SSJ)"
-      ],
-      "datasets": [
-        {
-          "label": "Bil og parkering på Helgeland (elbil)",
-          "data": [
-            263,
-            1300,
-            952
-          ]
-        },
-        {
-          "label": "Standard tog t/r Gardermoen–Oslo S (Vy)",
-          "data": [
-            268,
-            268,
-            268
-          ]
-        },
-        {
-          "label": "Flybillett t/r (tidlig bestilling 4–8 uker)",
-          "data": [
-            2800,
-            2100,
-            2800
-          ]
-        }
-      ]
-    },
-    "note": "Gjelder jobbdagstur mandag–torsdag fra Mosjøen sentrum til Oslo S t/r med håndbagasje, elbil (statens sats 5,30 kr/km), 1 døgns parkering og standard tog t/r Gardermoen–Oslo S med Vy (268 kr; Flytoget er utelatt fordi det innlemmes i Vy). Ved fossilbil kommer bompenger på 62 kr (Fagerlia) og 146 kr (Stokka) i tillegg. Kjøretiden til Fagerlia er 2 t 40 min t/r mot 20 min til Kjærstad."
+    "datasets": [
+      {
+        "label": "Estimert bil og parkering på Helgeland (elbil)",
+        "data": [
+          1300,
+          263,
+          952
+        ]
+      },
+      {
+        "label": "Standard tog t/r Gardermoen–Oslo S (Vy)",
+        "data": [
+          268,
+          268,
+          268
+        ]
+      },
+      {
+        "label": "Flybillett t/r (stikkprøve / modell)",
+        "data": [
+          1630,
+          3886,
+          2800
+        ]
+      }
+    ]
   },
+  "note": "Kombinerer stikkprøve av fra-priser for 1. november 2027 (Fagerlia 1 630 kr t/r; Kjærstad ~3 886 kr t/r basert på laveste oppgitte enkeltturer 2 034 + 1 852 kr) med tidligere modellanslag for elbil (5,30 kr/km), parkering og Vy-tog (268 kr). Stokka bruker fortsatt modellverdien (2 800 kr) i søylene. Avinor har per desember 2026 ikke avklart parkering eller flybuss ved Fagerlia (åpning 30. september 2027)."
+},
   {
     "id": "helt-arbeidsledige-vefsn-alstahaug-bronnoy-rana-landet",
     "title": "Arbeidsledighet i 2026: Vefsn og Brønnøy ligger lavest med 1,2 %",
