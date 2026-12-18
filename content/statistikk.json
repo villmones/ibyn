@@ -1,5 +1,55 @@
-[
-  {
+[{
+  "id": "flypriser-norwegian-november-2027-fagerlia-vaernes-bodo",
+  "title": "Norwegian i november 2027: Fagerlia starter lavest – men Trondheim og Bodø er ennå ikke på kampanje",
+  "category": "SAMFERDSEL",
+  "keywords": [
+    "flyplass",
+    "fagerlia",
+    "værnes",
+    "bodø",
+    "norwegian",
+    "flypriser",
+    "samferdsel",
+    "oslo"
+  ],
+  "highlight": "Nullpunktsmåling desember 2026 (26 felles flydager i nov. 2027, LowFare t/r): Fagerlia 1 540 kr · Trondheim 1 828 kr (+18,7 %) · Bodø 1 968 kr (+27,9 %)",
+  "summary": "En gjennomgang av Norwegians lavpriskalender 11 måneder før oppstart viser at Fagerlia–Oslo åpner lavere enn både Trondheim og Bodø – men prismønsteret avslører at markedet ikke har våknet ennå:\n\n- **Snittpris tur/retur (26 felles flydager uten lørdager):** Fagerlia ligger på **1 540 kr** (727 kr ut / 812 kr hjem), mot **1 828 kr** fra Trondheim (+289 kr) og **1 968 kr** fra Bodø (+429 kr). Billigste dag t/r er 1 370 kr (Fagerlia), 1 728 kr (Trondheim) og 1 928 kr (Bodø).\n- **Fagerlia har åpningspriser sørover, men trappet prising nordover:** Bunnprisen på **685 kr** ligger ute på 20 av 26 utreisedager, men bare på 8 av 26 returer fra Oslo. På søndager er prisen fra Fagerlia allerede oppe i **1 821 kr t/r** – praktisk talt likt med Trondheim (**1 828 kr**).\n- **Trondheim og Bodø står på flate standardtariffer:** På Bodø–Oslo er 29 av 30 utreisedager spikret på nøyaktig **964 kr**, og Trondheim veksler kun mellom **864 kr** og **964 kr**. På innarbeidede konkurranseruter mot SAS slipper Norwegian normalt ikke de laveste kampanjeklassene før nærmere avreise.\n- **Pris per fløyet kilometer (én vei):** Fagerlia ligger på **1,10 kr/km** (699 km) og Bodø på **1,23 kr/km** (803 km), mens kortstrekningen Trondheim–Oslo ligger på **2,52 kr/km** (363 km) fordi faste lufthavn- og passasjeravgifter slår tyngre ut.",
+  "image": "",
+  "articleUrl": "",
+  "articleLabel": "",
+  "source": "Norwegians lavpriskalender (norwegian.com), direktefly MQN–OSL, TRD–OSL og BOO–OSL for 1.–30. november 2027 (målt 18. desember 2026)",
+  "updated": "2026-12-18",
+  "chart": {
+    "type": "bar",
+    "beginAtZero": true,
+    "stacked": true,
+    "labels": [
+      "Fagerlia (MQN)",
+      "Trondheim (TRD)",
+      "Bodø (BOO)"
+    ],
+    "datasets": [
+      {
+        "label": "Snitt utreise til Oslo (kr)",
+        "data": [
+          727,
+          914,
+          964
+        ]
+      },
+      {
+        "label": "Snitt retur fra Oslo (kr)",
+        "data": [
+          812,
+          914,
+          1004
+        ]
+      }
+    ]
+  },
+  "note": "Nullpunktsmåling (desember 2026, ca. 11 mnd. før avreise). Prisene gjelder Norwegians laveste dagspris i LowFare (kun liten veske under setet, uten kabinkoffert og innsjekket bagasje) på rene direktefly. Lørdager (6., 13., 20. og 27. november) er holdt utenfor sammenligningen fordi Fagerlia ikke har lørdagsfly; inkluderes lørdagene, blir snittet t/r 1 828 kr for Trondheim og 1 975 kr for Bodø. Sum utreise + retur for Fagerlia avrundet hver for seg gir 1 539 kr (eksakt snitt: 1 539,5 kr). Tallene viser utgangspunktet ved salgsstart – eventuell monopoleffekt på Fagerlia måles ved nye uttrekk på de samme datoene sommeren og høsten 2027."
+}
+  ,{
     "id": "befolkningsutvikling-vefsn-2022-2026",
     "title": "Befolkningen i Vefsn økte med 248 personer fra 2022 til 2026",
     "category": "DEMOGRAFI",
