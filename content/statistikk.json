@@ -1,7 +1,7 @@
 [
 {
   "id": "vefsn-okonomiplan-sprik-2026-2027",
-  "title": "Vefsn kommune: Planlagt overskudd for 2027 kuttet med over 45 mill. kr på ett år",
+  "title": "Vefsn kommune: Planlagt overskudd for 2027 kuttet med nesten 30 mill. kr på ett år",
   "category": "ØKONOMI",
   "keywords": [
     "vefsn",
@@ -13,16 +13,16 @@
     "fredlundskogen",
     "kommuneøkonomi"
   ],
-  "highlight": "Endring for 2027 fra vedtatt plan 2026–2029 til vedtatt plan 2027–2030 (sak 130/2026): Netto driftsresultat −45,3 mill. kr (fra +49,0 til +3,7) · Investeringer +158,0 mill. kr (fra 243,2 til 401,3)",
-  "summary": "Sammenligning av Vefsn kommunes vedtatte økonomiplaner (2026–2029 mot 2027–2030, KST-sak 130/2026) viser et kraftig skifte i 2027:\n\n- **Planlagt overskudd krympet:** Netto driftsresultat for 2027 faller fra +49,0 mill. kr i fjorårets plan til +3,7 mill. kr i årets vedtak (−45,3 mill. kr). Flertallet snudde kommunedirektørens forslag (−1,1 mill. kr) til pluss med økt rammetilskudd, eiendomsskatt etter vunnet rettssak og redusert lånebetaling.\n- **Driftsrammene opp 97,2 mill. kr:** Sum netto driftsrammer i 2027 øker fra 1 115,7 mill. kr i fjorårets plan til 1 212,8 mill. kr i det endelige vedtaket, blant annet etter nye tilleggsbevilgninger til helse, omsorg og samferdsel.\n- **Renter og lån øker kraftig:** Netto finansutgifter i 2027 stiger fra 136,4 til 159,4 mill. kr (+23,0 mill. kr), blant annet med en kalkylerente på 5,6 prosent for nye lån.\n- **Investeringshopp på 158 mill. kr:** Investeringer i varige driftsmidler i 2027 øker fra 243,2 til 401,3 mill. kr, drevet av utvidelsen av Fredlundskogen sykehjem (247,1 mill. kr) og vann og avløp (100,0 mill. kr), og nye investeringslån øker fra 156,5 til 272,0 mill. kr.",
+  "highlight": "Endring for 2027 fra vedtatt plan 2026–2029 (sak 128/2025) til vedtatt plan 2027–2030 (sak 130/2026): Netto driftsresultat −29,8 mill. kr (fra +33,5 til +3,7) · Investeringer +158,0 mill. kr (fra 243,2 til 401,3)",
+  "summary": "Sammenligning av Vefsn kommunes to vedtatte økonomiplaner (2026–2029 mot 2027–2030, KST-sak 130/2026) viser et kraftig skifte i 2027:\n\n- **Planlagt overskudd krympet:** Netto driftsresultat for 2027 faller fra +33,5 mill. kr i fjorårets vedtak til +3,7 mill. kr i årets vedtak (−29,8 mill. kr). Flertallet snudde kommunedirektørens forslag (−1,1 mill. kr) til pluss med økt rammetilskudd, eiendomsskatt etter vunnet rettssak og redusert lånebetaling.\n- **Driftsrammene kraftig opp:** Sum netto driftsrammer i 2027 øker fra 1 142,5 mill. kr i fjorårets vedtak til 1 212,8 mill. kr i det endelige vedtaket (+70,4 mill. kr), blant annet drevet av nye tilleggsbevilgninger til helse, omsorg og samferdsel.\n- **Høyere renter og lån:** Netto finansutgifter i 2027 ender på 159,4 mill. kr, blant annet fordi kalkylerenten for nye lån er satt til 5,6 prosent (over ett prosentpoeng høyere enn i forrige plan).\n- **Investeringshopp på 158 mill. kr:** Investeringer i varige driftsmidler i 2027 øker fra 243,2 til 401,3 mill. kr, drevet av utvidelsen av Fredlundskogen sykehjem (247,1 mill. kr) og vann og avløp (100,0 mill. kr), og nye investeringslån øker fra 156,5 til 272,0 mill. kr.",
   "image": "",
   "articleUrl": "",
   "articleLabel": "",
-  "source": "Vefsn kommune: Økonomiplan 2026–2029 (vedtatt av kommunestyret) og Økonomiplan 2027–2030 (vedtatt i kommunestyret 16.12.2026, sak 130/2026)",
+  "source": "Vefsn kommune: Økonomiplan 2026–2029 (vedtatt i kommunestyret, sak 128/2025) og Økonomiplan 2027–2030 (vedtatt i kommunestyret 16.12.2026, sak 130/2026)",
   "updated": "2026-12-18",
   "chart": {
     "type": "bar",
-    "beginAtZero": true,
+    "beginAtZero": true,    
     "stacked": false,
     "labels": [
       "2027",
@@ -33,9 +33,9 @@
       {
         "label": "Vedtatt økonomiplan 2026–2029 (mill. kr)",
         "data": [
-          49.0,
-          33.4,
-          34.2
+          33.5,
+          24.9,
+          28.0
         ]
       },
       {
@@ -48,7 +48,7 @@
       }
     ]
   },
-  "note": "Grafen viser vedtatt netto driftsresultat i millioner kroner for de tre felles årene i begge planene (avrundet fra hele tusen kroner i bevilgningsoversikt § 5-4 første ledd). I kommunens regnskapsoppstilling vises overskudd med negativt fortegn; her er fortegnene snudd slik at pluss betyr overskudd. I omtalen i kapittel 5.5 i 2027–2030-dokumentet oppgis fjorårets 2027-resultat til 33,5 mill. kr."
+  "note": "Grafen viser kommunestyrets vedtatte netto driftsresultat i millioner kroner for de tre felles årene i begge planene (kapittel 2.1 i begge dokumenter). I kommunens regnskapsoppstilling vises overskudd med negativt fortegn; her er fortegnene snudd slik at pluss betyr overskudd. I tabell 5a bak i 2026–2029-dokumentet står kommunedirektørens opprinnelige innstilling (49,0 / 33,4 / 34,2 mill. kr) uendret etter vedtaket."
 }
   ,{
   "id": "flypriser-norwegian-november-2027-fagerlia-vaernes-bodo",
