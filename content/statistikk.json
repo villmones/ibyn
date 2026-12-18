@@ -1,4 +1,56 @@
-[{
+[
+{
+  "id": "vefsn-okonomiplan-sprik-2026-2027",
+  "title": "Vefsn kommune: Planlagt overskudd for 2027 kuttet med over 45 mill. kr på ett år",
+  "category": "ØKONOMI",
+  "keywords": [
+    "vefsn",
+    "mosjøen",
+    "økonomiplan",
+    "budsjett",
+    "investeringer",
+    "nettodriftsresultat",
+    "fredlundskogen",
+    "kommuneøkonomi"
+  ],
+  "highlight": "Endring for 2027 fra vedtatt plan 2026–2029 til vedtatt plan 2027–2030 (sak 130/2026): Netto driftsresultat −45,3 mill. kr (fra +49,0 til +3,7) · Investeringer +158,0 mill. kr (fra 243,2 til 401,3)",
+  "summary": "Sammenligning av Vefsn kommunes vedtatte økonomiplaner (2026–2029 mot 2027–2030, KST-sak 130/2026) viser et kraftig skifte i 2027:\n\n- **Planlagt overskudd krympet:** Netto driftsresultat for 2027 faller fra +49,0 mill. kr i fjorårets plan til +3,7 mill. kr i årets vedtak (−45,3 mill. kr). Flertallet snudde kommunedirektørens forslag (−1,1 mill. kr) til pluss med økt rammetilskudd, eiendomsskatt etter vunnet rettssak og redusert lånebetaling.\n- **Driftsrammene opp 97,2 mill. kr:** Sum netto driftsrammer i 2027 øker fra 1 115,7 mill. kr i fjorårets plan til 1 212,8 mill. kr i det endelige vedtaket, blant annet etter nye tilleggsbevilgninger til helse, omsorg og samferdsel.\n- **Renter og lån øker kraftig:** Netto finansutgifter i 2027 stiger fra 136,4 til 159,4 mill. kr (+23,0 mill. kr), blant annet med en kalkylerente på 5,6 prosent for nye lån.\n- **Investeringshopp på 158 mill. kr:** Investeringer i varige driftsmidler i 2027 øker fra 243,2 til 401,3 mill. kr, drevet av utvidelsen av Fredlundskogen sykehjem (247,1 mill. kr) og vann og avløp (100,0 mill. kr), og nye investeringslån øker fra 156,5 til 272,0 mill. kr.",
+  "image": "",
+  "articleUrl": "",
+  "articleLabel": "",
+  "source": "Vefsn kommune: Økonomiplan 2026–2029 (vedtatt av kommunestyret) og Økonomiplan 2027–2030 (vedtatt i kommunestyret 16.12.2026, sak 130/2026)",
+  "updated": "2026-12-18",
+  "chart": {
+    "type": "bar",
+    "beginAtZero": true,
+    "stacked": false,
+    "labels": [
+      "2027",
+      "2028",
+      "2029"
+    ],
+    "datasets": [
+      {
+        "label": "Vedtatt økonomiplan 2026–2029 (mill. kr)",
+        "data": [
+          49.0,
+          33.4,
+          34.2
+        ]
+      },
+      {
+        "label": "Vedtatt økonomiplan 2027–2030 (mill. kr)",
+        "data": [
+          3.7,
+          6.6,
+          16.0
+        ]
+      }
+    ]
+  },
+  "note": "Grafen viser vedtatt netto driftsresultat i millioner kroner for de tre felles årene i begge planene (avrundet fra hele tusen kroner i bevilgningsoversikt § 5-4 første ledd). I kommunens regnskapsoppstilling vises overskudd med negativt fortegn; her er fortegnene snudd slik at pluss betyr overskudd. I omtalen i kapittel 5.5 i 2027–2030-dokumentet oppgis fjorårets 2027-resultat til 33,5 mill. kr."
+}
+  ,{
   "id": "flypriser-norwegian-november-2027-fagerlia-vaernes-bodo",
   "title": "Norwegian i november 2027: Fagerlia starter lavest – men Trondheim og Bodø er ennå ikke på kampanje",
   "category": "SAMFERDSEL",
