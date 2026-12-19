@@ -2742,25 +2742,32 @@
                 chartContainer.style.display = 'none';
             }
 
-            modal.scrollTop = 0;
-            modal.classList.add('is-open');
-            backdrop.classList.add('is-open');
-            document.body.style.overflow = 'hidden';
+    modal.classList.add('is-open');
+    backdrop.classList.add('is-open');
+    document.body.style.overflow = 'hidden';
+
+    modal.scrollTop = 0;
+    requestAnimationFrame(() => {
+        modal.scrollTop = 0;
+    });
         }
 
         // Close statistics modal and clean up Chart.js instance
-        function closeStatModal() {
-            const modal = document.getElementById('stat-modal');
-            const backdrop = document.getElementById('stat-modal-backdrop');
-            if (modal) modal.classList.remove('is-open');
-            if (backdrop) backdrop.classList.remove('is-open');
+function closeStatModal() {
+    const modal = document.getElementById('stat-modal');
+    const backdrop = document.getElementById('stat-modal-backdrop');
+    if (modal) {
+        modal.scrollTop = 0;
+        modal.classList.remove('is-open');
+    }
+    if (backdrop) backdrop.classList.remove('is-open');
 
-            if (activeStatChart) {
-                activeStatChart.destroy();
-                activeStatChart = null;
-            }
-            document.body.style.overflow = '';
-        }
+    if (activeStatChart) {
+        activeStatChart.destroy();
+        activeStatChart = null;
+    }
+    document.body.style.overflow = '';
+}
 
         // Close fullscreen table, image lightbox, or statistics modal on Escape key
         document.addEventListener('keydown', (event) => {
