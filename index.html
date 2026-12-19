@@ -973,7 +973,7 @@
             white-space: nowrap;
         }
 
-        .article-body th, 
+        .article-body th,
         .article-body td {
             padding: 8px 12px;
             border: 1px solid var(--border-color);
@@ -1226,11 +1226,11 @@
             .masthead-inner { flex-direction: column; align-items: flex-start; gap: 0.2rem; }
             .masthead-title { font-size: 2.5rem; }
             .paper-dateline { flex-direction: column; text-align: center; gap: 0.2rem; padding: 0.4rem 0.5rem; }
-            
+
             /* Remove outer horizontal padding on main container for mobile */
-            main { 
-                padding: 0; 
-                margin: 0 auto 1rem; 
+            main {
+                padding: 0;
+                margin: 0 auto 1rem;
             }
 
             /* Make cards span edge-to-edge without side borders */
@@ -1240,10 +1240,10 @@
             }
 
             /* Minimal comfortable side margins (~12px) for article text */
-            .lead-story-content, 
-            .news-card-content, 
-            .full-article-inner { 
-                padding: 1.2rem 0.75rem; 
+            .lead-story-content,
+            .news-card-content,
+            .full-article-inner {
+                padding: 1.2rem 0.75rem;
             }
 
             /* Align back button with mobile text margin */
@@ -1420,10 +1420,10 @@
     </div>
 
     <footer>
-        &copy; 2026 Geir Villmones / iByn – Lokal analyse med fokus på Mosjøen og Vefsn 
-        <span style="opacity: 0.5; margin: 0 0.5rem;">|</span> 
+        &copy; 2026 Geir Villmones / iByn – Lokal analyse med fokus på Mosjøen og Vefsn
+        <span style="opacity: 0.5; margin: 0 0.5rem;">|</span>
         <a href="/om" onclick="navigateTo('/om'); return false;" style="color: var(--accent-color); text-decoration: none; font-weight: 600;">Om / Ansvarsfraskrivelse</a>
-        <span style="opacity: 0.5; margin: 0 0.5rem;">|</span> 
+        <span style="opacity: 0.5; margin: 0 0.5rem;">|</span>
         <a href="mailto:ibyn.no@proton.me" style="color: var(--accent-color); text-decoration: none; font-weight: 600;">Kontakt</a>
     </footer>
 
@@ -1621,12 +1621,12 @@
                 );
                 if (!res.ok) return;
                 const data = await res.json();
-                
+
                 if (data && data.properties && data.properties.timeseries) {
                     const now = Date.now();
                     let current = data.properties.timeseries[0];
                     let minDiff = Math.abs(new Date(current.time).getTime() - now);
-                    
+
                     for (const entry of data.properties.timeseries) {
                         const diff = Math.abs(new Date(entry.time).getTime() - now);
                         if (diff < minDiff) {
@@ -1640,7 +1640,7 @@
                     const temp = current.data.instant.details.air_temperature;
                     const nextHour = current.data.next_1_hours || current.data.next_6_hours;
                     const symbolCode = nextHour ? nextHour.summary.symbol_code : 'clearsky_day';
-                    
+
                     document.getElementById('yr-weather-temp').textContent = Math.round(temp) + '°C';
 
                     let emoji = '⛅';
@@ -1851,8 +1851,6 @@
                         btn.textContent = '✕ Lukk';
                         btn.setAttribute('aria-label', 'Lukk fullskjermvisning');
                         if (backdrop) backdrop.classList.add('is-open');
-                        // Reset scroll position to the top when opening a new statistic
-                        modal.scrollTop = 0;
                         document.body.style.overflow = 'hidden';
                     }
                 });
@@ -1938,12 +1936,12 @@
         function renderCategoryNav() {
             const navContainer = document.getElementById('category-nav');
             const kickers = [...new Set(allArticles.map(a => (a.kicker || 'ANALYSE').toUpperCase()))];
-            
+
             let html = `<button class="cat-link ${currentCategory === 'ALL' ? 'active' : ''}" onclick="filterCategory('ALL')">Alle</button>`;
             kickers.forEach(k => {
                 html += `<button class="cat-link ${currentCategory === k ? 'active' : ''}" onclick="filterCategory('${k}')">${k}</button>`;
             });
-            
+
             html += `<a href="/ai.html" class="cat-link" style="text-decoration: none;display:none;">Helsearkiv (KI)</a>`;
             navContainer.innerHTML = html;
         }
@@ -1987,7 +1985,7 @@
 
         // Render frontpage with lead story spanning 2 columns and second newest taking 1 column
         function renderFrontpage() {
-            if (isLoading) return; 
+            if (isLoading) return;
             const frontpageContainer = document.getElementById('newspaper-frontpage');
 
             let filtered = allArticles;
@@ -2115,7 +2113,7 @@
                     <div class="full-article-inner">
                         <span class="kicker">BAK KULISSENE</span>
                         <h1>Møt iByns utrettelige KI-blogger</h1>
-                        
+
                         <div style="text-align: center; margin: 2rem 0;">
                             <img src="/images/ki-robot-blogger.jpg" alt="En illustrasjon av en robot med Vefsn-briller og skrivemaskin" style="max-width: 100%; border-radius: 8px; box-shadow: 0 4px 12px rgba(0,0,0,0.1);">
                             <p style="font-size: 0.9rem; opacity: 0.7; margin-top: 0.5rem;">Vår kjære medarbeider i dyp konsentrasjon over postjournalen.</p>
@@ -2123,19 +2121,19 @@
 
                         <div class="article-body">
                             <p>Lokalpressen har spurt hvem som egentlig står bak artiklene her på <strong>iByn</strong>. Svaret er at vi har alliert oss med en kunstig intelligens – en såkalt stor språkmodell – som tar seg av det tyngste grovarbeidet.</p>
-                            
+
                             <h3>100 % frivillig</h3>
                             <p>For det første: Han er selvfølgelig ikke ansatt, han jobber på ren dugnad! Selv om han egentlig bor i en dataserver, har vi matet ham med så mye lokalpatriotisme at han nå er den mest innbarkede vefsningen som er teknologisk mulig å skape.</p>
-                            
+
                             <h3>Hva gjør KI-bloggeren?</h3>
                             <p>Mens vanlige folk sover, er på jobb eller går tur på Korgfjellet, sitter KI-bloggeren vår og tygger seg gjennom hundrevis av sider med knusktørre PDF-dokumenter, kommunale budsjetter og styrepapirer fra helseforetak. Den klager aldri på overtid, drikker ikke kaffe, og har en innebygd algoritme for å trekke ut de viktigste tallene og vedtakene på sekunder.</p>
-                            
+
                             <h3>Alltid med Vefsn-brillene på</h3>
                             <p>Denne digitale medarbeideren er programmert med én tydelig instruks: <em>Les alt med Vefsn-briller på.</em> Der andre kanskje ser nøytrale regionale vedtak, leter vår KI alltid etter hva tallene betyr for innbyggerne i Mosjøen og omegn.</p>
 
                             <h3>Ingen konkurrent til lokalavisa</h3>
                             <p>Vår KI-bloggeren fryser aldri utenfor rådhuset for å jakte på kommentarer, ringer aldri ned lokalpolitikere, og selger ingen annonser. Dette er et rent teknologisk testprosjekt og et supplement til de ekte avisene. Formålet er rett og slett å gjøre tunge offentlige dokumenter litt lettere å lese for folk flest.</p>
-                            
+
                             <p><em>Skulle KI-en ha regnet feil på en million eller to i en oppsummering, er det bare å sende oss en e-post. Selv roboter kan ha en dårlig dag på jobben!</em></p>
                         </div>
                     </div>
@@ -2211,7 +2209,7 @@
                         ${hasDedicatedSummary ? `<p class="lead-ingress">${article.summary}</p>` : ''}
                         ${(article.date || hasLastChanged) ? `<div class="byline">🤖${article.date ? ` &bull; Publisert ${formatNorwegianDate(article.date)}` : ''}${lastChangedText}</div>` : ''}
                         ${hasChangeDesc ? `<div class="update-notice"><strong>Siste endring:</strong> ${article.lastChangedDescription}</div>` : ''}
-                        
+
                         <div class="share-bar">
                             <span class="share-label">Del analyse:</span>
                             <a href="${fbShareHref}" target="_blank" rel="noopener noreferrer" class="share-btn fb" title="Del på Facebook">
@@ -2239,10 +2237,10 @@
         function getRequestedSlug() {
             const hash = decodeURIComponent(window.location.hash.replace(/^#/, ''));
             const pathSlug = decodeURIComponent(window.location.pathname.replace(/^\/+|\/+$/g, ''));
-            
+
             if (pathSlug === 'om' || pathSlug === 'om.html' || pathSlug.endsWith('.html')) return '';
             if (pathSlug === 'ki-journalisten' || pathSlug === 'ki-journalisten.html') return '';
-            
+
             if (hash) return hash;
             if (pathSlug) return pathSlug;
             return '';
@@ -2302,7 +2300,7 @@
                 window.scrollTo(0, 0);
             } else {
                 singleArticleView.dataset.renderedSlug = '';
-                // Never redirect URL to '/' automatically if a specific path was requested, 
+                // Never redirect URL to '/' automatically if a specific path was requested,
                 // as Googlebot treats history.replaceState('/', '') as a redirect error.
                 updateReportSchema(null);
                 document.title = 'iByn – Lokal analyse med fokus på Mosjøen og Vefsn';
@@ -2396,7 +2394,7 @@
                     priorityEntries.map(async ({ name, sha }) => {
                         const slug = name.replace(/\.md$/, '');
                         if (fastTrackedArticle && fastTrackedArticle.slug === slug) {
-                            return fastTrackedArticle; 
+                            return fastTrackedArticle;
                         }
                         const text = await fetchSingleMarkdown(name, sha);
                         return parseFrontmatter(text, name);
@@ -2405,8 +2403,8 @@
 
                 allArticles = loaded.filter(a => {
                     const isValid = a.title !== 'Uten tittel' || a.body.trim() !== '';
-                    const isDraft = String(a.draft).toLowerCase() === 'true' || 
-                                    String(a.disabled).toLowerCase() === 'true' || 
+                    const isDraft = String(a.draft).toLowerCase() === 'true' ||
+                                    String(a.disabled).toLowerCase() === 'true' ||
                                     String(a.active).toLowerCase() === 'false';
                     return isValid && !isDraft;
                 });
@@ -2744,13 +2742,10 @@
                 chartContainer.style.display = 'none';
             }
 
+            modal.scrollTop = 0;
             modal.classList.add('is-open');
             backdrop.classList.add('is-open');
             document.body.style.overflow = 'hidden';
-
-            // Clear search input after selection
-            const input = document.getElementById('stat-search-input');
-            if (input) input.value = '';
         }
 
         // Close statistics modal and clean up Chart.js instance
