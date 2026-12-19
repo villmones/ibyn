@@ -1953,11 +1953,16 @@
             handleRoute();
         }
 
-        function filterCategory(cat) {
-            currentCategory = cat;
-            navigateTo('/');
-            renderCategoryNav();
-        }
+function filterCategory(cat) {
+    currentCategory = cat;
+    navigateTo('/');
+    renderCategoryNav();
+
+    const input = document.getElementById('stat-search-input');
+    if (statsData.length > 0) {
+        renderStatOptions(input ? input.value : '');
+    }
+}
 
         // Render card HTML for standard news items
         function buildCardHtml(art) {
@@ -2483,37 +2488,46 @@
         }
 
         // Render filtered options inside the combobox dropdown
-        function renderStatOptions(query) {
-            const dropdown = document.getElementById('stat-dropdown');
-            if (!dropdown) return;
+function renderStatOptions(query) {
+    const dropdown = document.getElementById('stat-dropdown');
+    if (!dropdown) return;
 
-            const q = query.trim().toLowerCase();
-            const matches = statsData.filter(item => {
-                if (!q) return true;
-                const haystack = `${item.title || ''} ${item.category || ''} ${item.summary || ''} ${item.note || ''} ${(item.keywords || []).join(' ')}`.toLowerCase();
-                return haystack.includes(q);
-            });
+    const q = query.trim().toLowerCase();
+    const activeCat = (currentCategory || 'ALL').toUpperCase();
 
-            if (matches.length === 0) {
-                dropdown.innerHTML = '<li class="stat-empty">Ingen treff på søket.</li>';
-                return;
-            }
-
-            dropdown.innerHTML = matches.map(item => `
-                <li class="stat-option" role="option" data-stat-id="${item.id}">
-                    <span class="stat-option-title">${item.title}</span>
-                    <span class="stat-option-cat">${item.category || 'TALL'}</span>
-                </li>
-            `).join('');
-
-            dropdown.querySelectorAll('.stat-option').forEach(el => {
-                el.addEventListener('click', () => {
-                    const id = el.getAttribute('data-stat-id');
-                    openStatModal(id);
-                    closeStatDropdown();
-                });
-            });
+    const matches = statsData.filter(item => {
+        const itemCat = (item.category || '').trim().toUpperCase();
+        if (activeCat !== 'ALL' && itemCat !== activeCat) {
+            return false;
         }
+        if (!q) return true;
+        const haystack = `${item.title || ''} ${item.category || ''} ${item.summary || ''} ${item.note || ''} ${(item.keywords || []).join(' ')}`.toLowerCase();
+        return haystack.includes(q);
+    });
+
+    if (matches.length === 0) {
+        const emptyText = activeCat === 'ALL'
+            ? 'Ingen treff på søket.'
+            : `Ingen statistikker under ${activeCat}${q ? ' for dette søket' : ''}.`;
+        dropdown.innerHTML = `<li class="stat-empty">${emptyText}</li>`;
+        return;
+    }
+
+    dropdown.innerHTML = matches.map(item => `
+        <li class="stat-option" role="option" data-stat-id="${item.id}">
+            <span class="stat-option-title">${item.title}</span>
+            <span class="stat-option-cat">${item.category || 'TALL'}</span>
+        </li>
+    `).join('');
+
+    dropdown.querySelectorAll('.stat-option').forEach(el => {
+        el.addEventListener('click', () => {
+            const id = el.getAttribute('data-stat-id');
+            openStatModal(id);
+            closeStatDropdown();
+        });
+    });
+}
 
         function openStatDropdown() {
             const dropdown = document.getElementById('stat-dropdown');
