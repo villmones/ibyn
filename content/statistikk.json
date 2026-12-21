@@ -1,53 +1,5 @@
 [
   {
-  "id": "miljodirektoratet-tilsyn-alcoa-norsk-industri-2026",
-  "title": "Over 8 av 10 industritilsyn avdekker regelbrudd – slik står Alcoa Mosjøen seg",
-  "category": "INDUSTRI",
-  "keywords": [
-    "alcoa",
-    "mosjøen",
-    "miljødirektoratet",
-    "tilsyn",
-    "avvik",
-    "industri",
-    "fluor"
-  ],
-  "highlight": "83–84 % av tilsynene i landbasert industri avdekker regelbrudd – Alcoa fikk 4 avvik i november 2026",
-  "summary": "At Miljødirektoratet finner avvik ved tilsyn i storindustrien er statistisk sett normalen, fordi kontrollene rettes mot virksomhetene med størst miljørisiko:\n\n- **Landsgjennomsnittet:** Miljødirektoratet gjennomfører rundt 1 300 risikobaserte tilsyn i året og avdekker brudd i 60–70 % av kontrollene samlet. I landbasert industri spesielt er bruddprosenten 83–84 %, og 11 % av tilsynene avdekker alvorlige brudd.\n- **Sammenlignbare verk i 2026:** Alcoa Mosjøen fikk 4 avvik og 1 anmerkning i november 2026 (296 000 kr i gebyr, intet nytt tvangsmulktvarsel). Til sammenligning fikk Elkem Carbon AS 12 avvik (4 alvorlige) og varsel om tvangsmulkt i mars 2026.\n- **Her skiller Alcoa seg ut:** Miljødirektoratet ser alvorlig på at ulovlig graving i forurenset grunn uten tiltaksplan gjentar seg fra 2024.",
-  "image": "",
-  "articleUrl": "",
-  "articleLabel": "",
-  "source": "Miljødirektoratet (Tilsynsstatistikk landbaserte virksomheter, kontrollrapporter for Alcoa Mosjøen 2020–2026 og Elkem Carbon AS 2026)",
-  "updated": "2026-12-21",
-  "chart": {
-    "type": "bar",
-    "beginAtZero": true,
-    "stacked": false,
-    "labels": [
-      "Landbasert industri samlet",
-      "Internkontroll",
-      "Avfallshåndtering",
-      "Utslippskontroll",
-      "Drift og vedlikehold",
-      "Alvorlige brudd"
-    ],
-    "datasets": [
-      {
-        "label": "Andel tilsyn med avdekket regelbrudd (%)",
-        "data": [
-          83,
-          null,
-          null,
-          null,
-          null,
-          11
-        ]
-      }
-    ]
-  },
-  "note": "Prosentandelene viser Miljødirektoratets offisielle tall for andel tilsyn med avdekkede brudd per tema i landbasert industri (2020-statistikken, der 83 % av alle industritilsyn ga brudd og 11 % ga alvorlige brudd – tilsvarende 84 % og 11 % i 2019). De fire avvikene hos Alcoa Mosjøen i november 2026 fordeler seg på måleprogram/utslippskontroll, oppfølging av kai, ulovlig graving i forurenset grunn og internkontroll. Merk: `data`-matrisen hadde tidligere feil lengde og et ugyldig intervall (`27-30`), så manglende temaverdier er satt til `null` inntil de konkrete tallene fylles inn."
-}
-  ,{
   "id": "vefsn-okonomiplan-sprik-2026-2027",
   "title": "Vefsn kommune: Planlagt overskudd for 2027 kuttet med nesten 30 mill. kr på ett år",
   "category": "ØKONOMI",
