@@ -6,11 +6,12 @@ title: >-
 summary: >-
   Når det er knapphet på fagfolk, blir sentralisering ofte lansert som svaret:
   færre sykehus skal gi større fagmiljøer, lettere vaktordninger og lavere
-  bemanning. Statens egne utredninger fra 2026 og de ferske driftstallene fra
-  Helgeland viser det motsatte. Sentralisering bommer på yrkesgruppene Norge
-  faktisk kommer til å mangle i kommunene, tapper distriktene for lokale
-  rekrutteringsmiljøer og svekker beredskapen når veier, strøm eller nett
-  svikter.
+  bemanning. Statens egne utredninger fra 2026 – fra Riksrevisjonen,
+  *Helsepersonellplan 2040*, Helsereformutvalget og FFI – og de ferske
+  driftstallene fra Helgeland viser det motsatte. Sentralisering bommer på
+  yrkesgruppene Norge faktisk kommer til å mangle i kommunene, tapper
+  distriktene for lokale rekrutteringsmiljøer og svekker beredskapen når veier,
+  strøm eller nett svikter.
 image: /images/sentralisering_ikke_losningen.png
 kicker: HELSE
 date: 2026-12-17
