@@ -11,6 +11,8 @@ summary: >-
 image: /images/sentralisering_ikke_losningen.png
 kicker: HELSE
 date: 2026-12-17
+lastChanged: 2026-12-30
+lastChangedDescription: "Lagt inn NSDM-rapport av 2023 "
 ---
 Når man går gjennom statens egne utredninger fra 2026 og de ferske erfaringene fra Helgeland, holder ikke denne oppskriften mål. Riksrevisjonen, regjeringens *Helsepersonellplan 2040*, Helsereformutvalget og Forsvarets forskningsinstitutt (FFI) dokumenterer at sentralisering treffer feil yrkesgrupper, svekker rekrutteringen lokalt og gjør distriktene mer sårbare når veier, strøm eller nett svikter.
 
@@ -45,7 +47,7 @@ Riksrevisjonen gir ingen anbefaling om å legge ned eller sentralisere sykehus. 
 
 ## Derfor virker sentralisering mot sin hensikt for rekruttering
 
-Tanken om at ett stort sykehus automatisk trekker til seg flere ansatte enn flere mindre enheter, møter motstand i både statlige stortingsmeldinger og lokale analyser. Dokumentene viser fire konkrete mekanismer der sentralisering svekker tilgangen på fagfolk.
+Tanken om at ett stort sykehus automatisk trekker til seg flere ansatte enn flere mindre enheter, møter motstand i både statlige stortingsmeldinger, forskningsoppsummeringer og lokale analyser. Dokumentene viser fire konkrete mekanismer der sentralisering svekker tilgangen på fagfolk.
 
 ### Desentraliserte enheter fungerer som «rekrutteringsankre»
 
@@ -58,6 +60,8 @@ Menon Economics gjorde i 2019 en spørreundersøkelse blant de ansatte ved Helge
 ### Flytting av funksjoner kutter praksisplasser og utdanning
 
 I Helse Nord RHFs egen risiko- og sårbarhetsanalyse fra 2024 (styredokumentene om funksjons- og oppgavedeling) peker foretaket på at utdanningsoppgavene følger med funksjonene som flyttes. Analysen slår fast at flytting av funksjoner svekker sykehuset som praksisarena: færre studenter i praksis gir et mindre rekrutteringsgrunnlag for sykehusene som mister oppgaver. Også Nord universitet har i høringsuttalelser vist at nærhet til sykehus er viktig for å rekruttere sykepleierstudenter som ønsker enkel gjennomføring av praksis.
+
+Dette blir bekreftet av forskningen i kunnskapsoppsummeringen *Rekruttere og beholde sykepleiere i distrikt* (NSDM-rapport 2023, skrevet av Anette Fosse og Birgit Abelsen). Rapporten viser at sykepleiere fra desentraliserte studier med praksis i distriktet oppnår **samme karakternivå** som studenter på campus, samtidig som **93 prosent** fortsatt jobbet i fylket 4–7 år etter eksamen – mot **70 prosent** av dem med ordinær utdanning. En viktig forklaring er at studentene kan bo hjemme med familien under studiene. Forskningen viser også at det å få sin **første jobb i distrikt** etter endt utdanning er det som henger sterkest sammen med å bli værende i distrikt **15–17 år** senere. Når lokal praksis og arbeidsplasser på sykehus i en by som Mosjøen bygges ned, brytes nettopp denne kjeden fra lokal utdanning og praksis til første jobb og varig bosetting.
 
 ### Lengre vei til sykehus gjør det vanskeligere å skaffe fastleger
 
@@ -82,7 +86,7 @@ Foretaket la til grunn at flytting av senger og vaktlinjer fra Mosjøen skulle g
 
 Også beredskapsargumentet har snudd. Mens eldre utredninger behandlet sykehusstruktur som et rent fredstidsspørsmål om driftseffektivitet, legger nyere analyser fra Forsvarets forskningsinstitutt (FFI), nasjonale sikkerhetsdokumenter og Helgelandssykehuset selv avgjørende vekt på sårbarhet og reservekapasitet.
 
-> «… utviklingen mot «just-in-time»-logistikk og økt sentralisering har redusert beredskapsmarginene og forsterket mulige konsekvenser av globale forstyrrelser.» — *FFI-rapport 26/010: Nasjonal forsyningssikkerhet i krise og krig (5\. mars 2026)*
+&gt; «… utviklingen mot «just-in-time»-logistikk og økt sentralisering har redusert beredskapsmarginene og forsterket mulige konsekvenser av globale forstyrrelser.» — *FFI-rapport 26/010: Nasjonal forsyningssikkerhet i krise og krig (5\. mars 2026)*
 
 FFI-rapport 26/010 peker på at når funksjoner og lagre samles på få steder, kan enkeltstående veibrudd, jernbanestans eller strømbrudd raskt slå ut forsyninger og tjenester over store områder. Rapporten trekker fram Nord-Norge som særlig utsatt fordi regionen mangler omkjøringsveier når hovedårene stenges – slik det skjedde da steinras ved Bjerka i 2024 stengte både E6 og Nordlandsbanen samtidig, og ved skredet på Levanger i 2025\. Også transportanalysene på Helgeland dokumenterer jevnlige stenginger i lange tunneler som Korgfjelltunnelen og Toventunnelen.
 
@@ -110,15 +114,16 @@ Dokumentasjonen fra 2026 etterlater dermed en tydelig konklusjon: Sentralisering
 
 ## Kildeliste og dokumentgrunnlag
 
-Analysen bygger på følgende offentlige utredninger, stortingsdokumenter og styrepapirer:
+Analysen bygger på følgende offentlige utredninger, forskningsoppsummeringer, stortingsdokumenter og styrepapirer:
 
 * **Riksrevisjonen:** *Undersøkelse av forventet mangel på helsepersonell i 2040*, Dokument 3:6 (2026–2027), vedtatt 17\. november 2026.
 * **Helse- og omsorgsdepartementet:** *Helsepersonellplan 2040*, Meld. St. 11 (2025–2026), og *Nasjonal helse- og sykehusplan*, Meld. St. 11 (2015–2016).
 * **Stortinget (Helse- og omsorgskomiteen):** *Innst. 414 S (2025–2026)* om desentralisering av sjukehustilbodet og sikring av lokalsjukehus.
 * **Helsereformutvalget:** *NOU 2026: 12 «Én helsetjeneste»*, levert 2\. november 2026.
+* **Nasjonalt senter for distriktsmedisin (NSDM):** *Rekruttere og beholde sykepleiere i distrikt – en kunnskapsoppsummering*, NSDM-rapport 2023 (Anette Fosse og Birgit Abelsen).
 * **Forsvarets forskningsinstitutt (FFI):** *FFI-rapport 26/010: Nasjonal forsyningssikkerhet i krise og krig – sårbarheter, konsekvenser og tiltak for mat- og drivstofforsyningen*, 5\. mars 2026.
 * **Regjeringen:** *Nasjonal sikkerhetsstrategi* og styringskrav til de regionale helseforetakene om 7 dagers bortfall av strøm og EKOM.
 * **Helgelandssykehuset HF:** Virksomhetsrapport per september 2026 (styresak 86-2026), budsjett for 2027 (styresak 105-2026) og høringssvar til Helse Nords utviklingsplan (styremøte 16\. desember 2026), samt styredokumenter 2019–2026.
 * **Helse Nord RHF:** Styredokumenter og risiko- og sårbarhetsanalyser for funksjons- og oppgavedeling (2019–2025) og styremøte 17\. desember 2026.
-* **Oslo Economics & Menon Economics:** *Analyse av lokalisering av et stort akuttsykehus på Helgeland* og samfunnsanalysen for Helgelandssykehuset (2019).
+* **Oslo Economics &amp; Menon Economics:** *Analyse av lokalisering av et stort akuttsykehus på Helgeland* og samfunnsanalysen for Helgelandssykehuset (2019).
 * **Ekstern ressursgruppe:** *Helgelandssykehuset 2025 – Rapport fra ekstern ressursgruppe*, 19\. mars 2019.
