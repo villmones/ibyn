@@ -12,7 +12,7 @@ image: /images/sentralisering_ikke_losningen.png
 kicker: HELSE
 date: 2026-12-17
 lastChanged: 2026-12-30
-lastChangedDescription: "Lagt inn NSDM-rapport av 2023 "
+lastChangedDescription: "Lagt til NSDM-rapport av 2023 "
 ---
 Når man går gjennom statens egne utredninger fra 2026 og de ferske erfaringene fra Helgeland, holder ikke denne oppskriften mål. Riksrevisjonen, regjeringens *Helsepersonellplan 2040*, Helsereformutvalget og Forsvarets forskningsinstitutt (FFI) dokumenterer at sentralisering treffer feil yrkesgrupper, svekker rekrutteringen lokalt og gjør distriktene mer sårbare når veier, strøm eller nett svikter.
 
